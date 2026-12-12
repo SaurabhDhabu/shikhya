@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-noto-sans), var(--font-noto-oriya), system-ui, sans-serif;
+  --font-odia: var(--font-noto-oriya), var(--font-noto-sans), sans-serif;
+  --color-ink: #1c2b2a;
+  --color-muted: #5d6b69;
+  --color-paper: #f7f5f0;
+  --color-brand: #0f6b5f;
+  --color-brand-soft: #e3f0ec;
+  --color-accent: #c9822b;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.odia {
+  font-family: var(--font-odia);
+  line-height: 1.75;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
