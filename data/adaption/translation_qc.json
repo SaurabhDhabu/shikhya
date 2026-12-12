@@ -1,0 +1,54 @@
+{
+ "pairs": 300,
+ "unpaired": 0,
+ "parse_fail": 0,
+ "duplicate_options": [
+  {
+   "id": "sciq-test-156",
+   "en": [
+    "rabbit",
+    "mouse",
+    "rat",
+    "elephant"
+   ],
+   "or": [
+    "ଖରଗୋଶ",
+    "ମୂଷା",
+    "ମୂଷା",
+    "ହାତୀ"
+   ]
+  },
+  {
+   "id": "sciq-test-67",
+   "en": [
+    "electrolysis",
+    "permeability",
+    "electrolysis",
+    "osmosis"
+   ],
+   "or": [
+    "electrolysis",
+    "permeability",
+    "electrolysis",
+    "osmosis"
+   ]
+  },
+  {
+   "id": "sciq-test-124",
+   "en": [
+    "muscle",
+    "hair",
+    "feathers",
+    "muscle"
+   ],
+   "or": [
+    "ମାଂସପେଶୀ",
+    "ବାଳ",
+    "ପାଖୁଡ଼ା",
+    "ମାଂସପେଶୀ"
+   ]
+  }
+ ],
+ "answer_letter_changed": 0,
+ "usable": 297
+}

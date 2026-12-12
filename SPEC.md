@@ -5,6 +5,15 @@ HackOdisha 6.0 spec. Written 2026-12-12 23:56 IST.
 
 ---
 
+## 0. Discord facts (read 2026-12-13 00:40 IST, #announcements)
+- **Deadline extended to 13 Dec 18:00 IST.** Team on Devfolio: NorthStar (Saurabh + HarshiYadav).
+- **The only cash is the Open prizes** ($350 / $200 / $150). Every sponsor prize is credits or perks:
+  - Adaption: $1,000 credits + Builder tier per member of the best-use team, plus swag. **Sign up via the referral link in #announcements** (adaptionlabs.ai/app/auth/referral) to get $1,250 in participant credits.
+  - Prune: 1st = 12 months Pro, 2nd = 6, 3rd = 3. One real API request unlocks 30-day Pro for the team. Setup page: withprune.com/hackodisha.
+  - ArgosX: winner gets a $249 human review, runners-up 5 Pro scans. Team code `HACKODISHA-6`. Event and leaderboard: getargosx.com/events/hackodisha-6.
+  - Gnani: 5,000 credits for everyone, 10,000 for winners. It has its **own problem statements** (PDF in #announcements); not read yet.
+- So **optimize for Open Winner first.** That means product quality, the story and a live demo. Sponsor tracks are cheap bonus wins on the same build.
+
 ## 1. The win thesis
 
 Prize money is concentrated in sponsor tracks, not the open prizes. Verified from the Devfolio prizes page on 2026-12-12:
