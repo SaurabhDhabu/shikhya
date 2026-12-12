@@ -1,0 +1,41 @@
+[
+  {
+    "id": "placeholder-phy-1",
+    "subject": "Physics",
+    "en": {
+      "question": "[PLACEHOLDER] Sample Physics question 1. Real NEET data will replace this.",
+      "options": ["[PLACEHOLDER] Option A", "[PLACEHOLDER] Option B", "[PLACEHOLDER] Option C", "[PLACEHOLDER] Option D"]
+    },
+    "or": {
+      "question": "[PLACEHOLDER] ପଦାର୍ଥ ବିଜ୍ଞାନ ନମୁନା ପ୍ରଶ୍ନ ୧। ପ୍ରକୃତ ତଥ୍ୟ ପରେ ଆସିବ।",
+      "options": ["[PLACEHOLDER] ବିକଳ୍ପ କ", "[PLACEHOLDER] ବିକଳ୍ପ ଖ", "[PLACEHOLDER] ବିକଳ୍ପ ଗ", "[PLACEHOLDER] ବିକଳ୍ପ ଘ"]
+    },
+    "answer": 0
+  },
+  {
+    "id": "placeholder-chem-1",
+    "subject": "Chemistry",
+    "en": {
+      "question": "[PLACEHOLDER] Sample Chemistry question 1. Real NEET data will replace this.",
+      "options": ["[PLACEHOLDER] Option A", "[PLACEHOLDER] Option B", "[PLACEHOLDER] Option C", "[PLACEHOLDER] Option D"]
+    },
+    "or": {
+      "question": "[PLACEHOLDER] ରସାୟନ ବିଜ୍ଞାନ ନମୁନା ପ୍ରଶ୍ନ ୧। ପ୍ରକୃତ ତଥ୍ୟ ପରେ ଆସିବ।",
+      "options": ["[PLACEHOLDER] ବିକଳ୍ପ କ", "[PLACEHOLDER] ବିକଳ୍ପ ଖ", "[PLACEHOLDER] ବିକଳ୍ପ ଗ", "[PLACEHOLDER] ବିକଳ୍ପ ଘ"]
+    },
+    "answer": 1
+  },
+  {
+    "id": "placeholder-bio-1",
+    "subject": "Biology",
+    "en": {
+      "question": "[PLACEHOLDER] Sample Biology question 1. Real NEET data will replace this.",
+      "options": ["[PLACEHOLDER] Option A", "[PLACEHOLDER] Option B", "[PLACEHOLDER] Option C", "[PLACEHOLDER] Option D"]
+    },
+    "or": {
+      "question": "[PLACEHOLDER] ଜୀବ ବିଜ୍ଞାନ ନମୁନା ପ୍ରଶ୍ନ ୧। ପ୍ରକୃତ ତଥ୍ୟ ପରେ ଆସିବ।",
+      "options": ["[PLACEHOLDER] ବିକଳ୍ପ କ", "[PLACEHOLDER] ବିକଳ୍ପ ଖ", "[PLACEHOLDER] ବିକଳ୍ପ ଗ", "[PLACEHOLDER] ବିକଳ୍ପ ଘ"]
+    },
+    "answer": 2
+  }
+]
