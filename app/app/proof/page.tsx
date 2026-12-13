@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { MILU, headlineGap, healthGap, loadResults, toPct } from "@/lib/results";
+import { MILU, headlineGap, healthGap, loadResults, pText, toPct } from "@/lib/results";
 import { DEMO_DOUBT, compareHref } from "@/lib/samples";
 import { HEALTH_QUESTIONS, HEALTH_TOPICS } from "@/lib/health";
 import ProofCharts from "./ProofCharts";
@@ -47,6 +47,10 @@ export default function ProofPage() {
   const hg = healthGap(results);
   const sg = headlineGap(results);
   const fid = results.health?.e4?.fidelity_pct;
+  const names = new Map(HEALTH_TOPICS.map((t) => [t.key, t]));
+  const byTopic = Object.entries(results.health?.by_topic ?? {})
+    .map(([key, v]) => ({ key, en: names.get(key)?.en ?? key, or: names.get(key)?.or ?? "", n: v.n, enPct: toPct(v.en), orPct: toPct(v.or) }))
+    .sort((a, b) => b.enPct - b.orPct - (a.enPct - a.orPct));
   return (
     <div className="space-y-10">
       <section className="space-y-3">
@@ -91,11 +95,44 @@ export default function ProofPage() {
           </div>
         </div>
         <p className="text-sm text-muted">
-          {hg ? `Gap: ${hg.gap.toFixed(1)} points${hg.n ? ` · n = ${hg.n}` : ""}${hg.model ? ` · ${hg.model}` : ""}. ` : ""}
+          {hg
+            ? `Gap: ${hg.gap.toFixed(1)} points${hg.n ? ` · n = ${hg.n}` : ""}${hg.model ? ` · ${hg.model}` : ""}${hg.p !== undefined ? ` · ${pText(hg.p)}, McNemar exact` : ""}. `
+            : ""}
+          {results.health?.e1?.en_only_right !== undefined && results.health?.e1?.or_only_right !== undefined
+            ? `Right only in English: ${results.health.e1.en_only_right}; right only in Odia: ${results.health.e1.or_only_right}. `
+            : ""}
+          {results.health?.e4?.e1_on_faithful
+            ? `On the ${results.health.e4.e1_on_faithful.n} faithfully translated questions only: ${toPct(results.health.e4.e1_on_faithful.en_acc).toFixed(1)}% vs ${toPct(results.health.e4.e1_on_faithful.or_acc).toFixed(1)}%, so the gap is not translation error. `
+            : ""}
           Published reference (not ours): {MILU.model} scores {MILU.en.toFixed(1)}% in English vs {MILU.or.toFixed(1)}% in
           Odia on general knowledge ({MILU.cite}).
         </p>
       </section>
+
+      {byTopic.length > 0 && (
+        <section className="rounded-2xl bg-white border border-black/5 shadow-sm p-5 space-y-3" aria-labelledby="bytopic">
+          <h2 id="bytopic" className="text-lg font-semibold">Where Odia loses most, by topic</h2>
+          <ul className="space-y-3">
+            {byTopic.map((t) => (
+              <li key={t.key} className="space-y-1">
+                <div className="flex flex-wrap items-baseline justify-between gap-2 text-sm">
+                  <span>
+                    <span className="font-medium">{t.en}</span> <span className="odia text-muted">· {t.or}</span>
+                  </span>
+                  <span className="tabular-nums">
+                    English {t.enPct.toFixed(0)}% · Odia {t.orPct.toFixed(0)}% · n = {t.n}
+                  </span>
+                </div>
+                <div className="space-y-1" aria-hidden>
+                  <div className="h-2 rounded-full bg-black/10"><div className="h-full rounded-full bg-slate-500" style={{ width: `${t.enPct}%` }} /></div>
+                  <div className="h-2 rounded-full bg-black/10"><div className="h-full rounded-full bg-accent" style={{ width: `${t.orPct}%` }} /></div>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <p className="text-xs text-muted">Top bar English, bottom bar Odia. Topics listed are the ones the eval reported.</p>
+        </section>
+      )}
 
       <section className="rounded-2xl border border-brand/20 bg-white p-5 shadow-sm space-y-3">
         <p className="text-xs font-semibold uppercase tracking-wide text-brand">Live example</p>

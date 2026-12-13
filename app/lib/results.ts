@@ -29,8 +29,26 @@ const Schema = z.object({
   // ASHA health set (300 MedMCQA questions, Odia by Adaption). Written by the health eval when it finishes.
   health: opt(
     z.object({
-      e1: opt(z.object({ en_acc: num, or_acc: num, n: opt(num), model: opt(z.string().max(120)) })),
-      e4: opt(z.object({ fidelity_pct: num, n: opt(num), judge_model: opt(z.string().max(120)) })),
+      e1: opt(
+        z.object({
+          en_acc: num,
+          or_acc: num,
+          n: opt(num),
+          model: opt(z.string().max(120)),
+          p_value: opt(num),
+          en_only_right: opt(num),
+          or_only_right: opt(num),
+        }),
+      ),
+      e4: opt(
+        z.object({
+          fidelity_pct: num,
+          n: opt(num),
+          judge_model: opt(z.string().max(120)),
+          e1_on_faithful: opt(z.object({ n: num, en_acc: num, or_acc: num })),
+        }),
+      ),
+      by_topic: opt(z.record(z.string().max(60), z.object({ n: num, en: num, or: num }))),
     }),
   ),
   e4: opt(
@@ -81,13 +99,21 @@ export function headlineGap(r: Results): { en: number; or: number; gap: number; 
 }
 
 /** The health (ASHA) English vs Odia gap, or null while the health eval is still running. */
-export function healthGap(r: Results): { en: number; or: number; gap: number; n?: number; model?: string } | null {
+export function healthGap(
+  r: Results,
+): { en: number; or: number; gap: number; n?: number; model?: string; p?: number } | null {
   const e = r.health?.e1;
   if (!e) return null;
   const en = toPct(e.en_acc);
   const or = toPct(e.or_acc);
-  return { en, or, gap: en - or, n: e.n, model: e.model };
+  return { en, or, gap: en - or, n: e.n, model: e.model, p: e.p_value };
 }
 
 /** Published benchmark, not ours: MILU (arXiv 2411.02538, NAACL 2025), 5-shot, general knowledge. */
 export const MILU = { model: "GPT-4o-mini", en: 70.52, or: 47.31, cite: "MILU benchmark, arXiv 2411.02538 (NAACL 2025)" } as const;
+
+/** "p = 0.12 (not yet significant)" style text. */
+export function pText(p: number): string {
+  const v = p < 0.001 ? "p < 0.001" : `p = ${p.toFixed(p < 0.01 ? 3 : p < 0.05 ? 3 : 2)}`;
+  return p >= 0.05 ? `${v} (not yet significant)` : `${v} (significant at 0.05)`;
+}

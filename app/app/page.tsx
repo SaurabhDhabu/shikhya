@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MILU, headlineGap, healthGap, loadResults, toPct } from "@/lib/results";
+import { MILU, headlineGap, healthGap, loadResults, pText, toPct } from "@/lib/results";
 import { HEALTH_QUESTIONS, HEALTH_TOPICS } from "@/lib/health";
 
 const CARDS = [
@@ -96,7 +96,7 @@ export default function Home() {
             </div>
             <p className="text-sm text-muted">
               {hg
-                ? `Same model, same ${hg.n ?? HEALTH_QUESTIONS.length} questions: a ${hg.gap.toFixed(1)}-point drop in Odia.`
+                ? `Same model, same ${hg.n ?? HEALTH_QUESTIONS.length} questions: a ${hg.gap.toFixed(1)}-point drop in Odia${hg.p !== undefined ? ` (${pText(hg.p)})` : ""}.`
                 : `Same model on our ${HEALTH_QUESTIONS.length} ASHA-level questions, English vs Odia. The eval is running now.`}{" "}
               Translation fidelity:{" "}
               {fidelity !== undefined ? <span className="font-semibold text-ink">{toPct(fidelity).toFixed(1)}%</span> : "measuring…"}.
