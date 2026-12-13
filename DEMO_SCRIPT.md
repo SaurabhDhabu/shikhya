@@ -1,29 +1,35 @@
-# Shikhya: 2:30 demo script
+# Shikhya: 2:30 demo script (presenter: Harshi)
 
-Screen recording of the live site, https://shikhya.vercel.app, in a phone-width browser window (about 420 px) or on a real phone. English voice-over. Every number spoken below is from `data/results/*.json`. Don't say a number that isn't on screen or in this script.
+Screen recording of https://shikhya.vercel.app in a phone-width browser window (about 420 px) or on a real phone. Simple English voice-over. **Only say numbers that are in this script or on screen.** Every number here comes from `app/data/results.json`.
 
-**Before recording:**
-- Fill `{{E2_ACC}}` and `{{E4_FIDELITY}}` in this script, and pick the 1:45 line that matches E2 (gain or no gain).
-- Do one warm-up run of the photosynthesis compare. Check that the base answer drifts to optics and the grounded answer says photosynthesis. If the base answer doesn't drift on the day, use the alternate line at 0:35.
-- Then ask a *different* doubt once, so the photosynthesis question is still a cache miss when you first ask it on camera. If it's already cached, the 1:05 beat won't work.
+**Before recording (5 minutes):**
+- Open https://shikhya.vercel.app once so it is warm. Do one practice run of each step below.
+- Clear the practice progress (use a fresh private window) so the mastery panel starts empty.
+- Have WhatsApp Web or the phone's WhatsApp ready, so the share step opens cleanly. Do not send the message to anyone; show it and cancel.
 
-| Time | On screen (exact actions) | Voice-over |
+| Time | On screen (what to click) | What to say |
 |---|---|---|
-| **0:00–0:15** | Landing page `/`. Hold on the headline numbers (English 96.6% vs Odia 76.4%). | "We gave the same AI the same 297 science questions twice, once in English and once in Odia. In English it got 96.6% right. In Odia, 76.4%. Same model, same questions, same answer key. The only thing that changed was the language." |
-| **0:15–0:20** | Tap **Ask a doubt** in the nav → `/ask`. | "So an Odia-medium student gets a worse tutor, and doesn't know it. This is Shikhya." |
-| **0:20–0:35** | Tap the first sample chip **ପ୍ରକାଶ ସଂଶ୍ଳେଷଣ କ'ଣ?** Tap **Compare base vs grounded**. Wait for both answers to load. | "A student asks in Odia: what is photosynthesis? We run it twice, through the plain model and through Shikhya's grounded model." |
-| **0:35–0:55** | Scroll so both answers are visible. Point the cursor at the base answer's opening line (optics / light), then at the grounded answer's opening line (photosynthesis). | "The plain model reads ପ୍ରକାଶ, which means light, and answers about **optics**. Wrong topic. The grounded answer uses Odia science notes we generated with Adaption, and correctly explains **photosynthesis**, with the English term in brackets." *(Alternate if the base answer doesn't drift: "This is the failure we kept seeing in the eval: Odia science terms that look like everyday words get misread. The grounded answer anchors the term.")* |
-| **0:55–1:05** | Point at the **Prune** chip under the grounded answer: the ₹ cost. | "Every AI call goes through Prune. Here's the real cost of this answer, in rupees." *(Read the amount shown on screen. Don't round it or guess it.)* |
-| **1:05–1:20** | Ask the same Odia question again (tap the sample chip, then ask in grounded mode). The chip now shows **cache hit ⚡ ₹0**. | "Ask the same doubt again, as forty students in one class would. Prune serves it from cache: zero rupees." |
-| **1:20–1:35** | Tap **Signed receipt ✓** on the chip to expand it. Hold on the signature, signed-at time and key ID. | "And every answer carries a signed receipt: signature, timestamp, signing key, and hashes of the request and response. So the cost isn't something we claim. You can check it." |
-| **1:35–2:00** | Tap **Proof** → `/proof`. Scroll slowly: E1 bars (96.6 / 76.4) → translation QC (300 translated, 0 answer keys changed, 3 dropped, 297 usable) → E2 → E4. | "Every number here is read straight from our eval files. Adaption translated 300 questions into Odia. Zero answer keys changed. Three had duplicate options, so we dropped them, leaving 297. Our first grounded run gave no gain, 76.8%, and it's still on this page. We found a tokenizer bug that was breaking Odia words apart, fixed it, and re-ran: **{{E2_ACC}}**. Translation fidelity, judged by GPT-4.1: **{{E4_FIDELITY}}**." |
-| **2:00–2:15** | Tap **Practice** → `/practice`. Answer one Odia question. Flip the **English** toggle on to show the original side by side, then open the Odia explanation. | "Students can practise all 297 questions in Odia, check the English original with one tap, and get the explanation in Odia." |
-| **2:15–2:30** | Back to `/`. Hold on the logo and URL **shikhya.vercel.app**. | "I run a coaching academy in Islampur, Maharashtra, and I see the same gap with my Marathi-medium students. [Saurabh to confirm wording] Odia today. Adaption supports 242 languages, so Marathi is next. Shikhya: a student's mother tongue shouldn't cost them marks." |
+| **0:00–0:15** | Home page `/`. | "ASHAs are Odisha's community health workers. They learn and work in Odia. We asked: how well does AI understand health questions in Odia? This is Shikhya, an Odia tutor for ASHAs that measures its own accuracy." |
+| **0:15–0:50** | Tap **Visit** → choose **Newborn baby (0–42 days)**. Enter body temperature **35.2**. Tap **Yes** on **"Not able to feed, or sucking poorly"**. The result turns **RED: "Danger — refer now"**. Scroll to **What to do** and **Source**. | "First, the home-visit checklist. A newborn at 35.2 degrees who is not feeding. Shikhya shows red: refer now, call 108. These rules come from the NHM ASHA modules and newborn-care guidelines, and there is no AI here at all. Sixty tests check the cut-off points." |
+| **0:50–1:05** | Scroll to **Message for ANM**. Tap **Share on WhatsApp**. Show the message in WhatsApp, then cancel without sending. | "With one tap she can send a short message to her ANM on WhatsApp. It has no name and no phone number, and nothing leaves the phone unless she shares it." |
+| **1:05–1:25** | Tap **Ask**. Tap the sample **"A pregnant woman is bleeding. What should I do?"** (ଗର୍ଭବତୀ ମହିଳାଙ୍କର ରକ୍ତସ୍ରାବ ହେଉଛି…) and ask. Point at the red **Refer now / call 108** banner and the line **"Danger sign found, so the AI is not used."** | "Now the doubt desk. She asks: a pregnant woman is bleeding, what do I do? Bleeding is a danger sign, so Shikhya does not use the AI at all. It shows fixed NHM referral steps, checked in Odia and English: call 108, inform the ANM." |
+| **1:25–1:50** | Tap the sample **"Why are IFA tablets given to pregnant women?"** and ask (grounded on). Show the Odia answer, the **Term Lens** chips, then the **Prune** chip: read the cost shown, then open the signed receipt. | "For a normal question, like why IFA tablets are given in pregnancy, the AI answers in Odia, grounded on Odia ASHA notes we generated with Adaption. Term Lens shows the English meaning of health terms. Every AI call goes through Prune. Here is the cost of this answer, and a signed receipt." *(Read the amount on screen. Do not guess it.)* |
+| **1:50–2:10** | Tap **Practice**. Answer **2 questions** (one right, one wrong if possible). Scroll to **Topic mastery**. | "Practice is an Odia quiz with 293 ASHA-level questions across 11 topics. It asks from her weakest topic first, and the mastery panel shows where she stands. Her progress stays on her phone." |
+| **2:10–2:30** | Tap **Proof**. Hold on the English-vs-Odia chart (60.0% vs 52.3%), then the by-topic chart (danger signs 86 → 64). | "Here is why we built it this way. On 300 health questions, the same AI scores 60 percent in English and 52.3 percent in Odia. On danger signs it drops from 86 to 64 percent, on a small sample. Adding our Odia notes did not fix that, and we show that result too. So on danger signs, Shikhya switches the AI off. Shikhya: shikhya.vercel.app." |
 
-## Notes for the recording
+## If the live AI fails (30-second fallback)
 
-- **Pick the 1:45 line after E2 is in.** If E2 shows a real gain, keep the line as written. If it doesn't, replace the end with: "…fixed it, and re-ran: {{E2_ACC}}. Still not the gain we want, which is why our next dataset is an Odia science glossary aimed at exactly these misread terms." Don't call a gain of less than a point "closing the gap".
-- **Never say NEET or JEE.** The question set is SciQ, a public general-science set.
-- **Don't claim users, schools or student outcomes.** We haven't measured any.
-- **Keep the founder line to one sentence**, and wait for Saurabh to approve the wording.
-- **If the live model call fails on camera,** cut to the `/proof` page's photosynthesis example link and re-take. Don't use a mock answer: the chip would say "mock mode".
+If the IFA answer errors, hangs or shows "mock", do not retake more than once. Record this instead, replacing 1:25–1:50:
+
+| Time | On screen | What to say |
+|---|---|---|
+| 0:00–0:10 | Stay on `/ask` and show the bleeding result again (it needs no AI, so it always works). | "The danger-sign path never depends on the AI. It works even when the AI service is down." |
+| 0:10–0:20 | Tap **Visit** and show the RED newborn result again. | "The home-visit checklist is fully offline logic too: rules, not a model." |
+| 0:20–0:30 | Tap **Proof** and scroll to the sponsors section. | "Normal answers go through Prune, with a signed receipt for every call. You can see the measurements behind every answer here." |
+
+## Rules for the recording
+
+- **No claims about users, ASHAs using it, or health outcomes.** We have not tested with ASHAs yet.
+- **Do not call it a diagnosis tool.** Say "checklist", "refer", "danger sign".
+- **Say "small sample"** whenever you mention the by-topic numbers.
+- **Do not send the WhatsApp message to anyone.** Show it and cancel.

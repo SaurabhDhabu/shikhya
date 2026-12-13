@@ -8,58 +8,89 @@ Paste each block into the matching Devfolio field. `{{…}}` marks a value still
 
 Shikhya (ଶିକ୍ଷା)
 
-## Tagline (<= 80 chars)
+## Tagline
 
-Same AI, same science MCQs: 96.6% in English, 76.4% in Odia. Closing the gap.
+An Odia AI tutor for ASHA health workers that measures its own accuracy, and switches the AI off on danger signs.
 
 ## The problem it solves
 
-Odia-medium students increasingly ask AI for help with science, but nobody checks whether the AI is as good in Odia as in English. So we checked. We gave the same 297 public science MCQs (SciQ, by AllenAI) to the same model, `gpt-4o-mini`, once in English and once in Odia, and scored both against the same answer key. **English: 96.6%. Odia: 76.4%.** That's a 20-point gap, and it comes only from the language of the question. A student who learns in their mother tongue gets a worse tutor without knowing it.
+ASHAs, Odisha's community health workers, learn and work in Odia. AI health help is mostly built and tested in English, and nobody checks how well it understands health questions in Odia. A published benchmark (MILU, arXiv 2411.02538) shows GPT-4o-mini at 70.5% in English and 47.3% in Odia on general knowledge. That is not medical and not our measurement, and we found no Odia medical benchmark at all.
 
-Shikhya does three things:
+So we measured it. We took 300 ASHA-level health questions from MedMCQA, translated them into Odia with Adaption, and gave the same model (`gpt-4o-mini`) both versions. **English 60.0%, Odia 52.3%** (n=300, p=0.019). The translation is not the cause: back-translation fidelity is 97.7%. The drop is largest on the topics an ASHA can least afford to get wrong. Danger signs fall from 86% to 64%, and pregnancy care from 50% to 32%. These per-topic samples are small (21–28 questions each), so treat them as indicative.
 
-1. **Measures the gap reproducibly.** Adaption translates the questions into Odia. We then check that no answer key changed (none did) and drop 3 questions whose Odia options collapsed into duplicates, which leaves 297. Every eval call goes through Prune and carries a signed receipt.
-2. **Builds Odia data to close it.** Adaption Invent generated a 2,000-row Odia science explanation dataset (doubt or MCQ in Odia, step-by-step answer in simple Odia with the English term in brackets). A 1,500-row Odia science glossary aimed at the specific failure we found, misread technical terms, is in progress.
-3. **Puts it in front of students.** At shikhya.vercel.app a student can ask a science doubt in Odia and get an answer grounded in that data, compare it side by side with the plain model, and practise the 297 Odia MCQs with an English toggle. Every answer shows its real cost in rupees and a signed Prune receipt. Ask the same doubt again and it's a cache hit at ₹0.
+An ASHA asking an AI in Odia gets a weaker answer and has no way of knowing it.
 
-Results so far: first grounded run (naive retrieval) 76.8%, i.e. no real gain, and we report that. After fixing retrieval: {{E2_ACC}}. Translation fidelity (judged by `gpt-4.1`): {{E4_FIDELITY}}. On faithfully translated questions only, the gap is {{E4_FAITHFUL_GAP}}.
+## What it does (solution)
+
+Shikhya, live at https://shikhya.vercel.app, has four parts:
+
+- **Visit (`/visit`): a home-visit checklist with no AI.** It covers pregnancy, newborns (0–42 days) and sick children (2 months–5 years). Deterministic thresholds from NHM ASHA Modules 6–7, HBNC and IMNCI give **RED** (refer now, call 108), **AMBER** (ANM to review within 24 hours) or **GREEN**. It is covered by 60 boundary tests. "Message for ANM" builds a WhatsApp summary with no personal data. Nothing leaves the phone unless the ASHA shares it.
+- **Practice (`/practice`): an adaptive Odia quiz.** It has 293 ASHA-level questions across 11 topics, asks from the weakest topic first, and shows a topic-mastery panel. Progress stays in the browser. "Explain in Odia" explains each answer.
+- **Ask (`/ask`): an Odia doubt desk.** Answers are grounded on 1,500 Odia ASHA notes generated with Adaption. Term Lens shows the English meaning of Odia health terms from a 489-term lexicon. **A deterministic danger-sign check runs first. If it finds one, the AI is not used.** The page shows "Refer now / call 108" and fixed, back-translation-checked NHM referral steps instead.
+- **Proof (`/proof`): every measurement**, read from the same results file as this submission, including the ones that did not go our way.
+
+Every AI answer goes through Prune and shows its cost and a signed receipt.
+
+## How we built it
+
+- **Pipeline (Python):** we filtered MedMCQA to ASHA-level, single-answer questions. **Adaption translate** produced the Odia version, and we checked answer keys and duplicate options. Evals ran through **Prune**: E1 (English vs Odia), E2 (with notes), E3 (with Term Lens hints) and E4 (back-translation fidelity judged by `gpt-4.1`). Significance is an exact McNemar test on paired items. **Adaption invent** generated the 1,500 Odia ASHA notes and the Odia health glossary behind the 489-term lexicon.
+- **App:** Next.js 16 on Vercel, React 19, Tailwind CSS 4, zod and Recharts. 92 vitest tests: 60 visit-rule boundary tests, 23 danger-sign tests and 9 adaptive-quiz tests.
+- **Method first:** we built and validated the whole pipeline on 297 SciQ science MCQs before the pivot. English scored 96.6% and Odia 76.4%, with fidelity at 96.0%. Adaption notes raised Odia to 80.1% (p=0.12), and Term Lens plus notes to 81.1% (p=0.06).
 
 ## Challenges we ran into
 
-- **The voice provider had no Odia.** We planned spoken Odia doubts and spoken answers. Gnani's STT/TTS didn't support Odia, and a Hindi stand-in would have defeated the point. We removed the voice code entirely instead of shipping something that didn't work.
-- **A tokenizer bug made Odia retrieval nearly useless.** Our first grounded eval split text with Python's `\w`, which doesn't match Odia vowel signs (matras), so every Odia word broke into fragments and the retriever matched noise. We fixed it by tokenizing on the Odia Unicode block and adding IDF weighting.
-- **The first grounded eval showed no gain, and we said so.** Odia accuracy with Adaption context went from 76.4% to 76.8%, which is within noise. We kept that number on the proof page and in the README instead of hiding it, then found and fixed the retrieval bug above and re-ran ({{E2_ACC}}).
-- **A weak LLM judge called correct Odia science wrong.** For translation fidelity we back-translated each Odia question and asked an LLM whether the meaning was preserved. `gpt-4o-mini` repeatedly flagged ଅମ୍ଳଜାନ, the standard Odia textbook term for oxygen, as meaning "acid", and marked correct translations as unfaithful. That would have blamed the translation for the model's own weakness in Odia, which is exactly the effect we're trying to measure. We re-judged everything with `gpt-4.1`.
-- **Provider credits ran out mid-eval.** Some calls failed partway through a run. We added a `--retry-errors` mode that re-runs only the failed items. Every published result file reports `errors: 0`.
-- **Translation QC.** In 3 of the 300 questions, two Odia options came out identical (for example, "mouse" and "rat" both became ମୂଷା). We drop them instead of scoring ambiguous questions, and log every drop in `translation_qc.json`.
+- **We pivoted mid-hackathon from school science to ASHA health.** The science pipeline worked, but ASHAs are a group where a wrong Odia answer has real consequences and nobody had measured anything. Because the pipeline was data-driven (`DATA_DIR`, `DOMAIN`), the same scripts re-ran on health data.
+- **A negative result: grounding did not help on health.** With 1,500 Adaption Odia notes as context, Odia accuracy was 50.7% against 52.3% without (p=0.55; 20 fixed, 25 broken). We report it on `/proof` as measured. When we read the notes, we found why: they are machine-generated and need native review. One note glossed convulsions with the Odia word for diarrhoea, and a note like that misleads the model.
+- **That result shaped the design.** If grounding cannot be trusted on health, the AI cannot be trusted on danger signs. So `/visit` uses no AI, and `/ask` switches the AI off whenever a danger sign appears. We tuned the keyword check for everyday phrasings like "not drinking milk" and "body cold".
+- **LLM judges misread standard Odia.** On the science set, a weaker judge marked ଅମ୍ଳଜାନ (the textbook Odia word for oxygen) as "acid". We re-judged everything with `gpt-4.1`.
+- **An Odia tokenizer bug.** Python's `\w` does not match Odia vowel signs, so retrieval split words into fragments. We fixed it with the Odia Unicode block plus IDF weighting.
+- **No Odia voice.** The speech provider we tried did not support Odia, so we cut voice instead of shipping a Hindi stand-in.
+
+## What we learned
+
+- Measure before building. The Odia gap is real on health questions (p=0.019) and largest on danger signs and pregnancy care.
+- A method that works in one domain (notes helped on science) can fail in another (no gain on health). Only measuring tells you which.
+- In health, the safest AI feature is sometimes no AI. Fixed rules and fixed referral steps are what an ASHA should get on a danger sign.
+- Machine-generated regional-language content needs native review before anyone relies on it.
+
+## What's next
+
+1. Native Odia review of the notes, lexicon and checklist strings with health trainers, then re-run E2 and E3.
+2. A question set written from the ASHA modules, with more questions per topic.
+3. A small supervised pilot with ASHAs and their ANM.
+4. Odia voice input and read-aloud when a provider supports it.
+5. More languages through the same pipeline.
 
 ## Tech stack
 
-- **App:** Next.js 16 (App Router, API routes), React 19, Tailwind CSS 4, Recharts, zod, deployed on Vercel
-- **LLM:** OpenAI SDK → Prune gateway (`https://api.withprune.com/v1`), `gpt-4o-mini` for answers and evals, `gpt-4.1` as the fidelity judge
-- **Data pipeline:** Python 3, Adaption Python SDK (`adaption`), OpenAI SDK, python-dotenv
-- **Data:** SciQ (AllenAI, CC BY-NC 3.0), plus Adaption-translated and Adaption-invented Odia datasets
-- **Security:** strict CSP and security headers, zod strict validation, per-IP rate limiting, server-only secrets
+Next.js 16, React 19, Tailwind CSS 4, zod, Recharts, vitest, Vercel · Python 3, Adaption SDK, OpenAI SDK → Prune gateway · `gpt-4o-mini` (answers and evals), `gpt-4.1` (fidelity judge) · MedMCQA (MIT/Apache-2.0), SciQ (CC BY-NC 3.0)
 
 ## Sponsor tracks
 
 ### Best Use of Adaption
 
-Adaption is the core of the project. We used **Translate** to turn 300 English science MCQs into Odia (`datasets.translate(languages=["or"])`, priced with `estimate=True` first). Translation is the measuring instrument, so we checked it: 0 answer keys changed and 3 duplicate-option rows were dropped, leaving 297 usable pairs. Fidelity was judged by back-translation ({{E4_FIDELITY}}). We used **Invent** to create the data that closes the gap: a 2,000-row Odia science explanation dataset (`datasets.invent(dataset_prompt=…)`, estimate first), with a 1,500-row Odia science glossary aimed at the misread-term failure in progress. We measure whether that data helps: the first grounded run showed no gain (76.8% vs 76.4%), and after fixing retrieval it scored {{E2_ACC}}. Because the pipeline is language-agnostic, Marathi or any other of Adaption's 242 languages only needs a different `languages=[…]` value.
+Adaption built every piece of Odia data in Shikhya.
+- **Translate** (`languages=["or"]`, estimate first) turned 300 ASHA-level health questions and 300 science questions into Odia. We checked answer keys and duplicate options, and fidelity is 97.7% on health and 96.0% on science (`gpt-4.1` judge).
+- **Invent** generated the 1,500 Odia ASHA notes behind `/ask`, plus the Odia glossaries behind Term Lens: 489 health terms and 787 science terms.
+
+We measured what each piece adds. On science, notes plus Term Lens raised Odia accuracy from 76.4% to 81.1% (p=0.06). On health, the notes gave no gain (50.7% vs 52.3%, p=0.55). We report that and point to native review as the fix. The health Term Lens result: {{HEALTH_E3}}.
 
 ### Best Use of Prune
 
-Every LLM call in Shikhya goes through Prune: the app's answers and explanations, both E1 evals (594 calls, ≈ $0.014), E2, the fidelity judge, and subject tagging. Our server holds only a Prune key; the provider key stays in Prune's vault. Instead of discarding `prune_metadata`, we use it in the product. Under every answer a chip shows the cost in rupees, the provider, and an expandable **signed receipt** (`receipt_signature`, `receipt_signed_at`, `receipt_signing_key_id`, request and response SHA-256). Ask the same doubt twice and Prune's exact cache returns it at **₹0**, which matters when 40 students in a class ask the same question. The receipts for every eval call are saved alongside the results, so anyone can audit the numbers.
+Prune is the only LLM gateway in Shikhya. It carries every app answer, every "Explain in Odia" and every eval call, including the `gpt-4.1` fidelity judge. Our server holds only a Prune key; the provider key stays in Prune's vault. We use `prune_metadata` in the product: under each AI answer a chip shows the cost and an expandable signed receipt (signature, timestamp, signing key, request and response hashes). Eval receipts are saved with the results so the numbers can be audited. The two science E1 runs took 594 calls and cost $0.0138, as reported by Prune.
 
 ### ArgosX: Most Secure Build
 
-Shikhya has no logins and collects no personal data; all question data is public. Every route sends a strict CSP with no third-party origins, plus HSTS, `X-Frame-Options: DENY`, nosniff, `Referrer-Policy`, a locked-down `Permissions-Policy` and COOP/CORP same-origin headers, and production source maps are off. Every API body is validated with zod `.strict()` (unknown keys rejected, length and pattern limits, 8 KB cap, JSON-only). Each route is rate-limited per IP and returns `429` with `Retry-After`. The Prune key lives only in `server-only` modules, and errors return generic messages. ArgosX scan: {{ARGOSX_RESULT}}.
+Shikhya has no accounts and collects no personal data. Practice progress stays in localStorage, and the ANM message contains no name. Every route sends a strict CSP, HSTS, `X-Frame-Options: DENY`, nosniff, `Referrer-Policy`, a locked-down `Permissions-Policy` and COOP/CORP same-origin. Every API body is validated with zod `.strict()` (8 KB cap, JSON only). Each route is rate-limited per IP and returns `429` with `Retry-After`. Secrets stay in server-only modules, and errors are generic. On danger signs the AI is not called at all. ArgosX free deep scan: **VibeScore 96 (Security 100, Performance 100)**. Pro scan: {{ARGOSX_PRO}}.
+
+## Team
+
+Team NorthStar: Saurabh Dhabu, Harshi Yadav.
 
 ## Links
 
 - Live app: https://shikhya.vercel.app
 - Proof page: https://shikhya.vercel.app/proof
-- GitHub: {{GITHUB_URL}}
+- GitHub: https://github.com/SaurabhDhabu/shikhya
 - Demo video: {{DEMO_VIDEO_URL}}
-- Prune signed-receipt screenshot: {{PRUNE_RECEIPT_SCREENSHOT}}
-- ArgosX scan / badge: {{ARGOSX_LINK}}
+- ArgosX Pro scan: {{ARGOSX_PRO}}
