@@ -228,6 +228,14 @@ export const EN = {
   "hist.amber": "Amber",
   "hist.clear": "Clear all saved visits",
   "hist.confirm": "Delete all saved visits from this phone?",
+  // ---------- added by Harshi ----------
+  "ui.call_108": "Call 108",
+  "ui.save_visit": "Save summary",
+  "ui.saved": "Saved",
+  "ui.recent_visits": "Recent visits on this phone",
+  "ui.recent_visits_note": "Stored only on this phone, with no names or personal details.",
+  "ui.clear_log": "Clear log",
+  "ui.remove": "Remove",
 } as const;
 
 export type StringKey = keyof typeof EN;

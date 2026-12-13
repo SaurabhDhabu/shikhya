@@ -3,8 +3,8 @@
 @theme inline {
   --font-sans: var(--font-noto-sans), var(--font-noto-oriya), system-ui, sans-serif;
   --font-odia: var(--font-noto-oriya), var(--font-noto-sans), sans-serif;
-  --color-ink: #1c2b2a;
-  --color-muted: #5d6b69;
+  --color-ink: #292524;
+  --color-muted: #6b625c;
   --color-paper: #f7f5f0;
   --color-brand: #0f6b5f;
   --color-brand-soft: #e3f0ec;
