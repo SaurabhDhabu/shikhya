@@ -4,6 +4,8 @@ import { CHECKLISTS, evaluate, tr, type Answers, type Item, type Level, type Vis
 import { EN, type StringKey } from "@/lib/visit/strings.en";
 import PregnancyCalc from "@/components/visit/PregnancyCalc";
 import VaccineChecker from "@/components/visit/VaccineChecker";
+import RecentVisits, { localToday } from "@/components/visit/RecentVisits";
+import { addRecord, loadHistory, saveHistory } from "@/lib/visit/history";
 
 /**
  * ASHA home-visit checklist. Everything is computed in the browser from fixed rules
@@ -58,6 +60,7 @@ export default function VisitClient() {
   const [fahrenheit, setFahrenheit] = useState(false);
   const [copied, setCopied] = useState(false);
   const [vaccines, setVaccines] = useState(false);
+  const [saved, setSaved] = useState(false);
 
   const answers: Answers = useMemo(() => {
     if (!type) return {};
@@ -85,11 +88,21 @@ export default function VisitClient() {
     setType(t);
     setRaw({});
     setCopied(false);
+    setSaved(false);
     window.scrollTo({ top: 0 });
+  }
+
+  function saveVisit() {
+    if (!type || !result) return;
+    saveHistory(
+      addRecord(loadHistory(), { date: localToday(), visitType: type, level: result.level, flags: result.flags.map((f) => f.itemId) }),
+    );
+    setSaved(true);
   }
 
   function set(id: string, v: string | boolean | undefined) {
     setCopied(false);
+    setSaved(false);
     setRaw((r) => {
       const next = { ...r };
       if (v === undefined) delete next[id];
@@ -171,6 +184,7 @@ export default function VisitClient() {
             </span>
           </button>
         </div>
+        <RecentVisits />
         <Footer />
       </div>
     );
@@ -334,6 +348,20 @@ export default function VisitClient() {
             {copied ? EN["ui.copied"] : EN["ui.copy"]}
           </button>
         </div>
+      </section>
+
+      <section className="space-y-2 rounded-2xl border border-black/5 bg-white p-4 shadow-sm">
+        <button
+          type="button"
+          onClick={saveVisit}
+          disabled={saved}
+          className="min-h-12 w-full rounded-xl border-2 border-brand bg-white px-3 font-semibold text-brand hover:bg-brand-soft disabled:opacity-70"
+        >
+          <span className="odia">{saved ? tr("hist.saved") : tr("hist.save")}</span> · {saved ? EN["hist.saved"] : EN["hist.save"]}
+        </button>
+        <p className="text-xs text-muted">
+          <span className="odia">{tr("hist.note")}</span> · {EN["hist.note"]}
+        </p>
       </section>
 
       <Footer />

@@ -218,6 +218,16 @@ export const EN = {
   "vx.n.vita7": "Vitamin A, dose 7",
   "vx.n.vita8": "Vitamin A, dose 8",
   "vx.n.vita9": "Vitamin A, dose 9",
+  // ---------- local visit history ----------
+  "hist.save": "Save to this phone",
+  "hist.saved": "Saved",
+  "hist.note": "Saved only on this phone. No names.",
+  "hist.title": "Recent visits",
+  "hist.week": "This week (last 7 days)",
+  "hist.red": "Red",
+  "hist.amber": "Amber",
+  "hist.clear": "Clear all saved visits",
+  "hist.confirm": "Delete all saved visits from this phone?",
 } as const;
 
 export type StringKey = keyof typeof EN;
