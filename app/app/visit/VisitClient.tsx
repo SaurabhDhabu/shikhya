@@ -6,6 +6,10 @@ import PregnancyCalc from "@/components/visit/PregnancyCalc";
 import VaccineChecker from "@/components/visit/VaccineChecker";
 import RecentVisits, { localToday } from "@/components/visit/RecentVisits";
 import { addRecord, loadHistory, saveHistory } from "@/lib/visit/history";
+import VoiceVisit from "@/components/visit/VoiceVisit";
+import ReferralSlip from "@/components/visit/ReferralSlip";
+import ListenButton from "@/components/ListenButton";
+import type { VoiceAnswers } from "@/lib/visit/voice";
 
 /**
  * ASHA home-visit checklist. Everything is computed in the browser from fixed rules
@@ -61,6 +65,8 @@ export default function VisitClient() {
   const [copied, setCopied] = useState(false);
   const [vaccines, setVaccines] = useState(false);
   const [saved, setSaved] = useState(false);
+  // Items filled from speech that the ASHA has not touched yet ("Check these").
+  const [auto, setAuto] = useState<Set<string>>(new Set());
 
   const answers: Answers = useMemo(() => {
     if (!type) return {};
@@ -87,6 +93,7 @@ export default function VisitClient() {
   function choose(t: VisitType | null) {
     setType(t);
     setRaw({});
+    setAuto(new Set());
     setCopied(false);
     setSaved(false);
     window.scrollTo({ top: 0 });
@@ -103,12 +110,32 @@ export default function VisitClient() {
   function set(id: string, v: string | boolean | undefined) {
     setCopied(false);
     setSaved(false);
+    // Touching a voice-filled item confirms (or corrects) it.
+    setAuto((s) => {
+      if (!s.has(id)) return s;
+      const next = new Set(s);
+      next.delete(id);
+      return next;
+    });
     setRaw((r) => {
       const next = { ...r };
       if (v === undefined) delete next[id];
       else next[id] = v;
       return next;
     });
+  }
+
+  /** Voice answers fill the form only; nothing is submitted. Temperatures from speech are in °C. */
+  function fillFromVoice(a: VoiceAnswers, filled: string[]) {
+    setCopied(false);
+    setSaved(false);
+    if ("temp" in a) setFahrenheit(false);
+    setRaw((r) => {
+      const next = { ...r };
+      for (const id of filled) next[id] = typeof a[id] === "number" ? String(a[id]) : (a[id] as boolean);
+      return next;
+    });
+    setAuto((s) => new Set([...s, ...filled]));
   }
 
   async function copy() {
@@ -191,6 +218,10 @@ export default function VisitClient() {
   }
 
   const style = LEVEL_STYLE[result.level];
+  const listenText =
+    result.level === "green"
+      ? ""
+      : [tr(style.key), ...result.flags.map((f) => f.or), tr(result.level === "red" ? "action.red" : "action.amber")].join("। ");
   const waHref = `https://wa.me/?text=${encodeURIComponent(message)}`;
 
   return (
@@ -226,6 +257,9 @@ export default function VisitClient() {
               {result.flags.length > 0 && ` · ${result.flags.length} sign${result.flags.length > 1 ? "s" : ""}`}
             </span>
           </span>
+          {listenText && (
+            <ListenButton text={listenText} lang="or" label={`${tr("ui.listen")} · ${EN["ui.listen"]}`} className="ml-auto shrink-0" />
+          )}
         </div>
         {result.level === "red" && (
           <a
@@ -245,6 +279,8 @@ export default function VisitClient() {
         <span className="block text-muted">{EN["ui.privacy"]}</span>
       </p>
 
+      <VoiceVisit type={type} onFill={fillFromVoice} filledCount={auto.size} />
+
       {type === "anc" && <PregnancyCalc />}
 
       <ul className="space-y-2">
@@ -257,6 +293,7 @@ export default function VisitClient() {
               flagged={result.flags.some((f) => f.itemId === it.id || (it.id.startsWith("bp_") && f.itemId === "bp"))}
               fahrenheit={fahrenheit}
               onUnit={setFahrenheit}
+              auto={auto.has(it.id)}
               hint={
                 type === "child" && it.id === "breaths" && raw.breaths && !raw.age_months ? "ui.unknown_age" : undefined
               }
@@ -268,7 +305,10 @@ export default function VisitClient() {
       <div className="flex justify-end">
         <button
           type="button"
-          onClick={() => setRaw({})}
+          onClick={() => {
+            setRaw({});
+            setAuto(new Set());
+          }}
           className="min-h-11 rounded-full border border-black/15 bg-white px-4 text-sm font-medium hover:border-brand"
         >
           <span className="odia">{tr("ui.clear")}</span> · {EN["ui.clear"]}
@@ -315,6 +355,8 @@ export default function VisitClient() {
           </ol>
         )}
       </section>
+
+      <ReferralSlip type={type} level={result.level} flags={result.flags} />
 
       <section aria-labelledby="msg-h" className="space-y-3 rounded-2xl border border-black/5 bg-white p-4 shadow-sm">
         <h2 id="msg-h" className="text-lg font-semibold">
@@ -377,6 +419,7 @@ function Row({
   fahrenheit,
   onUnit,
   hint,
+  auto = false,
 }: {
   item: Item;
   value: string | boolean | undefined;
@@ -385,11 +428,21 @@ function Row({
   fahrenheit: boolean;
   onUnit: (f: boolean) => void;
   hint?: StringKey;
+  auto?: boolean;
 }) {
   const labelId = `lbl-${item.id}`;
-  const ring = flagged ? "border-accent ring-2 ring-accent/30" : "border-black/5";
+  const ring = auto
+    ? "border-sky-600 border-dashed border-2 bg-sky-50/40 ring-2 ring-sky-600/20"
+    : flagged
+      ? "border-accent ring-2 ring-accent/30"
+      : "border-black/5";
   const label = (
     <span id={labelId} className="min-w-0">
+      {auto && (
+        <span className="mb-1 inline-block rounded-full bg-sky-700 px-2 py-0.5 text-xs font-bold text-white">
+          <span className="odia">{tr("voice.badge")}</span> · {EN["voice.badge"]} · <span className="odia">{tr("voice.check")}</span>
+        </span>
+      )}
       <span className="odia block font-medium leading-snug">{item.or}</span>
       <span className="block text-sm text-muted">{item.en}</span>
     </span>
