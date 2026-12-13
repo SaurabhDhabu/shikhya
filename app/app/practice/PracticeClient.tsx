@@ -3,6 +3,7 @@ import { useMemo, useState } from "react";
 import type { Question } from "@/lib/questions";
 import PruneChip from "@/components/PruneChip";
 import Markdown from "@/components/Markdown";
+import { TermLensText } from "@/components/TermLens";
 
 const SUBJECTS = [
   { key: "Physics", odia: "ପଦାର୍ଥ ବିଜ୍ଞାନ" },
@@ -12,7 +13,7 @@ const SUBJECTS = [
 const OR_LETTERS = ["କ", "ଖ", "ଗ", "ଘ"];
 const EN_LETTERS = ["A", "B", "C", "D"];
 
-type Explain = { text: string; prune: unknown; mock: boolean } | null;
+type Explain = { text: string; prune: unknown; mock: boolean; hints: number } | null;
 
 export default function PracticeClient({ questions }: { questions: Question[] }) {
   const [subject, setSubject] = useState<Question["subject"]>("Physics");
@@ -50,11 +51,16 @@ export default function PracticeClient({ questions }: { questions: Question[] })
       const res = await fetch("/api/explain", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ questionId: q.id }),
+        body: JSON.stringify({ questionId: q.id, termLens: true }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data?.error || "Could not load explanation");
-      setExplain({ text: data.explanation, prune: data.prune, mock: Boolean(data.mock) });
+      setExplain({
+        text: data.explanation,
+        prune: data.prune,
+        mock: Boolean(data.mock),
+        hints: Array.isArray(data.terms) ? data.terms.length : 0,
+      });
     } catch (e) {
       setError(e instanceof Error ? e.message : "Could not load explanation");
     } finally {
@@ -110,7 +116,7 @@ export default function PracticeClient({ questions }: { questions: Question[] })
           </div>
 
           <div className={`grid gap-4 ${showEn ? "sm:grid-cols-2" : ""}`}>
-            <p className="odia text-lg">{q.or.question}</p>
+            <TermLensText key={q.id} text={q.or.question} className="odia text-lg" />
             {showEn && (
               <p className="text-base text-muted border-t sm:border-t-0 sm:border-l border-black/10 pt-3 sm:pt-0 sm:pl-4">
                 {q.en.question}
@@ -189,6 +195,11 @@ export default function PracticeClient({ questions }: { questions: Question[] })
               {explain && (
                 <>
                   <Markdown text={explain.text} className="odia" />
+                  {explain.hints > 0 && (
+                    <p className="text-xs text-muted">
+                      Term Lens sent {explain.hints} Odia→English term hint{explain.hints === 1 ? "" : "s"} with this question
+                    </p>
+                  )}
                   <PruneChip prune={explain.prune} mock={explain.mock} />
                 </>
               )}

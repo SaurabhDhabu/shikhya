@@ -3,41 +3,51 @@ import { useEffect, useRef, useState } from "react";
 import PruneChip from "@/components/PruneChip";
 import Markdown from "@/components/Markdown";
 import { SAMPLE_DOUBTS } from "@/lib/samples";
+import { TermChips, TermLensText, useTermSheet, useTerms, type Term } from "@/components/TermLens";
 
-type Answer = {
-  grounded: boolean;
+type Mode = { grounded: boolean; termLens: boolean };
+
+type Answer = Mode & {
   loading: boolean;
   answer?: string;
   prune?: unknown;
   mock?: boolean;
   contextUsed?: number;
   groundingAvailable?: boolean;
+  terms?: Term[];
   error?: string;
 };
 
-type Turn = { id: number; question: string; compare: boolean; answers: Answer[] };
+type Turn = { id: number; question: string; compare: boolean; termLens: boolean; answers: Answer[] };
+
+// Compare runs the plain model against the full Shikhya stack.
+const PLAIN: Mode = { grounded: false, termLens: false };
+const SHIKHYA: Mode = { grounded: true, termLens: true };
+const isShikhya = (m: Mode) => m.grounded || m.termLens;
 
 const MAX_LEN = 1000;
 
-async function fetchAnswer(question: string, grounded: boolean): Promise<Omit<Answer, "loading">> {
+async function fetchAnswer(question: string, mode: Mode): Promise<Omit<Answer, "loading">> {
+  const { grounded, termLens } = mode;
   try {
     const res = await fetch("/api/ask", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ question, grounded }),
+      body: JSON.stringify({ question, grounded, termLens }),
     });
     const data = await res.json().catch(() => ({}));
-    if (!res.ok) return { grounded, error: data?.error || "Something went wrong" };
+    if (!res.ok) return { ...mode, error: data?.error || "Something went wrong" };
     return {
-      grounded,
+      ...mode,
       answer: String(data.answer ?? ""),
       prune: data.prune,
       mock: Boolean(data.mock),
       contextUsed: typeof data.contextUsed === "number" ? data.contextUsed : 0,
       groundingAvailable: Boolean(data.groundingAvailable),
+      terms: Array.isArray(data.terms) ? (data.terms as Term[]) : [],
     };
   } catch {
-    return { grounded, error: "Network error. Please try again." };
+    return { ...mode, error: "Network error. Please try again." };
   }
 }
 
@@ -46,14 +56,14 @@ function AnswerCard({ a, labelled }: { a: Answer; labelled: boolean }) {
     <div
       className={
         labelled
-          ? `space-y-3 rounded-xl border p-4 ${a.grounded ? "border-brand/30 bg-brand-soft/40" : "border-black/10 bg-paper/60"}`
+          ? `space-y-3 rounded-xl border p-4 ${isShikhya(a) ? "border-brand/30 bg-brand-soft/40" : "border-black/10 bg-paper/60"}`
           : "space-y-3"
       }
     >
       {labelled && (
         <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <p className={`text-sm font-semibold ${a.grounded ? "text-brand" : "text-ink"}`}>
-            {a.grounded ? "Grounded with Adaption Odia notes" : "Base model (no notes)"}
+          <p className={`text-sm font-semibold ${isShikhya(a) ? "text-brand" : "text-ink"}`}>
+            {isShikhya(a) ? "Shikhya (Term Lens + notes)" : "Plain (no notes, no term hints)"}
           </p>
         </div>
       )}
@@ -69,6 +79,13 @@ function AnswerCard({ a, labelled }: { a: Answer; labelled: boolean }) {
                 : "Adaption Odia notes not loaded on this server, so this answer is ungrounded"}
             </p>
           )}
+          {a.termLens && (
+            <p className="text-xs text-muted">
+              {a.terms && a.terms.length > 0
+                ? `Term Lens sent ${a.terms.length} Odia→English term hint${a.terms.length === 1 ? "" : "s"}`
+                : "Term Lens found no lexicon terms in this question"}
+            </p>
+          )}
           <PruneChip prune={a.prune} mock={a.mock} />
         </>
       )}
@@ -79,6 +96,9 @@ function AnswerCard({ a, labelled }: { a: Answer; labelled: boolean }) {
 export default function AskClient({ initialQuestion = "", autoCompare = false }: { initialQuestion?: string; autoCompare?: boolean }) {
   const [text, setText] = useState(initialQuestion.slice(0, MAX_LEN));
   const [grounded, setGrounded] = useState(true);
+  const [termLens, setTermLens] = useState(true);
+  const live = useTerms(text, termLens);
+  const { show: showTerm, sheet: termSheet } = useTermSheet();
   const [turns, setTurns] = useState<Turn[]>([]);
   const nextId = useRef(1);
   const autoRan = useRef(false);
@@ -93,9 +113,10 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
     const q = question.trim();
     if (q.length < 2) return;
     const id = nextId.current++;
-    const modes = compare ? [false, true] : [grounded];
-    setTurns((t) => [{ id, question: q, compare, answers: modes.map((g) => ({ grounded: g, loading: true })) }, ...t]);
-    modes.forEach((g, i) => fetchAnswer(q, g).then((a) => update(id, i, a)));
+    const modes: Mode[] = compare ? [PLAIN, SHIKHYA] : [{ grounded, termLens }];
+    const lens = modes.some((m) => m.termLens);
+    setTurns((t) => [{ id, question: q, compare, termLens: lens, answers: modes.map((m) => ({ ...m, loading: true })) }, ...t]);
+    modes.forEach((m, i) => fetchAnswer(q, m).then((a) => update(id, i, a)));
   }
 
   useEffect(() => {
@@ -134,6 +155,9 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
           placeholder="ଆପଣଙ୍କ ପ୍ରଶ୍ନ ଏଠାରେ ଲେଖନ୍ତୁ… (e.g. ପ୍ରକାଶ ସଂଶ୍ଳେଷଣ କ'ଣ?)"
           className="odia w-full resize-y rounded-xl border border-black/10 bg-paper/50 p-4 text-lg outline-none focus:border-brand focus:bg-white"
         />
+        <div aria-live="polite">
+          <TermChips terms={live.terms} onOpen={showTerm} label="Term Lens · science terms found" />
+        </div>
 
         <div className="space-y-2">
           <p className="text-xs font-medium uppercase tracking-wide text-muted">Try a sample · ନମୁନା</p>
@@ -152,22 +176,20 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
           </div>
         </div>
 
-        <label className="flex cursor-pointer select-none items-center justify-between gap-3 rounded-xl bg-paper/70 px-3 py-2.5">
-          <span className="text-sm">
-            <span className="font-medium">Grounded with Adaption Odia notes</span>
-            <span className="block text-xs text-muted">Retrieves Adaption-invented Odia explanations as context</span>
-          </span>
-          <button
-            type="button"
-            role="switch"
-            aria-checked={grounded}
-            aria-label="Grounded with Adaption Odia notes"
-            onClick={() => setGrounded((v) => !v)}
-            className={`relative h-7 w-12 shrink-0 rounded-full transition ${grounded ? "bg-brand" : "bg-black/20"}`}
-          >
-            <span className={`absolute top-1 h-5 w-5 rounded-full bg-white shadow transition-all ${grounded ? "left-6" : "left-1"}`} />
-          </button>
-        </label>
+        <div className="grid gap-2 sm:grid-cols-2">
+          <Toggle
+            label="Grounded with Adaption Odia notes"
+            hint="Retrieves Adaption-invented Odia explanations as context"
+            on={grounded}
+            onChange={setGrounded}
+          />
+          <Toggle
+            label="Term Lens"
+            hint="Sends Odia→English science term hints from the Adaption lexicon"
+            on={termLens}
+            onChange={setTermLens}
+          />
+        </div>
 
         <div className="flex flex-wrap items-center justify-end gap-3">
           <span className="mr-auto text-xs text-muted tabular-nums">{text.length}/{MAX_LEN}</span>
@@ -176,9 +198,9 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
             onClick={() => run(text, true)}
             disabled={!canSend}
             className="min-h-11 rounded-full border border-brand/40 bg-white px-5 py-2 font-medium text-brand hover:bg-brand-soft disabled:opacity-40"
-            title="Ask both ways: base model and grounded with Adaption notes"
+            title="Ask both ways: the plain model, and Shikhya with Term Lens and Adaption notes"
           >
-            Compare base vs grounded
+            Compare Plain vs Shikhya
           </button>
           <button
             type="submit"
@@ -194,13 +216,16 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
       <ul className="space-y-4">
         {turns.map((t) => (
           <li key={t.id} className="rounded-2xl bg-white border border-black/5 shadow-sm p-4 sm:p-5 space-y-3">
-            <p className="odia text-sm text-muted">
-              <span className="font-semibold text-ink">Q:</span> {t.question}
-            </p>
+            <div className="flex gap-2 text-sm text-muted">
+              <span className="font-semibold text-ink">Q:</span>
+              <div className="min-w-0 flex-1">
+                <TermLensText text={t.question} enabled={t.termLens} className="odia" />
+              </div>
+            </div>
             {t.compare ? (
               <div className="grid gap-3 md:grid-cols-2">
                 {t.answers.map((a) => (
-                  <AnswerCard key={String(a.grounded)} a={a} labelled />
+                  <AnswerCard key={isShikhya(a) ? "shikhya" : "plain"} a={a} labelled />
                 ))}
               </div>
             ) : (
@@ -209,6 +234,28 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
           </li>
         ))}
       </ul>
+      {termSheet}
+    </div>
+  );
+}
+
+function Toggle({ label, hint, on, onChange }: { label: string; hint: string; on: boolean; onChange: (v: boolean) => void }) {
+  return (
+    <div className="flex items-center justify-between gap-3 rounded-xl bg-paper/70 px-3 py-2.5">
+      <span className="text-sm">
+        <span className="font-medium">{label}</span>
+        <span className="block text-xs text-muted">{hint}</span>
+      </span>
+      <button
+        type="button"
+        role="switch"
+        aria-checked={on}
+        aria-label={label}
+        onClick={() => onChange(!on)}
+        className={`relative h-7 w-12 shrink-0 rounded-full transition ${on ? "bg-brand" : "bg-black/20"}`}
+      >
+        <span className={`absolute top-1 h-5 w-5 rounded-full bg-white shadow transition-all ${on ? "left-6" : "left-1"}`} />
+      </button>
     </div>
   );
 }
