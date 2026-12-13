@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import OfflineBadge from "@/components/OfflineBadge";
+import Logo from "@/components/Logo";
 
 const LINKS = [
   { href: "/visit", label: "Visit" },
@@ -15,8 +16,8 @@ export default function Nav() {
   return (
     <header className="sticky top-0 z-10 bg-paper/90 backdrop-blur border-b border-black/5">
       <nav className="max-w-3xl mx-auto px-4 h-14 flex items-center justify-between">
-        <Link href="/" className="flex items-baseline gap-2">
-          <span className="text-lg font-semibold text-brand">Shikhya</span>
+        <Link href="/" className="flex items-center gap-2" aria-label="Shikhya home">
+          <Logo size={30} />
           <span className="odia text-base text-muted">ଶିକ୍ଷା</span>
         </Link>
         <div className="flex gap-0.5 sm:gap-1">

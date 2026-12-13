@@ -1,3 +1,5 @@
+<p align="center"><img src="app/public/brand/logo-lockup.png" alt="Shikhya (ଶିକ୍ଷା) logo: a diya with a saffron flame" width="520"></p>
+
 # Shikhya (ଶିକ୍ଷା)
 
 **An Odia AI tutor for ASHA workers that measures its own accuracy.**
