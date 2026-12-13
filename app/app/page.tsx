@@ -96,7 +96,7 @@ export default function Home() {
             </div>
             <p className="text-sm text-muted">
               {hg
-                ? `Same model, same ${hg.n ?? HEALTH_QUESTIONS.length} questions: a ${hg.gap.toFixed(1)}-point drop in Odia${hg.p !== undefined ? ` (${pText(hg.p)})` : ""}.`
+                ? `Same model, same ${hg.n ?? HEALTH_QUESTIONS.length} questions: a ${hg.gap.toFixed(1)}-point drop in Odia${hg.p !== undefined ? `, ${pText(hg.p)}` : ""}.`
                 : `Same model on our ${HEALTH_QUESTIONS.length} ASHA-level questions, English vs Odia. The eval is running now.`}{" "}
               Translation fidelity:{" "}
               {fidelity !== undefined ? <span className="font-semibold text-ink">{toPct(fidelity).toFixed(1)}%</span> : "measuring…"}.
