@@ -53,5 +53,50 @@
    "p_value": 0.06
   },
   "note": "Term Lens hints from 787-term Adaption lexicon; McNemar exact vs plain Odia"
+ },
+ "health": {
+  "e1": {
+   "en_acc": 0.6,
+   "or_acc": 0.5233,
+   "n": 300,
+   "en_only_right": 56,
+   "or_only_right": 33,
+   "p_value": 0.019,
+   "model": "openai/gpt-4o-mini"
+  },
+  "e4": {
+   "fidelity_pct": 0.9767,
+   "faithful": 293,
+   "n": 300,
+   "judge_model": "openai/gpt-4.1",
+   "e1_on_faithful": {
+    "n": 293,
+    "en_acc": 0.5973,
+    "or_acc": 0.5222
+   }
+  },
+  "by_topic": {
+   "fever_danger_signs": {
+    "n": 28,
+    "en": 0.86,
+    "or": 0.64
+   },
+   "maternal_antenatal": {
+    "n": 28,
+    "en": 0.5,
+    "or": 0.32
+   },
+   "first_aid": {
+    "n": 21,
+    "en": 0.81,
+    "or": 0.62
+   },
+   "newborn_care": {
+    "n": 28,
+    "en": 0.86,
+    "or": 0.71
+   }
+  },
+  "dataset": "300 ASHA-level MedMCQA questions (MIT/Apache-2.0), translated with Adaption"
  }
 }
