@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useId, useRef, useState } from "react";
+import ReportOdia from "@/components/ReportOdia";
 
 /**
  * Term Lens UI: Odia science terms underlined in the text, a row of
@@ -48,6 +49,7 @@ function splitDef(t: Term): { def: string; confuse: string } {
 
 function TermSheet({ term, onClose }: { term: Term; onClose: () => void }) {
   const closeRef = useRef<HTMLButtonElement>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
   const titleId = useId();
   const { def, confuse } = splitDef(term);
 
@@ -58,9 +60,23 @@ function TermSheet({ term, onClose }: { term: Term; onClose: () => void }) {
         e.preventDefault();
         onClose();
       } else if (e.key === "Tab") {
-        // Only one control inside: keep focus in the sheet.
-        e.preventDefault();
-        closeRef.current?.focus();
+        // Keep focus inside the sheet: wrap from last to first control and back.
+        const box = dialogRef.current;
+        if (!box) return;
+        const els = [...box.querySelectorAll<HTMLElement>("button, input, textarea, [href]")].filter((el) => !el.hasAttribute("disabled"));
+        if (!els.length) return;
+        const first = els[0];
+        const last = els[els.length - 1];
+        if (!box.contains(document.activeElement)) {
+          e.preventDefault();
+          first.focus();
+        } else if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
       }
     };
     document.addEventListener("keydown", onKey);
@@ -71,10 +87,11 @@ function TermSheet({ term, onClose }: { term: Term; onClose: () => void }) {
     <div className="fixed inset-0 z-50 flex items-end justify-center sm:items-center" role="presentation">
       <div className="absolute inset-0 bg-ink/30" aria-hidden onClick={onClose} />
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
-        className="relative m-0 w-full max-w-md rounded-t-2xl bg-white p-5 shadow-xl sm:m-4 sm:rounded-2xl"
+        className="relative m-0 max-h-[90vh] w-full max-w-md overflow-y-auto rounded-t-2xl bg-white p-5 shadow-xl sm:m-4 sm:rounded-2xl"
       >
         <p className="text-xs font-semibold uppercase tracking-wide text-brand">Term Lens</p>
         <h2 id={titleId} lang="en" className="mt-1 text-3xl font-semibold leading-tight text-ink">
@@ -94,6 +111,9 @@ function TermSheet({ term, onClose }: { term: Term; onClose: () => void }) {
             </p>
           </div>
         )}
+        <div className="mt-3">
+          <ReportOdia where="termlens" itemId={term.term} odiaText={`${term.term} = ${term.en}: ${def}`} />
+        </div>
         <div className="mt-4 flex items-center justify-between gap-3">
           <p className="text-xs text-muted">Lexicon generated with Adaption Invent</p>
           <button

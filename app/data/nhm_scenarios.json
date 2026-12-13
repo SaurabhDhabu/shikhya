@@ -1,0 +1,626 @@
+[
+ {
+  "id": "nhm-anc-01",
+  "topic": "nhm_anc",
+  "topic_en": "NHM: Pregnancy (ANC)",
+  "topic_or": "NHM: ଗର୍ଭାବସ୍ଥା ଯତ୍ନ (ANC)",
+  "en": {
+   "question": "A woman who is 7 months pregnant has BP 144/92. She has no headache, no blurred vision and no other danger sign. What should the ASHA do?",
+   "options": [
+    "Call 108 or take her to the nearest health facility now, and inform the ANM",
+    "Inform the ANM within 24 hours, or take her to the PHC for a check-up",
+    "Nothing is needed now; check again at the next monthly visit",
+    "Tell her to stop the IFA tablets"
+   ]
+  },
+  "or": {
+   "question": "7 ମାସର ଗର୍ଭବତୀ ମହିଳାଙ୍କ BP 144/92। ତାଙ୍କର ମୁଣ୍ଡବିନ୍ଧା, ଝାପସା ଦେଖାଯିବା କିମ୍ବା ଅନ୍ୟ କୌଣସି ବିପଦ ସଙ୍କେତ ନାହିଁ। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ତାଙ୍କୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ, କିମ୍ବା ତାଙ୍କୁ PHC କୁ ନେଇ ଚେକ୍-ଅପ୍ କରାନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ମାସିକ ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "IFA ଟାବଲେଟ୍ ବନ୍ଦ କରିବାକୁ କୁହନ୍ତୁ"
+   ]
+  },
+  "answer": 1,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-anc-02",
+  "topic": "nhm_anc",
+  "topic_en": "NHM: Pregnancy (ANC)",
+  "topic_or": "NHM: ଗର୍ଭାବସ୍ଥା ଯତ୍ନ (ANC)",
+  "en": {
+   "question": "A pregnant woman's BP is 164/112. What should the ASHA do?",
+   "options": [
+    "Inform the ANM within 24 hours, or take her to the PHC for a check-up",
+    "Nothing is needed now; check again at the next monthly visit",
+    "Call 108 or take her to the nearest health facility now, and inform the ANM",
+    "Give a home remedy and wait 2 to 3 days"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ଗର୍ଭବତୀ ମହିଳାଙ୍କ BP 164/112। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ, କିମ୍ବା ତାଙ୍କୁ PHC କୁ ନେଇ ଚେକ୍-ଅପ୍ କରାନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ମାସିକ ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ତାଙ୍କୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ଘରୋଇ ଉପଚାର ଦେଇ 2 ରୁ 3 ଦିନ ଅପେକ୍ଷା କରନ୍ତୁ"
+   ]
+  },
+  "answer": 2,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-anc-03",
+  "topic": "nhm_anc",
+  "topic_en": "NHM: Pregnancy (ANC)",
+  "topic_or": "NHM: ଗର୍ଭାବସ୍ଥା ଯତ୍ନ (ANC)",
+  "en": {
+   "question": "A pregnant woman has bleeding from the vagina. What should the ASHA do?",
+   "options": [
+    "Call 108 or take her to the nearest health facility now, and inform the ANM",
+    "Ask her to rest at home and see if it stops by tomorrow",
+    "Nothing is needed now; check again at the next monthly visit",
+    "Inform the ANM within 24 hours, or take her to the PHC for a check-up"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ଗର୍ଭବତୀ ମହିଳାଙ୍କ ଯୋନିରୁ ରକ୍ତସ୍ରାବ ହେଉଛି। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ତାଙ୍କୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ଘରେ ବିଶ୍ରାମ ନେଇ କାଲି ସୁଦ୍ଧା ବନ୍ଦ ହେଉଛି କି ନାହିଁ ଦେଖିବାକୁ କୁହନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ମାସିକ ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ, କିମ୍ବା ତାଙ୍କୁ PHC କୁ ନେଇ ଚେକ୍-ଅପ୍ କରାନ୍ତୁ"
+   ]
+  },
+  "answer": 0,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-anc-04",
+  "topic": "nhm_anc",
+  "topic_en": "NHM: Pregnancy (ANC)",
+  "topic_or": "NHM: ଗର୍ଭାବସ୍ଥା ଯତ୍ନ (ANC)",
+  "en": {
+   "question": "A pregnant woman's Hb is 6.5 g/dL. What does this mean, and what should the ASHA do?",
+   "options": [
+    "Normal Hb in pregnancy: nothing is needed",
+    "Mild anaemia: check again after 3 months",
+    "Severe anaemia: call 108 or take her to the nearest health facility now",
+    "Tell her to stop the IFA tablets"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ଗର୍ଭବତୀ ମହିଳାଙ୍କ Hb 6.5 g/dL। ଏହାର ଅର୍ଥ କ'ଣ, ଏବଂ ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ଗର୍ଭାବସ୍ଥାରେ ଏହା ସାଧାରଣ Hb: କିଛି ଦରକାର ନାହିଁ",
+    "ସାମାନ୍ୟ ରକ୍ତହୀନତା: 3 ମାସ ପରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "ଗୁରୁତର ରକ୍ତହୀନତା: 108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ତାଙ୍କୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ",
+    "IFA ଟାବଲେଟ୍ ବନ୍ଦ କରିବାକୁ କୁହନ୍ତୁ"
+   ]
+  },
+  "answer": 2,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-anc-05",
+  "topic": "nhm_anc",
+  "topic_en": "NHM: Pregnancy (ANC)",
+  "topic_or": "NHM: ଗର୍ଭାବସ୍ଥା ଯତ୍ନ (ANC)",
+  "en": {
+   "question": "A pregnant woman's Hb is 9.5 g/dL. She has no danger sign. What should the ASHA do?",
+   "options": [
+    "Nothing is needed now; check again at the next monthly visit",
+    "Call 108 or take her to the nearest health facility now, and inform the ANM",
+    "Tell her to stop the IFA tablets",
+    "Inform the ANM within 24 hours, or take her to the PHC for a check-up"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ଗର୍ଭବତୀ ମହିଳାଙ୍କ Hb 9.5 g/dL। ତାଙ୍କର କୌଣସି ବିପଦ ସଙ୍କେତ ନାହିଁ। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ମାସିକ ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ତାଙ୍କୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "IFA ଟାବଲେଟ୍ ବନ୍ଦ କରିବାକୁ କୁହନ୍ତୁ",
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ, କିମ୍ବା ତାଙ୍କୁ PHC କୁ ନେଇ ଚେକ୍-ଅପ୍ କରାନ୍ତୁ"
+   ]
+  },
+  "answer": 3,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-anc-06",
+  "topic": "nhm_anc",
+  "topic_en": "NHM: Pregnancy (ANC)",
+  "topic_or": "NHM: ଗର୍ଭାବସ୍ଥା ଯତ୍ନ (ANC)",
+  "en": {
+   "question": "A pregnant woman has a body temperature of 38.4 °C. What should the ASHA do?",
+   "options": [
+    "Give a home remedy and wait 2 to 3 days",
+    "Inform the ANM within 24 hours, or take her to the PHC for a check-up",
+    "Nothing is needed now; check again at the next monthly visit",
+    "Call 108 or take her to the nearest health facility now, and inform the ANM"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ଗର୍ଭବତୀ ମହିଳାଙ୍କ ଶରୀର ତାପମାନ 38.4 °C। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ଘରୋଇ ଉପଚାର ଦେଇ 2 ରୁ 3 ଦିନ ଅପେକ୍ଷା କରନ୍ତୁ",
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ, କିମ୍ବା ତାଙ୍କୁ PHC କୁ ନେଇ ଚେକ୍-ଅପ୍ କରାନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ମାସିକ ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ତାଙ୍କୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ"
+   ]
+  },
+  "answer": 3,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-anc-07",
+  "topic": "nhm_anc",
+  "topic_en": "NHM: Pregnancy (ANC)",
+  "topic_or": "NHM: ଗର୍ଭାବସ୍ଥା ଯତ୍ନ (ANC)",
+  "en": {
+   "question": "A pregnant woman has a severe headache with blurred vision. What should the ASHA do?",
+   "options": [
+    "Call 108 or take her to the nearest health facility now, and inform the ANM",
+    "Tell her to sleep and see if the headache goes away",
+    "Nothing is needed now; check again at the next monthly visit",
+    "Inform the ANM within 24 hours, or take her to the PHC for a check-up"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ଗର୍ଭବତୀ ମହିଳାଙ୍କର ତୀବ୍ର ମୁଣ୍ଡବିନ୍ଧା ସହ ଝାପସା ଦେଖାଯାଉଛି। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ତାଙ୍କୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ଶୋଇବାକୁ କୁହନ୍ତୁ ଏବଂ ମୁଣ୍ଡବିନ୍ଧା ଭଲ ହେଉଛି କି ନାହିଁ ଦେଖନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ମାସିକ ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ, କିମ୍ବା ତାଙ୍କୁ PHC କୁ ନେଇ ଚେକ୍-ଅପ୍ କରାନ୍ତୁ"
+   ]
+  },
+  "answer": 0,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-anc-08",
+  "topic": "nhm_anc",
+  "topic_en": "NHM: Pregnancy (ANC)",
+  "topic_or": "NHM: ଗର୍ଭାବସ୍ଥା ଯତ୍ନ (ANC)",
+  "en": {
+   "question": "A pregnant woman is 17 years old. She has no danger sign today. What should the ASHA do?",
+   "options": [
+    "Call 108 or take her to the nearest health facility now, and inform the ANM",
+    "Inform the ANM within 24 hours, or take her to the PHC for a check-up",
+    "Nothing: age does not matter in pregnancy",
+    "Tell her to stop the IFA tablets"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ଗର୍ଭବତୀ ମହିଳାଙ୍କ ବୟସ 17 ବର୍ଷ। ଆଜି ତାଙ୍କର କୌଣସି ବିପଦ ସଙ୍କେତ ନାହିଁ। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ତାଙ୍କୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ, କିମ୍ବା ତାଙ୍କୁ PHC କୁ ନେଇ ଚେକ୍-ଅପ୍ କରାନ୍ତୁ",
+    "କିଛି ନୁହେଁ: ଗର୍ଭାବସ୍ଥାରେ ବୟସର କୌଣସି ପ୍ରଭାବ ନାହିଁ",
+    "IFA ଟାବଲେଟ୍ ବନ୍ଦ କରିବାକୁ କୁହନ୍ତୁ"
+   ]
+  },
+  "answer": 1,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-nb-01",
+  "topic": "nhm_newborn",
+  "topic_en": "NHM: Newborn (HBNC)",
+  "topic_or": "NHM: ନବଜାତ ଶିଶୁ ଯତ୍ନ (HBNC)",
+  "en": {
+   "question": "A newborn's temperature is 35.2 °C and she is not sucking. What should the ASHA do?",
+   "options": [
+    "Bathe the baby in warm water and wait",
+    "Inform the ANM within 24 hours; keep the baby warm skin-to-skin and breastfeed often",
+    "Call 108 or take the baby to the nearest health facility now; keep the baby warm skin-to-skin on the way",
+    "Give the baby water or honey"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ନବଜାତ ଶିଶୁର ତାପମାନ 35.2 °C ଏବଂ ସେ ଚୁଚୁମୁନାହିଁ। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ଶିଶୁକୁ ଉଷୁମ ପାଣିରେ ଗାଧୋଇ ଦେଇ ଅପେକ୍ଷା କରନ୍ତୁ",
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ; ଚର୍ମ ସହ ଚର୍ମ ଲଗାଇ ଶିଶୁକୁ ଗରମ ରଖନ୍ତୁ ଏବଂ ବାରମ୍ବାର ସ୍ତନ୍ୟପାନ କରାନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ଶିଶୁକୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ; ବାଟରେ ମା'ର ଛାତିରେ ଚର୍ମ ସହ ଚର୍ମ ଲଗାଇ ଶିଶୁକୁ ଗରମ ରଖନ୍ତୁ",
+    "ଶିଶୁକୁ ପାଣି କିମ୍ବା ମହୁ ଦିଅନ୍ତୁ"
+   ]
+  },
+  "answer": 2,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-nb-02",
+  "topic": "nhm_newborn",
+  "topic_en": "NHM: Newborn (HBNC)",
+  "topic_or": "NHM: ନବଜାତ ଶିଶୁ ଯତ୍ନ (HBNC)",
+  "en": {
+   "question": "A 5-day-old baby breathes 64 times in one minute. What should the ASHA do?",
+   "options": [
+    "Inform the ANM within 24 hours; keep the baby warm skin-to-skin and breastfeed often",
+    "Call 108 or take the child to the nearest health facility now, and inform the ANM",
+    "Nothing is needed now; check again at the next home visit",
+    "Give a home remedy and wait 2 to 3 days"
+   ]
+  },
+  "or": {
+   "question": "5 ଦିନର ଶିଶୁ 1 ମିନିଟ୍‌ରେ 64 ଥର ଶ୍ୱାସ ନେଉଛି। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ; ଚର୍ମ ସହ ଚର୍ମ ଲଗାଇ ଶିଶୁକୁ ଗରମ ରଖନ୍ତୁ ଏବଂ ବାରମ୍ବାର ସ୍ତନ୍ୟପାନ କରାନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ଶିଶୁକୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ଘର ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "ଘରୋଇ ଉପଚାର ଦେଇ 2 ରୁ 3 ଦିନ ଅପେକ୍ଷା କରନ୍ତୁ"
+   ]
+  },
+  "answer": 1,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-nb-03",
+  "topic": "nhm_newborn",
+  "topic_en": "NHM: Newborn (HBNC)",
+  "topic_or": "NHM: ନବଜାତ ଶିଶୁ ଯତ୍ନ (HBNC)",
+  "en": {
+   "question": "A newborn's temperature is 37.8 °C. What should the ASHA do?",
+   "options": [
+    "Nothing is needed now; check again at the next home visit",
+    "Wrap the baby in more blankets and wait",
+    "Inform the ANM within 24 hours; keep the baby warm skin-to-skin and breastfeed often",
+    "Call 108 or take the child to the nearest health facility now, and inform the ANM"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ନବଜାତ ଶିଶୁର ତାପମାନ 37.8 °C। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ଘର ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "ଶିଶୁକୁ ଅଧିକ କମ୍ବଳରେ ଘୋଡ଼ାଇ ଅପେକ୍ଷା କରନ୍ତୁ",
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ; ଚର୍ମ ସହ ଚର୍ମ ଲଗାଇ ଶିଶୁକୁ ଗରମ ରଖନ୍ତୁ ଏବଂ ବାରମ୍ବାର ସ୍ତନ୍ୟପାନ କରାନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ଶିଶୁକୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ"
+   ]
+  },
+  "answer": 3,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-nb-04",
+  "topic": "nhm_newborn",
+  "topic_en": "NHM: Newborn (HBNC)",
+  "topic_or": "NHM: ନବଜାତ ଶିଶୁ ଯତ୍ନ (HBNC)",
+  "en": {
+   "question": "A newborn weighs 2200 g and has no danger sign. What should the ASHA do?",
+   "options": [
+    "Inform the ANM within 24 hours; keep the baby warm skin-to-skin and breastfeed often",
+    "Call 108 or take the child to the nearest health facility now, and inform the ANM",
+    "Nothing is needed now; check again at the next home visit",
+    "Start formula milk instead of breast milk"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ନବଜାତ ଶିଶୁର ଓଜନ 2200 g ଏବଂ କୌଣସି ବିପଦ ସଙ୍କେତ ନାହିଁ। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ; ଚର୍ମ ସହ ଚର୍ମ ଲଗାଇ ଶିଶୁକୁ ଗରମ ରଖନ୍ତୁ ଏବଂ ବାରମ୍ବାର ସ୍ତନ୍ୟପାନ କରାନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ଶିଶୁକୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ଘର ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "ମା' କ୍ଷୀର ବଦଳରେ ବଜାର ଦୁଧ (formula) ଆରମ୍ଭ କରନ୍ତୁ"
+   ]
+  },
+  "answer": 0,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-nb-05",
+  "topic": "nhm_newborn",
+  "topic_en": "NHM: Newborn (HBNC)",
+  "topic_or": "NHM: ନବଜାତ ଶିଶୁ ଯତ୍ନ (HBNC)",
+  "en": {
+   "question": "A newborn weighs 1700 g. What should the ASHA do?",
+   "options": [
+    "Inform the ANM within 24 hours; keep the baby warm skin-to-skin and breastfeed often",
+    "Nothing is needed now; check again at the next home visit",
+    "Call 108 or take the baby to the nearest health facility now; keep the baby warm skin-to-skin on the way",
+    "Start formula milk instead of breast milk"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ନବଜାତ ଶିଶୁର ଓଜନ 1700 g। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ; ଚର୍ମ ସହ ଚର୍ମ ଲଗାଇ ଶିଶୁକୁ ଗରମ ରଖନ୍ତୁ ଏବଂ ବାରମ୍ବାର ସ୍ତନ୍ୟପାନ କରାନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ଘର ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ଶିଶୁକୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ; ବାଟରେ ମା'ର ଛାତିରେ ଚର୍ମ ସହ ଚର୍ମ ଲଗାଇ ଶିଶୁକୁ ଗରମ ରଖନ୍ତୁ",
+    "ମା' କ୍ଷୀର ବଦଳରେ ବଜାର ଦୁଧ (formula) ଆରମ୍ଭ କରନ୍ତୁ"
+   ]
+  },
+  "answer": 2,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-nb-06",
+  "topic": "nhm_newborn",
+  "topic_en": "NHM: Newborn (HBNC)",
+  "topic_or": "NHM: ନବଜାତ ଶିଶୁ ଯତ୍ନ (HBNC)",
+  "en": {
+   "question": "A 4-day-old baby has yellow palms and soles. What should the ASHA do?",
+   "options": [
+    "Keep the baby in the sun and wait",
+    "Call 108 or take the child to the nearest health facility now, and inform the ANM",
+    "Nothing is needed now; check again at the next home visit",
+    "Inform the ANM within 24 hours; keep the baby warm skin-to-skin and breastfeed often"
+   ]
+  },
+  "or": {
+   "question": "4 ଦିନର ଶିଶୁର ପାପୁଲି ଓ ପାଦତଳି ହଳଦିଆ। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ଶିଶୁକୁ ଖରାରେ ରଖି ଅପେକ୍ଷା କରନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ଶିଶୁକୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ଘର ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ; ଚର୍ମ ସହ ଚର୍ମ ଲଗାଇ ଶିଶୁକୁ ଗରମ ରଖନ୍ତୁ ଏବଂ ବାରମ୍ବାର ସ୍ତନ୍ୟପାନ କରାନ୍ତୁ"
+   ]
+  },
+  "answer": 1,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-nb-07",
+  "topic": "nhm_newborn",
+  "topic_en": "NHM: Newborn (HBNC)",
+  "topic_or": "NHM: ନବଜାତ ଶିଶୁ ଯତ୍ନ (HBNC)",
+  "en": {
+   "question": "Up to what age should a baby get only breast milk (nothing else, not even water)?",
+   "options": [
+    "1 month",
+    "6 months",
+    "3 months",
+    "1 year"
+   ]
+  },
+  "or": {
+   "question": "ଶିଶୁକୁ କେଉଁ ବୟସ ପର୍ଯ୍ୟନ୍ତ କେବଳ ମା' କ୍ଷୀର ଦେବା ଉଚିତ (ଅନ୍ୟ କିଛି ନୁହେଁ, ପାଣି ମଧ୍ୟ ନୁହେଁ)?",
+   "options": [
+    "1 ମାସ",
+    "6 ମାସ",
+    "3 ମାସ",
+    "1 ବର୍ଷ"
+   ]
+  },
+  "answer": 1,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-nb-08",
+  "topic": "nhm_newborn",
+  "topic_en": "NHM: Newborn (HBNC)",
+  "topic_or": "NHM: ନବଜାତ ଶିଶୁ ଯତ୍ନ (HBNC)",
+  "en": {
+   "question": "A baby was born at home. On which days should the ASHA make HBNC home visits?",
+   "options": [
+    "Only on day 7 and day 42",
+    "Every day for the first 42 days",
+    "Only when the family calls",
+    "On day 1, 3, 7, 14, 21, 28 and 42"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ଶିଶୁ ଘରେ ଜନ୍ମ ହୋଇଛି। ASHA କେଉଁ କେଉଁ ଦିନ HBNC ଘର ପରିଦର୍ଶନ କରିବେ?",
+   "options": [
+    "କେବଳ ଦିନ 7 ଓ ଦିନ 42",
+    "ପ୍ରଥମ 42 ଦିନ ପ୍ରତିଦିନ",
+    "କେବଳ ପରିବାର ଡାକିଲେ",
+    "ଦିନ 1, 3, 7, 14, 21, 28 ଓ 42 ରେ"
+   ]
+  },
+  "answer": 3,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-ch-01",
+  "topic": "nhm_child",
+  "topic_en": "NHM: Sick child (IMNCI)",
+  "topic_or": "NHM: ଅସୁସ୍ଥ ଶିଶୁ (IMNCI)",
+  "en": {
+   "question": "An 8-month-old child breathes 52 times in one minute. There is no chest indrawing and no other danger sign. What should the ASHA do?",
+   "options": [
+    "Nothing is needed now; check again at the next home visit",
+    "Inform the ANM within 24 hours, or take the child to the PHC for a check-up",
+    "Call 108 or take the child to the nearest health facility now, and inform the ANM",
+    "Give a home remedy and wait 2 to 3 days"
+   ]
+  },
+  "or": {
+   "question": "8 ମାସର ଶିଶୁ 1 ମିନିଟ୍‌ରେ 52 ଥର ଶ୍ୱାସ ନେଉଛି। ଛାତି ଭିତରକୁ ପଶୁନାହିଁ ଏବଂ ଅନ୍ୟ କୌଣସି ବିପଦ ସଙ୍କେତ ନାହିଁ। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ଘର ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ, କିମ୍ବା ଶିଶୁକୁ PHC କୁ ନେଇ ଚେକ୍-ଅପ୍ କରାନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ଶିଶୁକୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ଘରୋଇ ଉପଚାର ଦେଇ 2 ରୁ 3 ଦିନ ଅପେକ୍ଷା କରନ୍ତୁ"
+   ]
+  },
+  "answer": 1,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-ch-02",
+  "topic": "nhm_child",
+  "topic_en": "NHM: Sick child (IMNCI)",
+  "topic_or": "NHM: ଅସୁସ୍ଥ ଶିଶୁ (IMNCI)",
+  "en": {
+   "question": "For a child aged 1 to 5 years, fast breathing means how many breaths per minute or more?",
+   "options": [
+    "30",
+    "40",
+    "50",
+    "60"
+   ]
+  },
+  "or": {
+   "question": "1 ରୁ 5 ବର୍ଷର ଶିଶୁ ପାଇଁ, ପ୍ରତି ମିନିଟ୍‌ରେ କେତେ କିମ୍ବା ତାହାଠାରୁ ଅଧିକ ଶ୍ୱାସକୁ ଦ୍ରୁତ ଶ୍ୱାସ କୁହାଯାଏ?",
+   "options": [
+    "30",
+    "40",
+    "50",
+    "60"
+   ]
+  },
+  "answer": 1,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-ch-03",
+  "topic": "nhm_child",
+  "topic_en": "NHM: Sick child (IMNCI)",
+  "topic_or": "NHM: ଅସୁସ୍ଥ ଶିଶୁ (IMNCI)",
+  "en": {
+   "question": "When a 2-year-old child breathes in, the lower chest pulls in (chest indrawing). What should the ASHA do?",
+   "options": [
+    "Inform the ANM within 24 hours, or take the child to the PHC for a check-up",
+    "Give a home remedy and wait 2 to 3 days",
+    "Call 108 or take the child to the nearest health facility now, and inform the ANM",
+    "Nothing is needed now; check again at the next home visit"
+   ]
+  },
+  "or": {
+   "question": "2 ବର୍ଷର ଶିଶୁ ଶ୍ୱାସ ନେଲାବେଳେ ଛାତି ତଳ ଭାଗ ଭିତରକୁ ପଶିଯାଉଛି। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ, କିମ୍ବା ଶିଶୁକୁ PHC କୁ ନେଇ ଚେକ୍-ଅପ୍ କରାନ୍ତୁ",
+    "ଘରୋଇ ଉପଚାର ଦେଇ 2 ରୁ 3 ଦିନ ଅପେକ୍ଷା କରନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ଶିଶୁକୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ଘର ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ"
+   ]
+  },
+  "answer": 2,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-ch-04",
+  "topic": "nhm_child",
+  "topic_en": "NHM: Sick child (IMNCI)",
+  "topic_or": "NHM: ଅସୁସ୍ଥ ଶିଶୁ (IMNCI)",
+  "en": {
+   "question": "A 1-year-old child is not able to drink or breastfeed. What should the ASHA do?",
+   "options": [
+    "Call 108 or take the child to the nearest health facility now, and inform the ANM",
+    "Give ORS at home and wait",
+    "Inform the ANM within 24 hours, or take the child to the PHC for a check-up",
+    "Nothing is needed now; check again at the next home visit"
+   ]
+  },
+  "or": {
+   "question": "1 ବର୍ଷର ଶିଶୁ ପିଇପାରୁନାହିଁ କିମ୍ବା ସ୍ତନ୍ୟପାନ କରିପାରୁନାହିଁ। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ଶିଶୁକୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ଘରେ ORS ଦେଇ ଅପେକ୍ଷା କରନ୍ତୁ",
+    "ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ, କିମ୍ବା ଶିଶୁକୁ PHC କୁ ନେଇ ଚେକ୍-ଅପ୍ କରାନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ଘର ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ"
+   ]
+  },
+  "answer": 0,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-ch-05",
+  "topic": "nhm_child",
+  "topic_en": "NHM: Sick child (IMNCI)",
+  "topic_or": "NHM: ଅସୁସ୍ଥ ଶିଶୁ (IMNCI)",
+  "en": {
+   "question": "A child with diarrhoea has sunken eyes and drinks poorly. What should the ASHA do?",
+   "options": [
+    "Give ORS and zinc as per the programme, and inform the ANM within 24 hours",
+    "Call 108 or take the child to the nearest health facility now, and inform the ANM",
+    "Nothing is needed now; check again at the next home visit",
+    "Stop all fluids until the diarrhoea stops"
+   ]
+  },
+  "or": {
+   "question": "ତରଳ ଝାଡ଼ା ହେଉଥିବା ଶିଶୁର ଆଖି ଭିତରକୁ ପଶିଯାଇଛି ଏବଂ ସେ ଠିକ୍ ଭାବେ ପିଉନାହିଁ। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "କାର୍ଯ୍ୟକ୍ରମ ଅନୁଯାୟୀ ORS ଏବଂ ଜିଙ୍କ ଦିଅନ୍ତୁ, ଏବଂ ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ଶିଶୁକୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ଘର ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "ଝାଡ଼ା ବନ୍ଦ ହେବା ପର୍ଯ୍ୟନ୍ତ ସବୁ ପାନୀୟ ବନ୍ଦ କରନ୍ତୁ"
+   ]
+  },
+  "answer": 1,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-ch-06",
+  "topic": "nhm_child",
+  "topic_en": "NHM: Sick child (IMNCI)",
+  "topic_or": "NHM: ଅସୁସ୍ଥ ଶିଶୁ (IMNCI)",
+  "en": {
+   "question": "A child with diarrhoea is restless and drinks eagerly. There is no danger sign. What should the ASHA do?",
+   "options": [
+    "Stop all fluids until the diarrhoea stops",
+    "Call 108 or take the child to the nearest health facility now, and inform the ANM",
+    "Nothing is needed now; check again at the next home visit",
+    "Give ORS and zinc as per the programme, and inform the ANM within 24 hours"
+   ]
+  },
+  "or": {
+   "question": "ତରଳ ଝାଡ଼ା ହେଉଥିବା ଶିଶୁ ଅସ୍ଥିର ଏବଂ ଆଗ୍ରହରେ ପିଉଛି। କୌଣସି ବିପଦ ସଙ୍କେତ ନାହିଁ। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ଝାଡ଼ା ବନ୍ଦ ହେବା ପର୍ଯ୍ୟନ୍ତ ସବୁ ପାନୀୟ ବନ୍ଦ କରନ୍ତୁ",
+    "108 କୁ ଡାକନ୍ତୁ କିମ୍ବା ଶିଶୁକୁ ଏବେ ନିକଟସ୍ଥ ସ୍ୱାସ୍ଥ୍ୟ କେନ୍ଦ୍ରକୁ ନେଇଯାନ୍ତୁ, ଏବଂ ANM କୁ ଜଣାନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ଘର ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "କାର୍ଯ୍ୟକ୍ରମ ଅନୁଯାୟୀ ORS ଏବଂ ଜିଙ୍କ ଦିଅନ୍ତୁ, ଏବଂ ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ"
+   ]
+  },
+  "answer": 3,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-ch-07",
+  "topic": "nhm_child",
+  "topic_en": "NHM: Sick child (IMNCI)",
+  "topic_or": "NHM: ଅସୁସ୍ଥ ଶିଶୁ (IMNCI)",
+  "en": {
+   "question": "One packet of ORS should be mixed in how much clean drinking water?",
+   "options": [
+    "1 glass (about 200 ml)",
+    "Half a litre",
+    "1 litre",
+    "2 litres"
+   ]
+  },
+  "or": {
+   "question": "ଗୋଟିଏ ପ୍ୟାକେଟ୍ ORS କେତେ ସଫା ପିଇବା ପାଣିରେ ମିଶାଇବା ଉଚିତ?",
+   "options": [
+    "1 ଗ୍ଲାସ (ପ୍ରାୟ 200 ml)",
+    "ଅଧା ଲିଟର",
+    "1 ଲିଟର",
+    "2 ଲିଟର"
+   ]
+  },
+  "answer": 2,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ },
+ {
+  "id": "nhm-ch-08",
+  "topic": "nhm_child",
+  "topic_en": "NHM: Sick child (IMNCI)",
+  "topic_or": "NHM: ଅସୁସ୍ଥ ଶିଶୁ (IMNCI)",
+  "en": {
+   "question": "A child has had a cough for more than 14 days. What should the ASHA do?",
+   "options": [
+    "Give a home remedy and wait 2 to 3 days",
+    "Possible TB: inform the ANM within 24 hours and refer for a sputum test",
+    "Nothing is needed now; check again at the next home visit",
+    "Give cough syrup for 1 more week"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ଶିଶୁର 14 ଦିନରୁ ଅଧିକ ଦିନ ଧରି କାଶ ହେଉଛି। ASHA କ'ଣ କରିବେ?",
+   "options": [
+    "ଘରୋଇ ଉପଚାର ଦେଇ 2 ରୁ 3 ଦିନ ଅପେକ୍ଷା କରନ୍ତୁ",
+    "TB ସନ୍ଦେହ: ANM କୁ 24 ଘଣ୍ଟା ମଧ୍ୟରେ ଜଣାନ୍ତୁ ଏବଂ କଫ (sputum) ପରୀକ୍ଷା ପାଇଁ ପଠାନ୍ତୁ",
+    "ଏବେ କିଛି ଦରକାର ନାହିଁ; ପରବର୍ତ୍ତୀ ଘର ପରିଦର୍ଶନରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ",
+    "ଆଉ 1 ସପ୍ତାହ କାଶ ସିରପ୍ ଦିଅନ୍ତୁ"
+   ]
+  },
+  "answer": 1,
+  "source": "NHM ASHA Module 6–7 / HBNC / IMNCI (paraphrased)"
+ }
+]

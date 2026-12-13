@@ -5,6 +5,8 @@ import Markdown from "@/components/Markdown";
 import { TermLensText } from "@/components/TermLens";
 import ReferralBanner from "@/components/ReferralBanner";
 import { accuracy, pickNext, record, type Stats } from "@/lib/adaptive";
+import ReportOdia from "@/components/ReportOdia";
+import Flashcards from "@/components/practice/Flashcards";
 
 export type PracticeQ = {
   id: string;
@@ -43,6 +45,7 @@ export default function PracticeClient({ questions, topics }: { questions: Pract
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [answered, setAnswered] = useState(0);
+  const [mode, setMode] = useState<"adaptive" | "flash">("adaptive");
 
   const topicOf = useMemo(() => new Map(topics.map((t) => [t.key, t])), [topics]);
 
@@ -124,6 +127,28 @@ export default function PracticeClient({ questions, topics }: { questions: Pract
         </p>
       </div>
 
+      <div role="tablist" aria-label="Practice mode" className="flex flex-wrap gap-2">
+        {([
+          ["adaptive", "Adaptive", "ଅଭ୍ୟାସ"],
+          ["flash", "Flashcards", "ଶବ୍ଦ କାର୍ଡ"],
+        ] as const).map(([k, en, or]) => (
+          <button
+            key={k}
+            type="button"
+            role="tab"
+            aria-selected={mode === k}
+            onClick={() => setMode(k)}
+            className={`min-h-11 rounded-full px-4 py-2 font-medium border ${mode === k ? "bg-brand text-white border-brand" : "border-brand/30 text-brand hover:bg-brand-soft"}`}
+          >
+            {en} · <span className="odia">{or}</span>
+          </button>
+        ))}
+      </div>
+
+      {mode === "flash" ? (
+        <Flashcards />
+      ) : (
+      <>
       {!q ? (
         <p className="rounded-2xl bg-white p-6 text-muted border border-black/5">Loading a question…</p>
       ) : (
@@ -246,6 +271,7 @@ export default function PracticeClient({ questions, topics }: { questions: Pract
               )}
             </section>
           )}
+          <ReportOdia key={q.id} where="practice" itemId={q.id} odiaText={`${q.or.question}\n${q.or.options.join(" | ")}`} />
         </article>
       )}
 
@@ -289,6 +315,8 @@ export default function PracticeClient({ questions, topics }: { questions: Pract
           Reset my progress
         </button>
       </section>
+      </>
+      )}
     </div>
   );
 }
