@@ -1,10 +1,13 @@
 import "server-only";
+import { readFileSync } from "fs";
+import path from "path";
 // Static import: bundled at build time so it always ships with the Vercel function.
 import rawLexicon from "@/data/term_lexicon.json";
 
 /**
  * Term Lens: finds Odia science terms in a piece of text and maps them to English,
- * using the 787-term lexicon generated with Adaption Invent.
+ * using the 787-term science lexicon generated with Adaption Invent, or the
+ * health lexicon (data/health_lexicon.json) when it exists.
  *
  * The detection rule mirrors pipeline/eval_mcq.py `hints_for` exactly, so what the
  * app sends to the model is what the eval measured:
@@ -21,17 +24,42 @@ export type TermInfo = LexEntry & { term: string };
 
 const MAX_HINTS = 8;
 
-const LEX: Record<string, LexEntry> = {};
-for (const [k, v] of Object.entries(rawLexicon as Record<string, Partial<LexEntry>>)) {
-  if (!v || typeof v.en !== "string" || !v.en.trim()) continue;
-  LEX[k] = { en: v.en.trim(), def: typeof v.def === "string" ? v.def : "", confuse: typeof v.confuse === "string" ? v.confuse : "" };
-}
-// Array.prototype.sort is stable, matching Python's sorted(..., reverse=True) on ties.
-const ORDER = Object.keys(LEX)
-  .filter((t) => t.length >= 3)
-  .sort((a, b) => b.length - a.length);
+export type Domain = "health" | "science";
 
-export const LEXICON_SIZE = Object.keys(LEX).length;
+type Lexicon = { lex: Record<string, LexEntry>; order: string[] };
+
+function build(raw: unknown): Lexicon {
+  const lex: Record<string, LexEntry> = {};
+  for (const [k, v] of Object.entries((raw ?? {}) as Record<string, Partial<LexEntry>>)) {
+    if (!v || typeof v.en !== "string" || !v.en.trim()) continue;
+    lex[k] = { en: v.en.trim(), def: typeof v.def === "string" ? v.def : "", confuse: typeof v.confuse === "string" ? v.confuse : "" };
+  }
+  // Array.prototype.sort is stable, matching Python's sorted(..., reverse=True) on ties.
+  const order = Object.keys(lex)
+    .filter((t) => t.length >= 3)
+    .sort((a, b) => b.length - a.length);
+  return { lex, order };
+}
+
+const SCIENCE = build(rawLexicon);
+
+/** Health lexicon: data/health_lexicon.json when present (same shape), else the science lexicon. */
+function loadHealth(): { lexicon: Lexicon; own: boolean } {
+  try {
+    const raw = JSON.parse(readFileSync(path.join(process.cwd(), "data", "health_lexicon.json"), "utf8"));
+    const lexicon = build(raw);
+    if (lexicon.order.length > 0) return { lexicon, own: true };
+  } catch {
+    // missing or malformed: fall back
+  }
+  return { lexicon: SCIENCE, own: false };
+}
+const HEALTH = loadHealth();
+
+const pick = (d: Domain) => (d === "science" ? SCIENCE : HEALTH.lexicon);
+
+export const LEXICON_SIZE = Object.keys(SCIENCE.lex).length;
+export const HEALTH_LEXICON_SIZE = HEALTH.own ? Object.keys(HEALTH.lexicon.lex).length : 0;
 
 function isOdia(ch: string | undefined): boolean {
   if (!ch) return false;
@@ -49,8 +77,9 @@ function searchBoundary(s: string, term: string, from = 0, ok?: (i: number) => b
   return -1;
 }
 
-export function findTerms(text: string): TermHit[] {
+export function findTerms(text: string, domain: Domain = "health"): TermHit[] {
   if (!text) return [];
+  const { lex: LEX, order: ORDER } = pick(domain);
   // 1. Detection: identical to the eval (string blanking on a working copy).
   const found: string[] = [];
   let low = text;
@@ -74,9 +103,9 @@ export function findTerms(text: string): TermHit[] {
 }
 
 /** The system message the eval adds in --hints mode (same wording), or null when nothing matched. */
-export function termHintMessage(hits: { term: string; en: string }[]): string | null {
+export function termHintMessage(hits: { term: string; en: string }[], domain: Domain = "health"): string | null {
   if (hits.length === 0) return null;
-  return "Odia science term hints (Odia = English): " + hits.map((h) => `${h.term} = ${h.en}`).join("; ");
+  return (domain === "science" ? "Odia science term hints (Odia = English): " : "Odia health term hints (Odia = English): ") + hits.map((h) => `${h.term} = ${h.en}`).join("; ");
 }
 
 /** Public shape returned to the client (no offsets). */

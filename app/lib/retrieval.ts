@@ -3,15 +3,17 @@ import { promises as fs } from "fs";
 import path from "path";
 
 /**
- * Optional retrieval over data/odia_context.jsonl (Adaption-invented Odia
- * explanations / glossary). Simple keyword overlap, top-k. If the file is
- * absent, retrieval is a no-op.
+ * Optional retrieval over a data/*.jsonl file: health_notes.jsonl (Adaption ASHA
+ * notes, {"prompt","completion"} per line; the default) or odia_context.jsonl
+ * (science notes). Simple keyword overlap, top-k. If the file is absent,
+ * retrieval is a no-op and groundingAvailable is false.
  */
-const FILE = path.join(process.cwd(), "data", "odia_context.jsonl");
+export type ContextFile = "health_notes.jsonl" | "odia_context.jsonl";
+const fileFor = (f: ContextFile) => path.join(process.cwd(), "data", f);
 const MAX_ROW_CHARS = 1200;
 
 type Row = { text: string; tokens: Set<string> };
-let cache: { mtimeMs: number; rows: Row[] } | null = null;
+const caches = new Map<string, { mtimeMs: number; rows: Row[] }>();
 
 function tokenize(s: string): string[] {
   return s
@@ -35,7 +37,9 @@ function rowText(obj: unknown): string {
   return "";
 }
 
-async function load(): Promise<Row[]> {
+async function load(name: ContextFile): Promise<Row[]> {
+  const FILE = fileFor(name);
+  const cache = caches.get(FILE) ?? null;
   let stat;
   try {
     stat = await fs.stat(FILE);
@@ -55,17 +59,17 @@ async function load(): Promise<Row[]> {
       // skip malformed line
     }
   }
-  cache = { mtimeMs: stat.mtimeMs, rows };
+  caches.set(FILE, { mtimeMs: stat.mtimeMs, rows });
   return rows;
 }
 
 /** True when the Adaption Odia notes file is present and has at least one row. */
-export async function contextAvailable(): Promise<boolean> {
-  return (await load()).length > 0;
+export async function contextAvailable(file: ContextFile = "health_notes.jsonl"): Promise<boolean> {
+  return (await load(file)).length > 0;
 }
 
-export async function retrieve(query: string, k = 3): Promise<string[]> {
-  const rows = await load();
+export async function retrieve(query: string, k = 3, file: ContextFile = "health_notes.jsonl"): Promise<string[]> {
+  const rows = await load(file);
   if (rows.length === 0) return [];
   const q = new Set(tokenize(query));
   if (q.size === 0) return [];

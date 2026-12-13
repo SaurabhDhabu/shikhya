@@ -15,7 +15,7 @@ const EN_LETTERS = ["A", "B", "C", "D"];
 
 type Explain = { text: string; prune: unknown; mock: boolean; hints: number } | null;
 
-export default function PracticeClient({ questions }: { questions: Question[] }) {
+export default function ScienceClient({ questions }: { questions: Question[] }) {
   const [subject, setSubject] = useState<Question["subject"]>("Physics");
   const [idx, setIdx] = useState(0);
   const [showEn, setShowEn] = useState(false);
@@ -71,7 +71,7 @@ export default function PracticeClient({ questions }: { questions: Question[] })
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-semibold">Practice</h1>
+        <h1 className="text-2xl font-semibold">Science practice (method validation set)</h1>
         <p className="odia text-muted">ଗୋଟିଏ ପ୍ରଶ୍ନ, ଗୋଟିଏ ପଦକ୍ଷେପ</p>
       </div>
 

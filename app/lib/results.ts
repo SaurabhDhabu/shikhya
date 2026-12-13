@@ -17,7 +17,22 @@ const Schema = z.object({
     z.object({ or_acc_with_context: num, n: opt(num), p_value: opt(num), fixed: opt(num), broke: opt(num) }),
   ),
   // Term Lens: Odia accuracy with lexicon term hints, and with hints + Adaption notes.
-  e3: opt(z.object({ or_acc_hints: num, or_acc_hints_ctx: opt(num), n: opt(num) })),
+  e3: opt(
+    z.object({
+      or_acc_hints: num,
+      or_acc_hints_ctx: opt(num),
+      n: opt(num),
+      hints: opt(z.object({ fixed: opt(num), broke: opt(num), p_value: opt(num) })),
+      hints_ctx: opt(z.object({ fixed: opt(num), broke: opt(num), p_value: opt(num) })),
+    }),
+  ),
+  // ASHA health set (300 MedMCQA questions, Odia by Adaption). Written by the health eval when it finishes.
+  health: opt(
+    z.object({
+      e1: opt(z.object({ en_acc: num, or_acc: num, n: opt(num), model: opt(z.string().max(120)) })),
+      e4: opt(z.object({ fidelity_pct: num, n: opt(num), judge_model: opt(z.string().max(120)) })),
+    }),
+  ),
   e4: opt(
     z.object({
       fidelity_pct: num,
@@ -64,3 +79,15 @@ export function headlineGap(r: Results): { en: number; or: number; gap: number; 
   const or = toPct(r.e1.or_acc);
   return { en, or, gap: en - or, n: r.e1.n };
 }
+
+/** The health (ASHA) English vs Odia gap, or null while the health eval is still running. */
+export function healthGap(r: Results): { en: number; or: number; gap: number; n?: number; model?: string } | null {
+  const e = r.health?.e1;
+  if (!e) return null;
+  const en = toPct(e.en_acc);
+  const or = toPct(e.or_acc);
+  return { en, or, gap: en - or, n: e.n, model: e.model };
+}
+
+/** Published benchmark, not ours: MILU (arXiv 2411.02538, NAACL 2025), 5-shot, general knowledge. */
+export const MILU = { model: "GPT-4o-mini", en: 70.52, or: 47.31, cite: "MILU benchmark, arXiv 2411.02538 (NAACL 2025)" } as const;
