@@ -1,1 +1,30 @@
-{}
+{
+ "e1": {
+  "en_acc": 0.9663299663299664,
+  "or_acc": 0.7643097643097643,
+  "n": 297,
+  "model": "openai/gpt-4o-mini via Prune"
+ },
+ "prune": {
+  "calls": 594,
+  "cache_hits": 2,
+  "total_cost_usd": 0.013791,
+  "saved_usd": 6.3e-05
+ },
+ "translation_qc": {
+  "pairs": 300,
+  "unpaired": 0,
+  "parse_fail": 0,
+  "duplicate_options": 3,
+  "answer_letter_changed": 0,
+  "usable": 297
+ },
+ "e2": {
+  "or_acc_with_context": 0.8013468013468014,
+  "n": 297,
+  "fixed": 26,
+  "broke": 15,
+  "p_value": 0.117,
+  "note": "Adaption Invent Odia explanation notes, top-3 IDF retrieval, gpt-4o-mini via Prune; McNemar exact test vs plain Odia"
+ }
+}

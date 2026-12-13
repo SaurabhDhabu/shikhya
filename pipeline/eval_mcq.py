@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 root = pathlib.Path(__file__).resolve().parent.parent; load_dotenv(root / '.env')
 from openai import OpenAI
 ap = argparse.ArgumentParser(); ap.add_argument('--lang', required=True); ap.add_argument('--context', action='store_true')
-ap.add_argument('--limit', type=int, default=0); ap.add_argument('--retry-errors', action='store_true'); ap.add_argument('--model', default=os.getenv('LLM_MODEL', 'gpt-4o-mini'))
+ap.add_argument('--limit', type=int, default=0); ap.add_argument('--retry-errors', action='store_true'); ap.add_argument('--hints', action='store_true'); ap.add_argument('--model', default=os.getenv('LLM_MODEL', 'gpt-4o-mini'))
 a = ap.parse_args()
 cli = OpenAI(base_url=os.getenv('PRUNE_BASE_URL', 'https://api.withprune.com/v1'), api_key=os.environ['PRUNE_API_KEY'])
 items = [json.loads(l) for l in (root / 'data/eval_set.jsonl').read_text().splitlines() if l.strip()]
@@ -16,10 +16,27 @@ ctx_rows = []
 if a.context:
     p = root / 'data/odia_context.jsonl'
     ctx_rows = [json.loads(l) for l in p.read_text().splitlines() if l.strip()]
+TOK = re.compile(r"[\w\u0B00-\u0B7F]+")
+def toks(t): return {w for w in TOK.findall(t.lower()) if len(w) > 1}
+import math
+ctx_toks = [toks(r.get('prompt', '') + ' ' + r.get('completion', '')) for r in ctx_rows]
+df = {}
+for ts in ctx_toks:
+    for w in ts: df[w] = df.get(w, 0) + 1
+idf = {w: math.log((len(ctx_rows) + 1) / (c + 0.5)) for w, c in df.items()}
 def top_ctx(q, k=3):
-    qs = set(re.findall(r'\w+', q.lower()))
-    sc = sorted(ctx_rows, key=lambda r: -len(qs & set(re.findall(r'\w+', (r.get('prompt', '') + ' ' + r.get('completion', '')).lower()))))
-    return sc[:k]
+    qs = toks(q)
+    sc = sorted(range(len(ctx_rows)), key=lambda i: -sum(idf.get(w, 0) for w in qs & ctx_toks[i]))
+    return [ctx_rows[i] for i in sc[:k]]
+LEX = json.loads((root / 'app/data/term_lexicon.json').read_text()) if a.hints else {}
+LEX_ORDER = sorted((t for t in LEX if len(t) >= 3), key=len, reverse=True)
+def hints_for(text):
+    found, low = [], text
+    for t in LEX_ORDER:
+        m = re.search(r'(?<![\u0B00-\u0B7F])' + re.escape(t), low)
+        if m:
+            found.append(f"{t} = {LEX[t]['en']}"); low = low.replace(t, ' ')
+    return found[:8]
 SYS = {'en': 'Answer the multiple-choice science question. Reply with only the letter A, B, C or D.',
        'or': 'ଏହି ବହୁବିକଳ୍ପ ବିଜ୍ଞାନ ପ୍ରଶ୍ନର ଉତ୍ତର ଦିଅ। Reply with only the letter A, B, C or D.'}
 def ask(it):
@@ -28,6 +45,9 @@ def ask(it):
     if a.context:
         ex = '\n\n'.join(f"Q: {r.get('prompt','')}\nA: {r.get('completion','')}" for r in top_ctx(body))
         msgs.append({'role': 'system', 'content': 'Reference Odia science notes:\n' + ex})
+    if a.hints:
+        h = hints_for(body)
+        if h: msgs.append({'role': 'system', 'content': 'Odia science term hints (Odia = English): ' + '; '.join(h)})
     msgs.append({'role': 'user', 'content': body})
     for t in range(6):
         try:
@@ -38,7 +58,7 @@ def ask(it):
         except Exception as e:
             time.sleep(15 if '429' in str(e) else 2 * (t + 1)); err = str(e)
     return {'id': it['id'], 'pred': -1, 'answer': it['answer'], 'error': err}
-tag = f"{a.lang}{'_ctx' if a.context else ''}_{a.model.replace('/', '-')}"
+tag = f"{a.lang}{'_ctx' if a.context else ''}{'_hints' if a.hints else ''}{os.getenv('CTX_TAG', '')}_{a.model.replace('/', '-')}"
 prev_f = root / f'data/results/{tag}.json'
 if a.retry_errors and prev_f.exists():
     prev = {x['id']: x for x in json.loads(prev_f.read_text())['items']}
