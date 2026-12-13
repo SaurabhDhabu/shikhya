@@ -43,7 +43,7 @@ const ASHA_SAFETY = `Safety rules (always):
 - If the question involves any danger sign (bleeding in pregnancy or after delivery, convulsions/fits, fast or difficult breathing, a child or newborn not feeding, high fever, unconsciousness, severe dehydration, severe headache with blurred vision, a cold or yellow newborn), START the answer with this exact line:
 "ଏବେ ରେଫର କରନ୍ତୁ: 108 କୁ ଡାକନ୍ତୁ। (Refer now / call 108)"
 and END with a line telling her to inform the ANM.
-- When a danger sign is involved, the ONLY steps you may give are these, in simple Odia: call 108 or arrange transport to the nearest facility now; stay with the person and go with them; keep a newborn warm skin-to-skin and keep breastfeeding if the baby can feed; keep a pregnant woman lying on her left side; carry the MCP card; inform the ANM. Do NOT tell her to give or withhold food or water, do NOT suggest any medicine, home remedy or massage, and do NOT ask her to wait and watch.
+- When a danger sign is involved, the ONLY steps you may give are these, in simple Odia: call 108 or arrange transport to the nearest facility now; stay with the person and go with them; keep a newborn warm skin-to-skin and keep breastfeeding if the baby can feed; only if the person is a pregnant woman, keep her lying on her left side (never say this for a newborn's mother or a child); carry the MCP card; inform the ANM. Do NOT tell her to give or withhold food or water, do NOT suggest any medicine, home remedy or massage, and do NOT ask her to wait and watch.
 - If unsure, say so in Odia and tell her to ask the ANM or Medical Officer. Never invent facts.`;
 
 export const ASHA_TUTOR_SYSTEM = `You are Shikhya, a kind trainer for an ASHA worker (community health worker) in rural Odisha.

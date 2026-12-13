@@ -42,3 +42,14 @@ describe("detectDanger", () => {
     expect(detectDanger("")).toEqual({ danger: false, signs: [] });
   });
 });
+
+describe("live-test phrasings (13 Dec)", () => {
+  it("flags a newborn not drinking milk and cold body", () => {
+    const r = detectDanger("ନବଜାତ ଶିଶୁ କ୍ଷୀର ପିଉନାହିଁ ଓ ଦେହ ଥଣ୍ଡା, କ’ଣ କରିବି?");
+    expect(r.danger).toBe(true);
+    expect(r.signs.map((s) => s.key).sort()).toEqual(["cold_newborn", "not_feeding"]);
+  });
+  it("does not flag a routine question", () => {
+    expect(detectDanger("ନବଜାତ ଶିଶୁକୁ କିପରି ଗରମ ରଖିବା?").danger).toBe(false);
+  });
+});

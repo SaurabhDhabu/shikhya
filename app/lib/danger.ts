@@ -33,7 +33,7 @@ export const DANGER_SIGNS: DangerSign[] = [
     or: "ଖାଉ ନାହିଁ / ସ୍ତନ୍ୟପାନ କରୁ ନାହିଁ",
     words: [
       "not feeding", "unable to feed", "not breastfeeding", "unable to drink", "not sucking", "stopped feeding",
-      "ସ୍ତନ୍ୟପାନ କରୁନାହିଁ", "ସ୍ତନ୍ୟପାନ କରୁ ନାହିଁ", "କ୍ଷୀର ଖାଉନାହିଁ", "କ୍ଷୀର ଖାଉ ନାହିଁ", "କ୍ଷୀର ଚୁଚୁମୁନି", "ଖାଇ ପାରୁନାହିଁ", "ପିଇ ପାରୁନାହିଁ", "ଖାଉନାହିଁ", "ଖାଉ ନାହିଁ",
+      "ସ୍ତନ୍ୟପାନ କରୁନାହିଁ", "ସ୍ତନ୍ୟପାନ କରୁ ନାହିଁ", "କ୍ଷୀର ଖାଉନାହିଁ", "କ୍ଷୀର ଖାଉ ନାହିଁ", "କ୍ଷୀର ଚୁଚୁମୁନି", "ଖାଇ ପାରୁନାହିଁ", "ପିଇ ପାରୁନାହିଁ", "ଖାଉନାହିଁ", "ଖାଉ ନାହିଁ", "ପିଉନାହିଁ", "ପିଉ ନାହିଁ", "ପିଉନି", "ଖାଉନି", "ଦୁଧ ଖାଉନି", "ଦୁଧ ପିଉନି", "ପିଇବାକୁ ମନା",
     ],
   },
   {
@@ -64,7 +64,7 @@ export const DANGER_SIGNS: DangerSign[] = [
     key: "cold_newborn",
     en: "Newborn cold to touch / yellow palms and soles",
     or: "ଶିଶୁ ଥଣ୍ଡା / ହାତପାପୁଲି ହଳଦିଆ",
-    words: ["hypothermia", "cold to touch", "yellow palms", "yellow soles", "ଥଣ୍ଡା ପଡ଼ିଯାଇଛି", "ହାତପାପୁଲି ହଳଦିଆ", "ପାଦ ତଳି ହଳଦିଆ"],
+    words: ["hypothermia", "cold to touch", "yellow palms", "yellow soles", "ଥଣ୍ଡା ପଡ଼ିଯାଇଛି", "ଥଣ୍ଡା ହୋଇଯାଇଛି", "ଦେହ ଥଣ୍ଡା", "ଶରୀର ଥଣ୍ଡା", "ହାତ ଗୋଡ଼ ଥଣ୍ଡା", "ହାତପାପୁଲି ହଳଦିଆ", "ପାଦ ତଳି ହଳଦିଆ"],
   },
 ];
 
