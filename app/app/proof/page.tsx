@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { connection } from "next/server";
-import { loadResults } from "@/lib/results";
+import Link from "next/link";
+import { headlineGap, loadResults } from "@/lib/results";
+import { PHOTOSYNTHESIS_DOUBT, compareHref } from "@/lib/samples";
 import ProofCharts from "./ProofCharts";
 
 export const metadata: Metadata = { title: "Proof · Shikhya" };
@@ -10,7 +11,7 @@ const SPONSORS = [
     name: "Adaption",
     role: "Data and model",
     items: [
-      "Translate the English NEET question set into Odia (answer keys unchanged)",
+      "Translate the English science MCQ set (SciQ) into Odia; answer keys unchanged",
       "Invent an Odia worked-explanation and glossary dataset",
       "Improve: dedupe and quality pass on the invented data",
       "AutoScientist: LoRA fine-tune for Odia MCQ answering (if time allows)",
@@ -33,17 +34,44 @@ const SPONSORS = [
   },
 ];
 
-export default async function ProofPage() {
-  await connection();
-  const results = await loadResults();
+export default function ProofPage() {
+  const results = loadResults();
+  const h = headlineGap(results);
   return (
     <div className="space-y-10">
-      <div>
-        <h1 className="text-2xl font-semibold">Proof</h1>
+      <section className="space-y-3">
+        <p className="text-xs font-semibold uppercase tracking-wide text-brand">Proof · ପ୍ରମାଣ</p>
+        {h ? (
+          <h1 className="text-2xl sm:text-4xl font-semibold leading-tight tracking-tight">
+            Same AI, same {h.n ?? "set of"} questions:{" "}
+            <span className="whitespace-nowrap">{h.en.toFixed(1)}% in English,</span>{" "}
+            <span className="whitespace-nowrap text-accent">{h.or.toFixed(1)}% in Odia.</span>
+          </h1>
+        ) : (
+          <h1 className="text-2xl sm:text-4xl font-semibold leading-tight tracking-tight">
+            Same AI, same questions: English vs Odia accuracy is <span className="text-muted">pending</span>.
+          </h1>
+        )}
         <p className="text-muted">
-          Every number here is read from the eval output. Anything not yet measured shows as <em>pending</em>.
+          {h ? `A ${h.gap.toFixed(1)}-point drop when the same questions are asked in Odia. ` : ""}
+          Every number on this page is read from the eval output. Anything not yet measured shows as <em>pending</em>.
         </p>
-      </div>
+      </section>
+
+      <section className="rounded-2xl border border-brand/20 bg-white p-5 shadow-sm space-y-3">
+        <p className="text-xs font-semibold uppercase tracking-wide text-brand">Live example</p>
+        <p className="odia text-xl font-medium">{PHOTOSYNTHESIS_DOUBT}</p>
+        <p className="text-sm text-muted">
+          &ldquo;What is photosynthesis?&rdquo; asked in Odia. Run it both ways, live through Prune: the plain model, and the
+          same model grounded with Adaption-invented Odia notes.
+        </p>
+        <Link
+          href={compareHref(PHOTOSYNTHESIS_DOUBT)}
+          className="inline-flex min-h-11 items-center rounded-full bg-brand px-5 py-2 font-medium text-white hover:opacity-90"
+        >
+          Run it live: base vs grounded →
+        </Link>
+      </section>
 
       <ProofCharts results={results} />
 

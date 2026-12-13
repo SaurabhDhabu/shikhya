@@ -11,6 +11,8 @@ function pct(v: number): number {
   return v <= 1 ? v * 100 : v;
 }
 const fmtPct = (v: number) => `${v.toFixed(1)}%`;
+const fmtSigned = (v: number) => `${v >= 0 ? "+" : ""}${v.toFixed(1)}`;
+const inr = (usd: number) => `≈ ₹${(usd * 84).toFixed(usd * 84 < 1 ? 3 : 2)}`;
 
 function Pending({ label }: { label: string }) {
   return (
@@ -62,13 +64,14 @@ function Bars({ data, unit = "%", max = 100 }: { data: { name: string; value: nu
   );
 }
 
-function Stat({ label, value }: { label: string; value: string | null }) {
+function Stat({ label, value, sub }: { label: string; value: string | null; sub?: string }) {
   return (
     <div className="rounded-xl bg-paper p-4">
       <p className="text-xs uppercase tracking-wide text-muted">{label}</p>
       <p className={`mt-1 text-2xl font-semibold tabular-nums ${value === null ? "text-muted/60 text-base" : ""}`}>
         {value ?? "pending"}
       </p>
+      {value !== null && sub && <p className="text-xs text-muted tabular-nums">{sub}</p>}
     </div>
   );
 }
@@ -77,6 +80,7 @@ export default function ProofCharts({ results: r }: { results: Results }) {
   const e1 = r.e1;
   const gap = e1 ? pct(e1.en_acc) - pct(e1.or_acc) : null;
   const p = r.prune;
+  const qc = r.translation_qc;
   const hitRatio = p?.calls && p.cache_hits !== undefined ? (p.cache_hits / p.calls) * 100 : null;
 
   return (
@@ -92,8 +96,9 @@ export default function ProofCharts({ results: r }: { results: Results }) {
                 ]}
               />
               <p className="text-sm text-muted">
-                Gap: <span className="font-semibold text-ink">{fmtPct(gap!)} points</span>
+                Gap: <span className="font-semibold text-ink">{gap!.toFixed(1)} points</span>
                 {e1.n ? ` · n = ${e1.n} questions` : ""}
+                {e1.model ? ` · ${e1.model}` : ""}
               </p>
             </>
           ) : (
@@ -103,12 +108,25 @@ export default function ProofCharts({ results: r }: { results: Results }) {
 
         <Card id="E2" title="Fix A: Odia context" subtitle="Odia accuracy with Adaption-invented Odia notes retrieved as context">
           {r.e2 ? (
+            <>
             <Bars
               data={[
                 ...(e1 ? [{ name: "Odia", value: pct(e1.or_acc), color: OR }] : []),
                 { name: "Odia + context", value: pct(r.e2.or_acc_with_context), color: FIX },
               ]}
             />
+            <p className="text-sm text-muted">
+              {e1 ? (
+                <>
+                  Change vs plain Odia:{" "}
+                  <span className="font-semibold text-ink">
+                    {fmtSigned(pct(r.e2.or_acc_with_context) - pct(e1.or_acc))} points
+                  </span>
+                </>
+              ) : null}
+              {r.e2.n ? `${e1 ? " · " : ""}n = ${r.e2.n} questions` : ""}
+            </p>
+            </>
           ) : (
             <Pending label="E2" />
           )}
@@ -144,8 +162,32 @@ export default function ProofCharts({ results: r }: { results: Results }) {
       </div>
 
       <Card id="E4" title="Translation fidelity" subtitle="Share of Odia questions whose back-translation an LLM judged faithful to the English">
-        <div className="grid grid-cols-1 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
           <Stat label="Faithful" value={r.e4 ? fmtPct(pct(r.e4.fidelity_pct)) : null} />
+          <Stat
+            label="Gap on faithful-only"
+            value={
+              r.e4?.e1_on_faithful
+                ? `${fmtPct(pct(r.e4.e1_on_faithful.en_acc))} vs ${fmtPct(pct(r.e4.e1_on_faithful.or_acc))}`
+                : null
+            }
+          />
+          <Stat label="Faithful questions" value={r.e4?.e1_on_faithful ? String(r.e4.e1_on_faithful.n) : null} />
+        </div>
+        <p className="text-sm text-muted">
+          {r.e4?.e1_on_faithful
+            ? `Re-scoring E1 on only the faithfully translated questions (English vs Odia) checks that the gap is not just translation error. `
+            : "Re-scoring E1 on faithfully translated questions only: pending. "}
+          {r.e4?.judge_model ? `Judge: ${r.e4.judge_model}.` : ""}
+        </p>
+      </Card>
+
+      <Card id="QC" title="Translation QC" subtitle="Automatic checks on the Adaption Odia translation before any question is used">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <Stat label="Pairs translated" value={qc?.pairs !== undefined ? String(qc.pairs) : null} />
+          <Stat label="Usable" value={qc?.usable !== undefined ? String(qc.usable) : null} />
+          <Stat label="Duplicate options (dropped)" value={qc?.duplicate_options !== undefined ? String(qc.duplicate_options) : null} />
+          <Stat label="Answer key changed" value={qc?.answer_letter_changed !== undefined ? String(qc.answer_letter_changed) : null} />
         </div>
       </Card>
 
@@ -153,8 +195,8 @@ export default function ProofCharts({ results: r }: { results: Results }) {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
           <Stat label="LLM calls" value={p?.calls !== undefined ? String(p.calls) : null} />
           <Stat label="Cache hit ratio" value={hitRatio !== null ? fmtPct(hitRatio) : null} />
-          <Stat label="Total cost" value={p?.total_cost_usd !== undefined ? `$${p.total_cost_usd.toFixed(4)}` : null} />
-          <Stat label="Saved" value={p?.saved_usd !== undefined ? `$${p.saved_usd.toFixed(4)}` : null} />
+          <Stat label="Total cost" value={p?.total_cost_usd !== undefined ? `$${p.total_cost_usd.toFixed(4)}` : null} sub={p?.total_cost_usd !== undefined ? inr(p.total_cost_usd) : undefined} />
+          <Stat label="Saved" value={p?.saved_usd !== undefined ? `$${p.saved_usd.toFixed(4)}` : null} sub={p?.saved_usd !== undefined ? inr(p.saved_usd) : undefined} />
         </div>
       </Card>
 
