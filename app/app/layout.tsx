@@ -11,9 +11,15 @@ const notoOriya = Noto_Sans_Oriya({
   display: "swap",
 });
 
+const TITLE = "Shikhya (ଶିକ୍ଷା): closing the AI language gap for Odia-medium students";
+const DESCRIPTION = "AI is measurably worse in Odia than in English. Shikhya measures the gap and is built to close it.";
 export const metadata: Metadata = {
-  title: "Shikhya (ଶିକ୍ଷା): closing the AI language gap for Odia-medium students",
-  description: "AI is worse in Odia than English. Shikhya measures the gap and closes it.",
+  metadataBase: new URL("https://shikhya.vercel.app"),
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: "/" },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: "/", siteName: "Shikhya", type: "website", locale: "or_IN" },
+  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
 };
 
 export const viewport: Viewport = {
