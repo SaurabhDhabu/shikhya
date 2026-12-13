@@ -13,9 +13,15 @@ type Block =
   | { kind: "ol"; items: string[]; start: number }
   | { kind: "ul"; items: string[] };
 
-const OL = /^\s*(\d{1,3})[.)]\s+(.*)$/;
+const OL = /^\s*([0-9୦-୯]{1,3})[.)]\s+(.*)$/;
 const UL = /^\s*[-*•]\s+(.*)$/;
 const H = /^\s*#{1,6}\s+(.*)$/;
+
+/** Parse ASCII or Odia (୦-୯) digits; Odia lists keep their numbering. */
+function odiaNum(d: string): number {
+  const n = Number(d.replace(/[୦-୯]/g, (c) => String(c.charCodeAt(0) - 0x0b66)));
+  return Number.isFinite(n) && n > 0 ? n : 1;
+}
 
 function parseBlocks(src: string): Block[] {
   const blocks: Block[] = [];
@@ -38,7 +44,7 @@ function parseBlocks(src: string): Block[] {
     } else if ((m = line.match(OL))) {
       if (!cur || (cur as Block).kind !== "ol") {
         flush();
-        cur = { kind: "ol", items: [], start: Number(m[1]) || 1 };
+        cur = { kind: "ol", items: [], start: odiaNum(m[1]) };
       }
       (cur as Extract<Block, { kind: "ol" }>).items.push(m[2]);
     } else if ((m = line.match(UL))) {
