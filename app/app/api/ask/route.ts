@@ -6,6 +6,8 @@ import { ASHA_TUTOR_SYSTEM, askHealthPrompt } from "@/lib/prompts";
 import { jsonError, limitOrNull, parseJson } from "@/lib/http";
 import { findTerms, termHintMessage, toTermInfo } from "@/lib/termlens";
 import { detectDanger } from "@/lib/danger";
+import VISIT_OR from "@/lib/visit/strings.or.json";
+import { EN as VISIT_EN } from "@/lib/visit/strings.en";
 
 export const runtime = "nodejs";
 
@@ -27,6 +29,18 @@ export async function POST(req: Request) {
 
   // Deterministic, before and independent of the model: the UI shows the referral banner from this.
   const danger = detectDanger(body.question);
+
+  // Danger sign found: the AI is not used. Fixed, back-translation-checked NHM steps only.
+  if (danger.danger) {
+    const nb = danger.signs.some((x) => ["cold_newborn", "not_feeding"].includes(x.key));
+    const or = [VISIT_OR["action.red"], ...(nb ? [VISIT_OR["action.amber.lbw"]] : [])];
+    const en = [VISIT_EN["action.red"], ...(nb ? [VISIT_EN["action.amber.lbw"]] : [])];
+    const answer = or.map((t, i) => `${i + 1}. ${t}`).join("\n") + "\n\n" + en.map((t, i) => `${i + 1}. ${t}`).join("\n");
+    return NextResponse.json(
+      { answer, fixed: true, mock: false, prune: null, grounded: false, groundingAvailable: false, contextUsed: 0, termLens: false, terms: [], danger },
+      { headers: { "Cache-Control": "no-store" } },
+    );
+  }
 
   try {
     const groundingAvailable = body.grounded ? await contextAvailable("health_notes.jsonl") : false;

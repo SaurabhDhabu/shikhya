@@ -13,6 +13,7 @@ type Answer = Mode & {
   answer?: string;
   prune?: unknown;
   mock?: boolean;
+  fixed?: boolean;
   contextUsed?: number;
   groundingAvailable?: boolean;
   terms?: Term[];
@@ -46,6 +47,7 @@ async function fetchAnswer(question: string, mode: Mode): Promise<Omit<Answer, "
       answer: String(data.answer ?? ""),
       prune: data.prune,
       mock: Boolean(data.mock),
+      fixed: Boolean(data.fixed),
       contextUsed: typeof data.contextUsed === "number" ? data.contextUsed : 0,
       groundingAvailable: Boolean(data.groundingAvailable),
       terms: Array.isArray(data.terms) ? (data.terms as Term[]) : [],
@@ -77,14 +79,19 @@ function AnswerCard({ a, labelled }: { a: Answer; labelled: boolean }) {
       {a.answer !== undefined && (
         <>
           <AnswerText text={a.answer} />
-          {a.grounded && (
+          {a.fixed && (
+            <p className="text-xs font-semibold text-muted">
+              Danger sign found, so the AI is not used: these are fixed NHM referral steps. ବିପଦ ସଙ୍କେତ ମିଳିଲା, ତେଣୁ AI ବ୍ୟବହାର ହୋଇନାହିଁ।
+            </p>
+          )}
+          {!a.fixed && a.grounded && (
             <p className="text-xs text-muted">
               {a.groundingAvailable
                 ? `Used ${a.contextUsed ?? 0} Adaption ASHA note${a.contextUsed === 1 ? "" : "s"} as context`
                 : "Adaption ASHA notes not loaded yet, so this answer is ungrounded"}
             </p>
           )}
-          {a.termLens && (
+          {!a.fixed && a.termLens && (
             <p className="text-xs text-muted">
               {a.terms && a.terms.length > 0
                 ? `Term Lens sent ${a.terms.length} Odia→English term hint${a.terms.length === 1 ? "" : "s"}`
@@ -142,7 +149,7 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
         <p className="odia text-muted">ଓଡ଼ିଆରେ ଆପଣଙ୍କ ସନ୍ଦେହ ଲେଖନ୍ତୁ</p>
         <p className="text-sm text-muted">
           A doubt desk for ASHAs: simple Odia answers. It never diagnoses or prescribes. If your question mentions a danger
-          sign, a red &ldquo;Refer now / call 108&rdquo; banner appears from a fixed keyword check, whatever the AI says.
+          sign, a fixed keyword check shows a red &ldquo;Refer now / call 108&rdquo; banner and fixed NHM steps; the AI is not used.
         </p>
       </div>
 
