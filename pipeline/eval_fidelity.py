@@ -31,5 +31,5 @@ def acc_on(f, ids):
 en_f, n_f = acc_on('en_openai-gpt-4o-mini.json', faithful); or_f, _ = acc_on('or_openai-gpt-4o-mini.json', faithful)
 out = {'n_judged': len(ok), 'errors': len(res) - len(ok), 'faithful': len(faithful), 'fidelity_pct': len(faithful) / len(ok),
        'e1_on_faithful': {'n': n_f, 'en_acc': en_f, 'or_acc': or_f}, 'items': res}
-(root / f"data/results/e4_fidelity_{os.getenv('JUDGE_MODEL', os.environ['LLM_MODEL']).replace('/', '-')}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+(DATA / f"results/e4_fidelity_{os.getenv('JUDGE_MODEL', os.environ['LLM_MODEL']).replace('/', '-')}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 print({k: v for k, v in out.items() if k != 'items'})

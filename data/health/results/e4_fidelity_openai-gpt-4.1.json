@@ -1,0 +1,1813 @@
+{
+ "n_judged": 300,
+ "errors": 0,
+ "faithful": 293,
+ "fidelity_pct": 0.9766666666666667,
+ "e1_on_faithful": {
+  "n": 293,
+  "en_acc": 0.5972696245733788,
+  "or_acc": 0.5221843003412969
+ },
+ "items": [
+  {
+   "back_translation": "What is present in WHO ORS - A) K+ -20mmol/L B) Na+ -90mmol/L C) HCO3 -10mmol/L D) Osmolality -150mmol/L",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-004c7907-5a0a-470c-b40d-27947dc6c3ab"
+  },
+  {
+   "back_translation": "The amount of fluid to be given for burn treatment using the Parkland formula is:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-00b40fa6-d42a-47c1-96a6-bb9adf5fd23f"
+  },
+  {
+   "back_translation": "IFA supplementation is an example of: A) Primary (Primordial) B) Specific protection C) Secondary D) Tertiary",
+   "faithful": false,
+   "issue": "Option A in Odia is 'Primary (Primordial)' while the original is 'Primordial'. 'Primary' and 'Primordial' are different levels of prevention in public health. This could confuse the reader and lead to a different answer, as 'Primary' is not the same as 'Primordial'.",
+   "id": "medmcqa-train-014ff132-7cd4-4d11-8fbf-1e700821c938"
+  },
+  {
+   "back_translation": "If ASHA finds any child in the yellow area according to the ICDS growth chart:- A) The child is referred to a higher center B) The child is referred to PHC C) Community-based management of malnutrition D) Only follow-up",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-048a9025-609b-40e9-bb5b-f7a7aff0f7d6"
+  },
+  {
+   "back_translation": "By par boiling of paddy, which of the following remains retained – a) Vitamin C b) Vitamin A c) Niacin d) Thiamine A) ab B) cd C) bd D) ac",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-052712f9-b299-4816-b6f3-d6e69a61d55c"
+  },
+  {
+   "back_translation": "Mirena (LNG IUCD) has to be replaced: A) after 1 year B) after 5 years C) after 3 years D) after 6 months",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-05e5898b-913b-4467-b675-eb38361aa44f"
+  },
+  {
+   "back_translation": "According to WHO criteria, in the case of a 6-month-old child, anaemia is defined if Hb is less than:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-064479d4-90c7-4e04-92d0-7131cdac602a"
+  },
+  {
+   "back_translation": "For rheumatic fever, Benzathine Penicillin prophylactic treatment comes under which category - A) Primary prevention B) Primordial prevention C) Secondary prevention D) Tertiary prevention",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-0683c273-b92e-4f4f-8195-bb633f9fd7ea"
+  },
+  {
+   "back_translation": "How is disinfection of sputum done - a) Boiling b) Autoclaving c) Sunlight d) Burning e) Airing A) ae B) edb C) abd D) bd",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-06ef8522-8d36-4248-8c4b-c75a0929cc21"
+  },
+  {
+   "back_translation": "For the prevention of human rabies, in cases of animal bites, for how long should the wounds be immediately washed and cleaned with plenty of soap and water under running tap water?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-070129f2-755f-4b28-a046-dbb7367a13c2"
+  },
+  {
+   "back_translation": "Crimean-Congo Haemorrhagic Fever is transmitted by which medium? A) Tick (Ticks) B) Mite (Mites) C) Cat fish D) Mosquito (Mosquitoes)",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-07d1683a-4286-4c7f-ac4f-dd5b6a745db4"
+  },
+  {
+   "back_translation": "According to WHO, only breastfeeding is done up to- A) 6 months B) 4 months C) 8 months D) 10 months",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-0811ba79-30fd-4576-ab39-8b1d78c5f5da"
+  },
+  {
+   "back_translation": "Which among the following urban health centers (Urban health post) is attached with a hospital for sterilization, abortion (MTP), and referral?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-08949b58-8d3f-4537-b06f-0fd2a6a5e586"
+  },
+  {
+   "back_translation": "Three common groups of mosquitoes (Culex, Anopheles, and Aedes) are vectors of which of the following diseases worldwide - A) Malaria B) Dengue C) Filariasis D) Yellow Fever",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-0be84ed0-4879-4807-8111-e6e55e9b7184"
+  },
+  {
+   "back_translation": "According to the IMNCI programme, the term 'Young Infants' refers to children below what age? A) 7 days B) 28 days C) 2 months D) 6 months",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-0c2508f5-ddb5-4d37-808a-65926e64043e"
+  },
+  {
+   "back_translation": "A low birth weight baby is that baby whose birth weight is? A) Less than 1800 g B) Less than 2000 g C) Less than 2500 g D) Less than 3000 g",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-0cdb8f47-6575-49b2-b69a-ee0005f15fb9"
+  },
+  {
+   "back_translation": "If Ifa Panchayat is dissolved, then within how much time is it necessary for elections to be held? A) 1 month B) 3 months C) 6 months D) 1 year",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-0d4f79ee-cc91-4c9a-902d-020973012371"
+  },
+  {
+   "back_translation": "A 4-year-old child has been suffering from cough for 1 month and mild fever. There is a history of contact with TB. What does the chest X-ray of the child given below indicate?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-0e9cb53b-3d76-4dc4-9952-710c0d38409c"
+  },
+  {
+   "back_translation": "In a school, for every ___ and ___ students respectively, 1 urinal and 1 latrine should be constructed:-\nA) 60,100\nB) 40,100\nC) 60,90\nD) 40,90",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-0ec6294b-d83d-4f3b-94a7-7e1d87b48a47"
+  },
+  {
+   "back_translation": "The amount of protein in breast milk is - A) 0.55 gm/100 ml B) 1.10 gm/100 ml C) 2.20 gm/100 ml D) 3.30 gm/100 ml",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-0f232a95-5764-42d3-b1b9-cbc20c9ba395"
+  },
+  {
+   "back_translation": "The growth standard used by anganwadi workers (ICDS) for growth monitoring is - A) NCHS B) IAP C) MRGS D) CDC",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-0f588208-ea86-4d39-9cb3-b9887c2962ac"
+  },
+  {
+   "back_translation": "In malaria eradication programme, the main purpose of using insecticide is to reduce the lifespan of mosquitoes, which needs to be less than the following time:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-0f665569-79dc-418b-8633-1ec585ae38ba"
+  },
+  {
+   "back_translation": "Which among the following acts as a carrier of West Nile fever? A) Culex mosquito B) Tick C) Mite D) Mahamari",
+   "faithful": false,
+   "issue": "Option D is mistranslated: 'Flea' is translated as 'ମହାମାରୀ' (meaning 'epidemic'), which is not an insect and changes the meaning of the option. This could lead to a different answer choice.",
+   "id": "medmcqa-train-118d1109-d175-4d78-afa3-29c7cfb6ec76"
+  },
+  {
+   "back_translation": "With increase in height, mosquitoes decrease - A) Positive correlation B) Negative correlation C) Bidirectional D) Zero",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-126fa52d-9135-4c63-a703-630bc91da827"
+  },
+  {
+   "back_translation": "According to the iodine programme, the minimum level of iodized salt reaching the consumer level should be:- A) 5 ppm B) 30 ppm C) 15 ppm D) 20 ppm",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-12b668e8-af03-47d7-bc80-41dec978da4d"
+  },
+  {
+   "back_translation": "If mid-upper arm circumference (MUAC) is less than ________ cm, it is abnormal and indicative of malnutrition. A) 10.5 B) 11.5 C) 12.5 D) 13.5",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-14386167-d4b7-4126-a469-e673cd7fb34e"
+  },
+  {
+   "back_translation": "According to WHO International Health Organization, what is the distance around an airport or seaport that needs to be kept free of mosquitoes?\nA) 100 meters\nB) 200 meters\nC) 300 meters\nD) 400 meters",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-1526f4d8-7597-4105-9b69-4c4d7122c299"
+  },
+  {
+   "back_translation": "The composition of ORS recommended by WHO is: A) 3.5 g NaCl B) 4.5 g NaCl C) 2.9 g sodium-potassium citrate D) 2.8 g sodium bicarbonate",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-15e4a3b8-d8b8-4683-b31c-89ac1585e9dc"
+  },
+  {
+   "back_translation": "Who covers a population of 1000 – a) Anganwadi worker b) Health assistant c) Trained Dai d) Village health guide\nA) abc\nB) ad\nC) bc\nD) acd",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-1705df4a-ded9-403d-881c-180e6f179a9c"
+  },
+  {
+   "back_translation": "By whom is epidemic relapsing fever transmitted? A) Louse B) Soft tick C) Hard tick D) Rat flea",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-17e2381b-2573-4852-a8b9-b3ed20f349ce"
+  },
+  {
+   "back_translation": "What is the function of the fever treatment depot in malaria control?\nA) Treatment of fever\nB) Diagnosis of patients and spraying\nC) Slide collection and treatment of fever\nD) Treatment and slide collection + spraying",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-185c5c61-8223-4a36-bc6e-332314fe1c71"
+  },
+  {
+   "back_translation": "pH of drinking water\nA) 4.5 - 6\nB) 6.5 - 8.5\nC) 7.5 - 9\nD) 9.5",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-188ed732-8545-4597-9702-cd6dec95fc22"
+  },
+  {
+   "back_translation": "You are discussing yellow fever vaccination with a middle-aged man who travels frequently. He now needs a certificate of vaccination for his business trip. What will your advice be regarding the validity of the vaccine?\nA) The certificate will be valid from 10 days after vaccination up to 10 years\nB) The certificate will be valid from 7 days after vaccination up to 10 years\nC) If it is verified by the official stamp of the Ministry of Health (Government of India), the certificate will be valid from the 10th day after vaccination up to 10 years\nD) It is valid only if it is taken from the country he intends to travel to",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-1995a94f-22b4-4c34-94a8-9758fa160248"
+  },
+  {
+   "back_translation": "In drinking water, the recommended fluoride level is_____ ppm\nA) 0.5\nB) 0.5-0.8\nC) 1.5\nD) 1.1",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-1d736063-c6c1-4e65-a397-80e9289d4b53"
+  },
+  {
+   "back_translation": "In early pregnancy, Copper-T with thread is visible. The treatment method is: A) Only remove CuT B) Remove Copper-T with suction evacuation C) Give reassurance and continue pregnancy D) Laparotomy",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-1e7b247b-8c73-47e2-8a2b-ce74f9f7a575"
+  },
+  {
+   "back_translation": "The fatty acid present in breast milk which is important for growth and central nervous system development is:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-1f278c06-d2bf-41ec-be34-690107f150f9"
+  },
+  {
+   "back_translation": "What should be the hardness level of drinking water? A) Soft water B) Moderately hard water C) Hard water D) Very hard hard water",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-1f9901d9-0651-4d6c-a55b-57585aed37fd"
+  },
+  {
+   "back_translation": "In IFA tablets given during pregnancy, there is: A) 60mg elemental iron and 500ug Folic acid B) 100mg elemental iron and 400ug Folic acid C) 60mg elemental iron and 400ug Folic acid D) 100mg elemental iron and 500ug Folic acid",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-2062c8f1-4306-4afd-9a5f-a7f44adb9a52"
+  },
+  {
+   "back_translation": "What should be the hardness level of drinking water? A) Soft water B) Moderately hard water C) Hard water D) Very hard hard water",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-213ab5ea-0504-4851-9abd-00a5f7b2eb17"
+  },
+  {
+   "back_translation": "Rabies disease is not found in which of the following places?\nA) Lakshadweep Islands\nB) Rajasthan\nC) Meghalaya\nD) Odisha",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-218dbe80-42a4-4e08-8440-df936da4795f"
+  },
+  {
+   "back_translation": "\"In 'Fixed day static services (FDS)', the frequency of sterilization services at different health facilities is given below. Identify the wrong one:\nA) District hospital - daily\nB) Sub-district hospital - weekly\nC) CHC/ Block PHC - once a fortnight\nD) 24*7 PHC/ PHC - monthly\"",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-23755aab-9e5a-481e-92ca-52ec4215265a"
+  },
+  {
+   "back_translation": "TB pericarditis will be included in which category of RNTCP - A) Category I B) Category II C) Category III D) Category IV",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-248d1f3e-9a21-400f-9d7a-4a997d92fed1"
+  },
+  {
+   "back_translation": "An 11-year-old boy came to OPD with a complaint of 'cold' for 20 days. Currently, he has 39.2°C fever, purulent anterior nasal discharge, facial pain, anosmia, and cough. After application of topical decongestant, examination of the nose shows pus in the middle meatus. What is the best possible disease diagnosis?\nA) Brain abscess\nB) Maxillary sinusitis\nC) Streptococcal throat infection\nD) Sphenoid sinusitis",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-26934d6c-7696-4414-9f3c-721ae7e17216"
+  },
+  {
+   "back_translation": "During the entire period of pregnancy, what is the minimum number of antenatal visits required?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-26d33fa5-127e-4d77-87c6-718cf568698d"
+  },
+  {
+   "back_translation": "For the prevention of yellow fever, a single vaccination with 17-D non-pathogenic virus strain gives a person complete protection for at least A) 10 years B) 12 years C) 15 years D) 18 years.",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-274c7a69-aadc-4e4b-a985-c10fd6cba87c"
+  },
+  {
+   "back_translation": "Why is sugar mixed in ORS? A) For increasing acceptability B) For increasing salt absorption C) For increasing shelf life D) For increasing taste",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-27a6f8f4-c5a5-41e9-83a9-7cd6df52faf6"
+  },
+  {
+   "back_translation": "In the case of iron poisoning in a 4-year-old child, treatment includes – a) Washing of the stomach (Stomach lavage) b) Desferrioxamine IV 100 mg c) X-ray of the abdomen d) Blood transfusion A) a B) c C) ac D) bc",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-288a504b-52f0-41f2-8081-366707a88dfc"
+  },
+  {
+   "back_translation": "In sterilization, the least failure occurs with which of the following:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-290758a9-de76-47af-a007-e40b65481865"
+  },
+  {
+   "back_translation": "Malaria control programme mainly emphasizes on -\nA) IEC campaigns for community awareness\nB) Insecticide treated bed nets\nC) Development of larvivorous fishes for eradication of larvae\nD) Presumptive treatment of malaria patients",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-290f5239-4bb3-4d8a-af91-4267464bb675"
+  },
+  {
+   "back_translation": "Which of the following is used for room sterilization?\nA) Formaldehyde\nB) Iodine\nC) Lime\nD) Ethylene oxide",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-292a4878-fd3b-4540-84ff-01ab62509168"
+  },
+  {
+   "back_translation": "Exclusive breastfeeding should be done for at least how many months?\nA) 4 months\nB) 6 months\nC) 8 months\nD) 10 months",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-29ff8d4a-b1a2-438b-9c37-5a763c520ad1"
+  },
+  {
+   "back_translation": "According to International Health Regulations, if the Aedes aegypti index remains below, then there is no risk of spread of yellow fever:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-2a9ec54f-f117-4e8e-83bd-c05a0257dcd8"
+  },
+  {
+   "back_translation": "A well of contaminated water which causes an epidemic of acute watery diarrhea, that is a common example of the following: A) Common source, single exposure epidemic B) Common source, continuous exposure epidemic C) Slow epidemic D) Propagated epidemic",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-2c2395ce-59b2-4228-83ee-69690f9ea99c"
+  },
+  {
+   "back_translation": "The most suitable site for sterilisation by tubectomy is: A) Ampulla B) Isthmus C) Fimbriated extremity D) Interstitial portion",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-2debb7aa-4893-4924-bc50-bbdc0dd0d2c9"
+  },
+  {
+   "back_translation": "An adult male patient came to the OPD with complaints of cough and fever for 3 months and occasional haemoptysis (blood with cough). His sputum was positive for AFB. On investigation, it was found that he had received RHZE treatment for 3 weeks from a nearby hospital but had discontinued it. How will you categorize and manage the patient? A) Category I, start 2 (RHZE)3 B) Category II, start 2 (RHZE)3 C) Category III, start 2 (RHZ)3 D) Category II, start 2 (RHZES)3",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-2e80e4e3-4f8b-4f69-8edb-b38d36856f56"
+  },
+  {
+   "back_translation": "Food poisoning is an example of: A) Point source epidemic B) Propagated source epidemic C) Common source epidemic D) Pandemic",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-308ce2fc-5ac5-4f76-9ae1-6b6fca955189"
+  },
+  {
+   "back_translation": "In mosquito control measures, mineral oil is used as - A) A personal protection method B) As a larvicide C) As an adulticide D) As a space spray",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-3191c068-3f1d-4f0e-a044-a395faa2501d"
+  },
+  {
+   "back_translation": "Q fever is caused by which of the following- A) R Quintana B) C. burnetii C) R typhi D) R akari",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-31c3249c-52f0-4dde-978c-bdfe80da6195"
+  },
+  {
+   "back_translation": "The cause and vector of Rocky Mountain Spotted Fever are:- A) R. Akari and mite B) R. Conori and tick C) R. Rickettsii and tick D) R. Prowazekii and louse",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-31ddf634-052d-4e46-adff-ea8cc2ff6068"
+  },
+  {
+   "back_translation": "The depth of a pit latrine is ____ feet\nA) 4-Feb\nB) 6-Apr\nC) 10-Jun\nD) 12-Oct",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-32275dfb-dcc1-466c-a5cc-5cd758fbbe10"
+  },
+  {
+   "back_translation": "In the 'Programme for Prevention of Nutrition-related Blindness in Children', the vitamin A supplement contains - A) 25,000 i.u/ml B) 1 lakh i.u/ml C) 3 lakh i.u/ml D) 5 lakh i.u/ml",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-32c83c9e-3594-4970-9436-23a32fe3db7f"
+  },
+  {
+   "back_translation": "Ramu, a 2-year-old boy, presented with cough, fever, and difficulty in breathing. His respiratory rate (RR) is 50/min. There is no chest indrawing seen. On auscultation of the chest, crepitations are heard on both sides. The most probable diagnosis is - A) V. severe pneumonia B) Severe Pneumonia C) Pneumonia D) No pneumonia",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-33387790-9775-4b23-b472-03a8ff655cc9"
+  },
+  {
+   "back_translation": "Exclusive breastfeeding should be done for at least how many months?\nA) 4 months\nB) 6 months\nC) 8 months\nD) 10 months",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-34ead5e7-8c0b-4533-9f73-cb59faacb292"
+  },
+  {
+   "back_translation": "Each TB sputum positive patient can infect how many people per year? A) 1-2 people per year B) 5-6 people per year C) 10-15 people per year D) 100-200 people per year",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-3715c888-63bd-40df-8008-15944a352ef7"
+  },
+  {
+   "back_translation": "A 35-year-old moderately active man burns how many calories per day - A) 1500 kcal/d B) 2500 kcal/d C) 3500 kcal/d D) 4000 kcal/d",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-3797fe7e-7db9-48a6-91cf-6e1815f33808"
+  },
+  {
+   "back_translation": "A person who, for many years, survived only by eating maize came to a health center with symptoms of glossitis. From his history, it was found that he frequently suffered from watery diarrhea and memory loss. The likely disease is: A) Iron deficiency B) Riboflavin deficiency C) Beri Beri D) Pellagra",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-37b25624-5cf6-402b-bc9f-e76b75798fb6"
+  },
+  {
+   "back_translation": "The preferred fluid for a child who has been burned for less than 24 hours is: A) Fresh frozen plasma B) Isolye-P C) Ringer lactate D) Platelet transfusion",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-37e17cfc-501f-4e17-ae9b-ce6c0efba113"
+  },
+  {
+   "back_translation": "A patient has presented in emergency in a shock condition, with a history of a fleshy mass coming out from the vaginal passage and profuse vaginal bleeding (heavy bleeding PV). She had a delivery at home 1 hour ago by a health worker and had a history of difficulty in removing the placenta and 'uterine handling'. What is the most probable diagnosis?\nA) Atonic PPH\nB) Uterine inversion\nC) Fibroid polyp\nD) Cervical tear",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-3831c897-090e-48df-b5cb-fb5fde4010e8"
+  },
+  {
+   "back_translation": "Wrong about Mother and Child Health programme is – a) It is useful for children up to 12 years b) Its objective is to prevent against chronic diseases c) By 2000 AD, 100% immunization will be done against six vaccine-preventable diseases d) To decrease acute respiratory infections\nA) ac\nB) ab\nC) ad\nD) bc",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-38b2163e-fcc9-4b70-97d2-bd9023cfbdb4"
+  },
+  {
+   "back_translation": "In a village with 180 eligible couples, according to family planning data, the contraceptive methods are: Sterilization: Vasectomy-3, and Tubectomy-8, IUD users-10, Oral contraceptive pill users-10, Condom users-29. The effective CPR in the village is: A) 60% B) 33% C) 25% D) 10%",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-3b0356f8-b2de-497e-ac52-9b377ccd31d6"
+  },
+  {
+   "back_translation": "In T. B., sputum positivity is - A) More sensitive compared to specific B) More specific compared to sensitive C) High in both sensitive and specific D) Neither sensitive nor specific",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-3b724312-3b0b-494c-a458-5d756337e745"
+  },
+  {
+   "back_translation": "Vaccine Vial Monitors (VVM) are widely used in the Pulse Polio Programme to assess the effectiveness of the cold chain. According to the guidelines, the following changes in the VVM are an indication for discarding the vaccine -\nA) The inner square is lighter than the outer circle\nB) The outer square is higher than the inner circle\nC) The inner circle is the same colour as the outer circle\nD) The inner square is darker than the outer circle",
+   "faithful": false,
+   "issue": "Options B and D in the Odia translation refer to 'square' and 'circle' inconsistently compared to the original English, which only uses 'inner square' and 'outer circle'. Option B in Odia says 'outer square is higher than inner circle', which is not present in the original (which only compares colour, not position or shape). Option D in Odia says 'inner square is darker than outer circle', which matches the original, but the presence of 'outer square' and 'inner circle' in B introduces confusion and could lead to a different answer. Therefore, the translation is not fully faithful.",
+   "id": "medmcqa-train-3c0423f7-f6c7-4b6c-9766-0b6efff5dd83"
+  },
+  {
+   "back_translation": "A 14-year-old girl has had watery diarrhea for 9 months, pain around the navel and after eating, fever, and weight loss. Her menstruation is now irregular. She has had some episodes of blood mixed in her stool. Which of the following is the most likely disease diagnosis?\nA) Chronic appendicitis\nB) Chronic pancreatitis\nC) Crohn disease\nD) Bulimia",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-3c053736-9c23-4ab5-a717-fd9a41022376"
+  },
+  {
+   "back_translation": "In human breast milk, there is more quantity of: A) Lipids B) Carbohydrates C) Proteins D) Calcium",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-3da3d4fe-609a-425f-a0b0-98838fb588d5"
+  },
+  {
+   "back_translation": "Cholera transmission by - a) Is transmitted by food b) Vaccination provides 90% efficiency c) Healthy carrier d) Chlorination is not effective A) a B) bc C) ac D) b",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-3de01176-8c76-43d1-b46e-44345609115e"
+  },
+  {
+   "back_translation": "Spacing methods used by family welfare programmes are: a) IUCD b) OCP c) Vasectomy d) Condom e) Tubectomy A) abd B) bcd C) abc D) ab",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-3f580529-ec38-4181-b970-86a8a3d933f0"
+  },
+  {
+   "back_translation": "Mosquito free airport perimeter:\nA) 400 m\nB) 100 m\nC) 200 m\nD) 500 m",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-4069bccb-5814-456d-96ab-e3c7030f74fb"
+  },
+  {
+   "back_translation": "According to the latest vaccination guidelines, which of the following is applicable at the age of 5 years:-\nA) DT Booster + Vitamin A\nB) DT\nC) DPT + OPV\nD) DPT booster + Vitamin A",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-40d73166-800e-4cc7-9366-441c86a45b41"
+  },
+  {
+   "back_translation": "How many holes are there per square inch in a standard mosquito net?\nA) 100\nB) 150\nC) 250\nD) 175",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-416c4d0a-88bc-4e9d-b634-a476f82cd5ba"
+  },
+  {
+   "back_translation": "What is the main cause of postnatal maternal death? A) Infection B) Bleeding C) Eclampsia D) Anemia",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-41710357-b96b-49b6-9cd1-c56c26d3ace0"
+  },
+  {
+   "back_translation": "For anemia, giving iron medicine is which level of prevention?\nA) Primordial\nB) Primary\nC) Secondary\nD) Tertiary",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-426996c8-9e0f-4d7d-8fca-5019c2496b6c"
+  },
+  {
+   "back_translation": "Rabies free country is - A) USA B) Russia C) Australia D) France",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-42734ceb-57ec-48cc-9cf8-fd71ad457eeb"
+  },
+  {
+   "back_translation": "The most important part of the tuberculosis control programme is –\nA) Identification of persons who have come in contact\nB) BCG vaccination\nC) Treatment of sputum positive cases\nD) Treatment of X-ray positive cases",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-4333f94c-3c8e-45c1-a418-565ddb70a59c"
+  },
+  {
+   "back_translation": "Compared to breast milk, colostrum is rich in the following constituents – A) Mineral salts B) Protein C) Fat D) Carbohydrate",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-44584dd2-1d68-4bb7-9313-8f8c8fa9b4c5"
+  },
+  {
+   "back_translation": "The best latrine for rural community is: A) Bore hole B) Open well C) Water seal D) Septic tank",
+   "faithful": false,
+   "issue": "Option B in Odia ('ଖୋଳା କୂପ') translates to 'open well', which is not the same as 'dug well' in the original English. 'Open well' implies an uncovered water source, not a type of latrine, whereas 'dug well' refers to a pit latrine. This could confuse the reader and change the answer.",
+   "id": "medmcqa-train-463f6db8-cdc5-48bd-8653-5b52562c2561"
+  },
+  {
+   "back_translation": "Under the RCH program, the peripheral most unit for family planning and other services is",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-47b13e4b-220e-41ef-a14e-44b99045993f"
+  },
+  {
+   "back_translation": "According to the Revised National Tuberculosis Control Program, the drug used as chemical prophylactic for children is:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-4a393a7b-675e-4094-87b2-3da2521cdd2a"
+  },
+  {
+   "back_translation": "Pearl index of male condom\nA) 14/HWY\nB) 21/HWY\nC) 5/HWY\nD) 2/HWY",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-4c5f6833-87b8-4457-9b97-63953bcace3e"
+  },
+  {
+   "back_translation": "Safe water standards are – a) Free from pathogens b) Free from harmful chemical substances c) Free from chlorine d) Free from colour and odour e) Usable for agricultural purposes",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-4d42eff3-9cec-4645-bd73-d46349ab68d4"
+  },
+  {
+   "back_translation": "Yellow fever vaccine is- A) Killed vaccine B) Live Attenuated vaccine C) Toxoid D) Subcellular vaccine",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-4d4e876f-d8f7-4679-99cb-b510745c6de7"
+  },
+  {
+   "back_translation": "A mother brought her 10-month-old child to the primary health centre, who had diarrhea and vomiting for 1 day. On examination, the child was dehydrated and had fever. Which of the following can be the most common cause of the child's condition? A) E. coli B) Rotavirus C) Shigella D) Malnutrition",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-4e3593f8-7ad4-4504-adb6-1aaf19d5533a"
+  },
+  {
+   "back_translation": "Foodborne poisoning with incubation period less than 6 hours is caused by which of the following -\nA) V. Cholerae\nB) Bacillus cereus\nC) Clostridium prefringens\nD) Salmonella",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-5012b433-9f2c-4df5-8da3-b137fa255bde"
+  },
+  {
+   "back_translation": "New Influenza vaccine - a) Split-virus vaccine b) Neuraminidase c) Live attenuated vaccine d) Killed vaccine\nA) ac\nB) a\nC) ad\nD) ab",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-514bbfbe-6415-4fa6-8b6f-f61168826ac9"
+  },
+  {
+   "back_translation": "Persistent diarrhoea is defined as diarrhoea that lasts for more than how many days?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-51e9a469-4c83-4b92-996b-937693b41df6"
+  },
+  {
+   "back_translation": "Which of the following shows a non-intentional cultural practice that creates an anti-mosquito effect - A) Use of alkaline detergent B) Use of larvicidal agents C) Use of bed nets D) Use of repellents",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-52bec304-3e90-4d09-b2ea-f618dcfa42d2"
+  },
+  {
+   "back_translation": "Up to what age has exclusive breastfeeding been recommended by the World Health Organization (WHO):- A) 1 month B) 2 months C) 4 months D) 6 months",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-52c55be1-f0e0-408f-ac81-e8e00501f94d"
+  },
+  {
+   "back_translation": "The vaccine of yellow fever is\nA) 17D\nB) 5D\nC) 4D\nD) 2D",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-540e298f-aadc-46aa-b02a-c9f21cb912b5"
+  },
+  {
+   "back_translation": "After chlorination, the minimum contact period: A) 1/2 hour B) 1 hour C) 2 hours D) 3 hours",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-567b8d53-8b2c-4afd-b122-642fc0115dd2"
+  },
+  {
+   "back_translation": "According to RNTCP guidelines, for diagnosis of TB, what is the minimum number of sputum samples collected?\nA) 1\nB) 2\nC) 4\nD) 3",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-56bf5253-5ce6-45ba-8b47-a0a3937a1544"
+  },
+  {
+   "back_translation": "Who does the home distribution of contraceptive medicine?\nA) Anganwadi worker\nB) Male health worker\nC) ASHA worker\nD) Female health worker",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-56cf7fab-5a30-45b8-b39b-69f7ea268370"
+  },
+  {
+   "back_translation": "The differences between IMNCI and IMCI are as follows- A) Identification and classification of common diseases like malaria, watery diarrhoea, malnutrition B) Guidelines on immunization have been included C) Training time allotted for sick young infant is more compared to a child D) In IMNCI, 0-7 days age programme is included",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-57bc5fe3-e1ae-49ab-9efc-a288c94839e6"
+  },
+  {
+   "back_translation": "A 16-year-old unmarried girl has come for vaccination against cervical cancer. Which vaccine should be given to her: A) Gardasil B) Rabivac C) Biovac D) Tvac",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-57f5085c-5527-4fc7-ac9c-a3802ac8b4b6"
+  },
+  {
+   "back_translation": "Who are NOT beneficiaries of the ICDS scheme - A) Adolescent girls B) School-going children C) Pregnant women D) Lactating women",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-5a1522e2-e76c-4743-9bc9-c0be1c6a6d9f"
+  },
+  {
+   "back_translation": "IUCD is most commonly associated with expulsion:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-5a185c75-9013-496b-ab6c-c6243b88aa0f"
+  },
+  {
+   "back_translation": "In the case of a child suffering from iron-deficiency anemia, the initial response to iron therapy is\nA) Reticulocytosis\nB) Replacement of intracellular iron enzymes\nC) Initial bone marrow response\nD) Erythroid hyperplasia",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-5b961ce0-8af8-448a-b76d-df87a85e1308"
+  },
+  {
+   "back_translation": "According to the revised National Tuberculosis Control Programme, the treatment schedule for category I patients is -\nA) 2 (HRZE)3 + 4(HR)3\nB) 2 HRZE+ 4 HRE\nC) 2(HRZES)3 + 1(HRZE)3 + 5(HRE)3\nD) 2(HRZ)3 + 4 (HR)3",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-5fad0e3b-8503-49ed-b56a-31bbc8a1e2ca"
+  },
+  {
+   "back_translation": "Direct zoonosis is - a) Rabies b) Brucellosis c) Taeniasis d) Hydatid disease A) ac B) a C) ad D) ab",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6284e899-5765-44b9-acf1-725429fb3a23"
+  },
+  {
+   "back_translation": "Barrier method - a) Hormonal contraceptive b) IUD c) Condom d) Diaphragm\nA) ab\nB) bc\nC) bd\nD) cd",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-655373d3-8983-4ad4-89f2-ff368ede3c25"
+  },
+  {
+   "back_translation": "According to RNTCP, a patient with tubercular pericarditis should be treated under which category of anti-tubercular treatment regimen?\nA) Category I\nB) Category II\nC) Category III\nD) Category IV",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6655dc8c-3286-4162-8f5c-d8b12f7a5e15"
+  },
+  {
+   "back_translation": "The depth of pit latrine is_____________ A) 4-February B) 6-April C) 10-June D) 12-October",
+   "faithful": false,
+   "issue": "The Odia options have been mistranslated: the original English options refer to numerical ranges (e.g., 4-6 feet/meters), but the Odia options have replaced the numbers with months (e.g., February, April, June, October). This changes the meaning of the question and would lead to different answers.",
+   "id": "medmcqa-train-6680c8a0-8b24-49d5-adf4-2e89eced00e2"
+  },
+  {
+   "back_translation": "In which month is International Lead Poisoning Prevention Week celebrated:\nA) January\nB) March\nC) October\nD) December",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-66a3676a-33de-4844-92cd-09247571beb9"
+  },
+  {
+   "back_translation": "What is the contact time of chlorination? A) 1 hour B) 30 minutes C) 1 1/2 hour D) 2 hours",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-68a38b55-d2a0-4beb-822e-18dd0c133076"
+  },
+  {
+   "back_translation": "Absorption of vitamin A increases if the child is given food rich in which nutrient – A) Fat B) Protein C) Mineral salts D) Carbohydrate",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-695b0be4-2fa0-4a7e-9876-8909e6811f7d"
+  },
+  {
+   "back_translation": "For how long can a vaccine carrier maintain the temperature of vaccines:- A) 06 - 12 hours B) 12 - 18 hours C) 48 - 96 hours D) 24 - 48 hours",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6991800a-d0b3-4c81-8027-7946637316ea"
+  },
+  {
+   "back_translation": "The peripheral workers of a primary health centre return one day late after an immunisation session. The primary health centre is closed. There are some unopened DPT vaccine vials and sufficient ice in the vaccine carrier. What should the workers do?\nA) Return the vaccine vials to the refrigerator the next morning\nB) Get the health centre opened that evening and keep the vaccine vials in the refrigerator\nC) Destroy the vaccine vials\nD) Keep the vaccine in the ice box",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-69c767ea-9d6d-4cf7-95cc-452273a18c5c"
+  },
+  {
+   "back_translation": "Which IUCD works for 10 years - A) Cu-T 200 B B) Nova-T C) Cu-T 380A D) Multi load-250",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-69eb8ad9-e91a-4690-8900-03f12a71243e"
+  },
+  {
+   "back_translation": "Which is not seen in iron deficiency anemia? A) Hypersegmented neutrophils B) Microcytosis precedes hypochromia C) MCHC < 50% D) Commonest cause of anemia in India",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6b15ca2c-cfa0-4900-8992-d873e4a7b3ee"
+  },
+  {
+   "back_translation": "The forms of iron and folic acid supplementation are - A) Health promotion B) Specific protection C) Primordial prevention D) Primary prevention",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6bc55201-4e14-40a7-9207-58f0579ec1a1"
+  },
+  {
+   "back_translation": "Among the following mosquitoes, which one transmits West Nile fever?\nA) Anopheles\nB) Aedes\nC) Mansonoides\nD) Culex",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6c3d75a0-5e89-443c-a8be-47f988e0e561"
+  },
+  {
+   "back_translation": "Pre-exposure prophylaxis for rabies is given on the following days: A) 0, 3, 7, 14, 28, 90 B) 0, 3, 7, 28, 90 C) 0, 3 D) 0, 7, 28",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6d21ae16-b1b7-42d3-ba62-7e310d8b0198"
+  },
+  {
+   "back_translation": "Transovarian transmission of infection occurs in – a) Fleas b) Ticks c) Mosquitoes d) Sandfly\nA) a\nB) c\nC) ac\nD) bc",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6d8b2c66-6fe7-4680-a09d-f1893b8d8c34"
+  },
+  {
+   "back_translation": "The diameter of the hole in a mosquito net is - A) 0.02 inch B) 0.0475 inch C) 0.5 inch D) 0.1 inch",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6d9d72cb-599d-45f6-98e9-233998fc6a29"
+  },
+  {
+   "back_translation": "Which of the following drugs is not included in the RNTCP regime for MDR TB -\nA) Cycloserine\nB) Ethionamide\nC) Levofloxacin\nD) PAS",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6dc92154-4813-4778-bf1f-2d17b3f38d6e"
+  },
+  {
+   "back_translation": "In children, what is the haemoglobin level determined by WHO for anemia?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6dcde38f-fe31-4755-a821-f2d85aea3c5c"
+  },
+  {
+   "back_translation": "Under the Mid-day Meal Programme, the minimum number of feeding days recommended in a year is",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6decd79e-783c-41f9-92b7-e0b6e1528838"
+  },
+  {
+   "back_translation": "Sputum can be disinfected by which of the following?\nA) Boiling\nB) Burning\nC) 5% cresol\nD) Autoclaving",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6e85cffb-3be9-403a-9bb3-b57eeb2e2b20"
+  },
+  {
+   "back_translation": "In mother's milk, deficiency of which vitamin is present? A) Vitamin A B) Vitamin B1 C) Vitamin K D) Vitamin C",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6e868810-7673-4ad2-b1de-b8dad9894cbf"
+  },
+  {
+   "back_translation": "At Anganwadi, the growth monitoring of a child is done for which of the following - A) Identification of healthy children B) Diagnosis of growth retardation disease C) Providing appropriate nutritional supplement D) Estimation of malnutrition problem",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6ecb2033-8785-451f-96cf-9ae976eabd4c"
+  },
+  {
+   "back_translation": "The validity period of yellow fever vaccination is; A) Whole life B) 10 years C) 5 years D) 20 years",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-6f265540-09ac-44c4-abe8-92743ccb8185"
+  },
+  {
+   "back_translation": "Which mosquito can fly the greatest distance? A) Mansonia B) Aedesocarn C) Anopheles D) Culex",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-702b2da6-bc81-4038-b820-196974491104"
+  },
+  {
+   "back_translation": "Under the Home Based Newborn Care Programme, ASHA makes home visits for postnatal and newborn care on: A) Day 1, 3, 7, and 21 B) Day 3, 7 and 21 C) Day 3, 7, 21 and 28 D) Day 3, 7, 14, 21, 28 and 42",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-709eef8f-d4f4-48b0-a4e6-0bdf00589a26"
+  },
+  {
+   "back_translation": "The important fatty acid present in breast milk which is important for baby's growth is:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-75e2f692-15f4-4eb6-97c7-e66d91fafd1a"
+  },
+  {
+   "back_translation": "In AIDS, persistent watery diarrhoea is NOT caused by which of the following - a) Microspora b) Cryptococcus c) Cryptosporidia d) Isospora belli e) Giardia lamblia A) a B) b C) ce D) ae",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-763fc45d-b290-4dcc-b13e-fab2f83a1bd2"
+  },
+  {
+   "back_translation": "ORS required for a 20 kg child within 4 hours\nA) 200-400 ml\nB) 400-600 ml\nC) 600-800 ml\nD) 1200-2200 ml",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-765c9649-915e-43f4-84dc-fa2ab63dfa33"
+  },
+  {
+   "back_translation": "For sputum positive tuberculosis, what is the minimum number of bacilli required? A) 10 B) 102 C) 103 D) 104",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-767e136d-9310-4e7d-8911-636209b3d690"
+  },
+  {
+   "back_translation": "According to RNTCP, the population covered by one tuberculosis unit is - A) 50000 B) 100000 C) 500000 D) 1000000",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-769b125a-d285-49c0-8a43-935d8eb312bc"
+  },
+  {
+   "back_translation": "The distance within which it is necessary to be free from mosquitoes is from airport or seaport- A) 400m B) 500m C) 1 km D) 100m",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-7736eff0-9e06-46f0-bdfa-77f699190e05"
+  },
+  {
+   "back_translation": "The government has started a community-based care program for undernourished children under 6 years of age across the country, which is being implemented through the Integrated Child Development Services (ICDS) scheme and what is it called?\nA) Snehashivir\nB) Balwadi\nC) Kayakalp\nD) Ujjwala",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-7863d553-eed6-4658-b093-d9edb70bbf54"
+  },
+  {
+   "back_translation": "Preferred contraceptive method for a rural postpartum woman with one child:\nA) Barrier method\nB) Copper T\nC) Oral contraceptive pills\nD) Spermicide",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-786b732a-ad84-4eed-a356-cf042326920e"
+  },
+  {
+   "back_translation": "WHO definition of low birth weight is when birth weight is - A) < 1.5 kg B) < 2.0 kg C) < 2.5 kg D) < 3.0 kg",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-78ec3b9f-40e5-48ae-a058-495957fbc589"
+  },
+  {
+   "back_translation": "According to RNTCP Cat-1, what should the patient receive-\nA) 4 drugs for 2 months and 2 drugs for 4 months\nB) 3 drugs for 2 months and 2 drugs for 4 months\nC) Retreatment cases are included in this\nD) Treatment is given daily",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-7909c7bc-bfc5-4d39-aa19-802f726d2ba0"
+  },
+  {
+   "back_translation": "In ORS, glucose in mmol/L is\nA) 75\nB) 120\nC) 9\nD) 111",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-79d92ead-1a95-4371-9125-7d016c0fc2e3"
+  },
+  {
+   "back_translation": "In the process of chlorination of water, the disinfectant action of chlorine is due to the formation of which of the following - A) Only hydrochloric acid B) Only hypochlorous acid C) Hydrochloric acid and hypochlorite ion D) Hypochlorous acid and hypochlorite ion",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-7a9c4356-41c6-4280-9067-5266020330f8"
+  },
+  {
+   "back_translation": "Among the following mosquito species, which can be controlled by removing and destroying aquatic plants using herbicides?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-7b10c4d0-4c0a-4d15-adcc-c8f37fde1cc2"
+  },
+  {
+   "back_translation": "The recommended minimum amount of residual chlorine in drinking water is\nA) 2 ppm\nB) 0.5 ppm\nC) 1.5 ppm\nD) 4 ppm",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-7be7ce41-9c7c-48cc-82ad-0a36f2a53af7"
+  },
+  {
+   "back_translation": "Quality control agent for sterilization in autoclave\nA) Bacillus subtilis\nB) Bacillus pumilus\nC) Bacillus stearothermophilus\nD) Bacillus globigi",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-7e13f63b-98aa-4207-8227-45e3ae6aaabf"
+  },
+  {
+   "back_translation": "Deficiency of which element can cause syndrome of growth failure, anaemia and hypogonadism? A) Calcium B) Copper C) Zinc D) Magnesium",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-7e42aefd-0569-478a-b2ea-d099486735a5"
+  },
+  {
+   "back_translation": "A 3-month-old child has moderate fever, dry cough and mild respiratory distress. After a course of antibiotics, the child's condition improved temporarily, but again high fever, productive cough and increased respiratory distress are seen. CXR shows hyperlucency and PFT shows obstructive pattern. The most probable diagnosis is: A) Alveolar microlithiasis B) Postviral syndrome C) Follicular bronchitis D) Bronchiolitis obliterans",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-8115ef03-15d2-4886-b375-e120a7c1ac83"
+  },
+  {
+   "back_translation": "After Yellow Fever vaccination, in how many days is protection obtained - A) 5 days B) 10 days C) 15 days D) 20 days",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-823673ec-8927-412c-a134-1a1390e31c44"
+  },
+  {
+   "back_translation": "A 1-year-old child has come for vaccination, at birth polio virus and BCG have been given, among the ones given below which vaccine should be given -\nA) BCG OPV, Hep-B\nB) Measles, DPT, OPV, Hib, Hep B.\nC) DPT, OPV, Hib, Hep B\nD) DPT, OPV, Hep B",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-8296135c-a68b-48b2-bbe0-4a4efd58e1b1"
+  },
+  {
+   "back_translation": "Copper – T is generally inserted after how much time post-delivery? A) 2 weeks B) 4 weeks C) 5 weeks D) 8 weeks",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-82a33765-c00a-4ba0-b80d-2a02ded54e56"
+  },
+  {
+   "back_translation": "As per MCH, what is the minimum number of antenatal care visits?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-838221f5-e93b-48e0-a053-aac1bddcf996"
+  },
+  {
+   "back_translation": "Which is the most common complication of IUCD? A) Bleeding B) Pain C) PID D) Abortion",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-84915691-3b75-4551-a8e2-9c1f51d72dac"
+  },
+  {
+   "back_translation": "In the case of a woman who is not breastfeeding, use of Combined oral contraceptive pill within the first three weeks after delivery is :- A) Relative contraindication B) Absolute contraindication C) Indicated D) Not required",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-85419668-c5d8-4b63-88b0-d6bb76da8d93"
+  },
+  {
+   "back_translation": "In the case of a 38-week pregnant first-time mother with breech presentation, cord prolapse has been observed. In which case is the lowest chance of cord prolapse seen:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-8646c0a5-f577-49d4-8fdc-498fcfe81798"
+  },
+  {
+   "back_translation": "2 snake bite cases have been found in Bihar, this is",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-86e0041b-c512-492b-a00a-eab6a72c9bb7"
+  },
+  {
+   "back_translation": "In the case of dog bite, the animal that bit should be observed for at least how many days - A) 5 days B) 10 days C) 15 days D) 3 weeks",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-899d111e-7f17-4a0e-a0b9-15cea160ea88"
+  },
+  {
+   "back_translation": "What is the full form of JSY? A) Janani Suraksha Yojana B) Jeevan Suraksha Yojana C) Jeevan Shakthi Yojana D) Jan Suraksha Yojana",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-8ba95e42-a280-41bd-a758-ce48bd00157c"
+  },
+  {
+   "back_translation": "According to IMNCI, in the case of a 5-month-old child, how is fast breathing defined - A) >30/min B) 40 C) 50 D) 60",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-8ce1f6de-5896-4142-bdd9-544c387433f6"
+  },
+  {
+   "back_translation": "Which of the following will be considered as a class III exposure to rabies?\nA) Licking on intact skin by a dog\nB) Bites by wild animals\nC) Bites on leg by a dog\nD) Drinking unboiled milk of a suspect animal",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-8d666c0a-90bb-4560-b7ed-e2ccca67b62b"
+  },
+  {
+   "back_translation": "What should be the hardness of drinking water? A) >3 B) <1 C) 3-Jan D) >6",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-8d9343e3-d187-4096-a778-35c493c54531"
+  },
+  {
+   "back_translation": "The full form of RCA latrine is: A) Research cum action Project B) Revised cum action project C) Regular cum action project D) Reorientation cum action project",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-8e302356-0d86-4b5b-8803-9acc912f7bd3"
+  },
+  {
+   "back_translation": "According to the National Water Supply and Sanitation Programme, a problem village is one where: A) There is no safe water source within 1.6 km B) Water is not available at a depth of more than 25 meters C) Where water is at risk of typhoid D) There is no safe water source within 2.5 km",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-8ea9d1c8-ba9e-4b66-b0d3-96a9229861af"
+  },
+  {
+   "back_translation": "Which of the following indicators is used for growth monitoring at Anganwadi centre? A) Height according to age B) Mid part of arm circumference (Mid arm circumference) C) Weight according to age D) Height according to weight",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-8fa588e2-dc87-4019-9e2d-1386ff0c4703"
+  },
+  {
+   "back_translation": "The maximum permitted amount of fluoride in drinking water is meq/L: A) 0.5 B) 0.8 C) 1 D) 1.5",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-91308f6d-1a0f-4adc-b392-040f6dbe2050"
+  },
+  {
+   "back_translation": "Within how much time should freshly prepared ORS be used?\nA) 12 hours\nB) 1 day\nC) 2 days\nD) 4 hours",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-91f9519d-66f0-4414-9b32-27430f1c3c87"
+  },
+  {
+   "back_translation": "IUCD is made of which? A) Nickel B) Strontium C) Copper D) Polyethylene",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-928ffb3a-0260-4333-a2dd-3855e758a1da"
+  },
+  {
+   "back_translation": "Under Janani Suraksha Yojana, in low performing states, the amount of financial incentive given to ASHA for institutional delivery is:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-9291c5ce-67f4-43d6-964f-b365f7ed56bf"
+  },
+  {
+   "back_translation": "Sandfly transmits – a) Kala-azar b) Oriental sore c) Relapsing fever d) Oraya fever e) Sleeping sickness\nA) abd\nB) bcd\nC) abc\nD) ab",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-93225fc8-2519-46db-ae52-438b04223f9c"
+  },
+  {
+   "back_translation": "How much WHO ORS is needed for a 1 year old child with watery diarrhea in the first 4 hours?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-935e87e1-7559-4688-9241-ace28be3df20"
+  },
+  {
+   "back_translation": "What is present in WHO ORS - A) Sodium chloride 2-5 gm B) Potassium chloride 1.5 gm C) Sucrose 10 gm D) Glucose 20 gm",
+   "faithful": false,
+   "issue": "Option C in the Odia version lists 'Sucrose 10 gm', while the original English lists 'Sucrose 10 gm'. However, the standard WHO ORS contains glucose, not sucrose. The presence of both sucrose and glucose as separate options could confuse the respondent, as only glucose is correct per WHO formula. This could lead to a different answer being chosen.",
+   "id": "medmcqa-train-949503f5-a9fc-49dd-92d8-3adfdc07a423"
+  },
+  {
+   "back_translation": "An Anganwadi worker works as a cadre for which of the following programme?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-94c53c5d-a395-4c53-a1f9-e47618b240b6"
+  },
+  {
+   "back_translation": "Exclusive breastfeeding should be done for how long: A) 6 weeks B) 6 months C) 9 months D) 1 year",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-958ee436-c9f2-44d1-ba68-aff534b43b22"
+  },
+  {
+   "back_translation": "The proposed guideline value for radioactivity in drinking water is: A) Total alpha activity 0.1 Bq/L and total beta activity 1.0 Bq/L B) Total alpha activity 1.0 Bq/L and total beta activity 0.1 Bq/L C) Total alpha activity 1.0 Bq/L and total beta activity 10.0 Bq/L D) Total alpha activity 10 Bq/L and total beta activity 1.0 Bq/L",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-9696296f-f81e-42b8-90e5-398da9c83945"
+  },
+  {
+   "back_translation": "Role of ASHA in DOTS treatment:- A) Direct observation on daily basis B) Helping in diagnosis C) DOTS provider D) Giving BCG vaccine",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-96ea4e8d-b3b3-416b-b0e0-ededb97752b1"
+  },
+  {
+   "back_translation": "After birth, for the 2-week check-up, the mother and father of a newborn come. The mother complains of 'colic' and asks if she can use goat's milk instead of breastfeeding. In the case of using goat's milk instead of breastfeeding or cow's milk, which of the following should be your main concern? A) It has insufficient calories. B) It has insufficient folate. C) It has insufficient whey. D) It has insufficient casein.",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-976a1ccf-88a7-4772-99db-fe0b974653e4"
+  },
+  {
+   "back_translation": "After yellow fever vaccination, in how many days does it become effective: A) 5 days B) 10 days C) 10 weeks D) 10 months",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-98ae7d65-c4b5-4cd9-a862-815e855b41f2"
+  },
+  {
+   "back_translation": "Where should Vitamin A vaccine be stored:- A) +2°C to +8°C B) -15°C to -25°C C) Outside cold chain D) In ILR",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-99097e91-bbb6-4768-9e4b-3ef8339bd03a"
+  },
+  {
+   "back_translation": "Persistent watery diarrhea in children - A) 7 days B) 14 days C) 21 days D) 1 month",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-99ba8804-9527-4850-97ce-f94787c1932c"
+  },
+  {
+   "back_translation": "ORS should be discarded after 6 hours, after 12 hours, after 24 hours, after 36 hours.",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-9b47b6d9-d8fc-475e-b6c2-a013a65d9d6b"
+  },
+  {
+   "back_translation": "How many years does three doses of tetanus vaccine provide protection?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-9c9e75ce-3dd8-483d-9986-c62e3b904419"
+  },
+  {
+   "back_translation": "Under NRHM, postnatal visits are done by ASHA as Home Based Newborn Care. In case of institutional delivery, on which days should these visits be done by ASHA?\nA) 3,7,14,21,28,42\nB) 1,3,7,14,21,42\nC) 3,7,14,28,35,42\nD) 3,7,10,14,21,42",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-9e086666-0256-4e98-8011-1977f99a99bb"
+  },
+  {
+   "back_translation": "A total of ....... iron and folic acid tablets are given to a pregnant woman by the health worker- A) 70 B) 90 C) 100 D) 150",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-9e42d78f-2e51-455d-8e7f-e15b2cee2a06"
+  },
+  {
+   "back_translation": "The book 'Airs, Water and Places', which is considered a treatise on social medicine and health science, is written by whom?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-9e630ae1-772e-4325-92e7-26c9485004cb"
+  },
+  {
+   "back_translation": "What is the recommended schedule for pre-exposure prophylaxis for rabies? A) 0, 3, 7 days B) 0, 7, 14 days C) 0, 7, 28 days D) 0, 3, 7, 14, 21 days",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-9fbaedfa-8735-45d7-adf7-cf163fe4e478"
+  },
+  {
+   "back_translation": "Mansonoides mosquito transmits the following diseases - A) Bancroftian filariasis B) Brugian filariasis C) Malaria D) Dengue",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-9fc0be7e-5e52-49be-9b69-e0d3d857e9f5"
+  },
+  {
+   "back_translation": "The new RNTCP software for monitoring the TB control programme is- A) NIKSHAY B) NISCHAY C) NIRBHAI D) E-DOTS",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-a1301108-3a4e-4e53-8b91-861edb3c58d9"
+  },
+  {
+   "back_translation": "In comparison to breast milk, which of the following is present in higher amount in colostrum: A) Carbohydrates B) Fat C) Sodium D) Potassium",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-a476c1f3-c6d5-45d9-b85b-7deb75d088fc"
+  },
+  {
+   "back_translation": "Who among the following proved that malaria is transmitted by Anopheles mosquito?\nA) Robert Koch\nB) Louis Pasteur\nC) Ronald Ross\nD) Walter Reed",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-a6be42cc-2cb9-4d97-8a84-0537d400dfbe"
+  },
+  {
+   "back_translation": "The most undesirable metal in drinking water is: A) Iron B) Copper C) Zinc D) Lead",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-abbb2292-858c-4692-8244-dc8de3f225a5"
+  },
+  {
+   "back_translation": "Quality indicators of RCH programme – a) Number of high risk women referred b) Number of children immunized c) Number of women died d) Number of newborns whose birth weight was recorded e) Number of neonatal deaths A) abd B) bcd C) abc D) ab",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-acbb2bd0-415c-4a01-95e5-b0e9b062f3d8"
+  },
+  {
+   "back_translation": "The newly introduced contraceptive program in Family Planning is\nA) Paribahana\nB) Antara\nC) Prerana\nD) Indradhanush",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-ae23aa9a-7190-43ca-a343-e74cf987e250"
+  },
+  {
+   "back_translation": "IUCD with the lowest time limit is:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-ae374128-f101-4043-ab77-d2e94df10c40"
+  },
+  {
+   "back_translation": "The treatment of a patient with recently sputum positive pulmonary TB is\nA) RMP + INH + PZM\nB) RMP + INH + PZM + SMC\nC) RMP + INH + PZM + ETM\nD) RMP + INH + ETM",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-aeb834d8-c8b4-47bc-944c-17281e690401"
+  },
+  {
+   "back_translation": "Which of the following vaccines are given at 5 years of age according to the national immunization schedule? A) Pentavalent vaccine, vitamin A B) DT booster C) DPT booster, OPV, vitamin A D) DPT booster, vitamin A",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-b01a7de9-efcc-4810-9de1-eaf0597934e9"
+  },
+  {
+   "back_translation": "Which of the following is a differentiating feature between Anopheles and Aedes mosquitoes - A) Pupa has broad siphon B) Eggs are oval shaped C) Wings have no spots D) Pupae are small",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-b0d2a048-02ed-4353-b8e0-b60ae9885e61"
+  },
+  {
+   "back_translation": "The defluoridation process of drinking water developed by NEERI is commonly known by which name? A) Activated sludge process B) Recarbonation process C) Nalgonda process D) Double pot method",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-b133b6ae-9d87-4d33-8400-62b585794008"
+  },
+  {
+   "back_translation": "A full immunization course against Tetanus with 3 doses of Tetanus toxoid provides protection for how many years - A) 5 B) 10 C) 15 D) 20",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-b29a2276-4d5e-4d35-b1de-e9a1cf60736f"
+  },
+  {
+   "back_translation": "Iron deficiency anemia is associated with which worm? A) Roundworm B) Hook worm C) Tape worm D) Dog tape worm",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-b3159ebc-ecaa-47d2-b7c0-1d0c263892ad"
+  },
+  {
+   "back_translation": "For how many months is an anganwadi worker given training - A) 3 months B) 4 months C) 5 months D) 6 months",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-b4816029-73d3-4c73-af3a-df1cddbe4fa5"
+  },
+  {
+   "back_translation": "Under RNTCP, in MDB, which of the following drugs is not used?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-b53f4060-1f11-4a17-a34c-1d495637abe7"
+  },
+  {
+   "back_translation": "WHO's 'International Health Regulations' specify measures through strict air and sea traffic regulations to prevent the spread of yellow fever. What should be the Aedes aegypti index to ensure freedom from yellow fever?\nA) 1%\nB) 2%\nC) 3%\nD) 5%",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-b68e9df7-9312-4d62-8f17-e6676b43bc74"
+  },
+  {
+   "back_translation": "According to WHO, how is low birth weight defined? A) Gestational age < 34 weeks B) Birth weight < 10th percentile C) Birth weight less than 2.5 kg D) Gestational age < 28 weeks",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-b6b181dd-c318-4545-a1cd-ec43f81ccbd3"
+  },
+  {
+   "back_translation": "Tuberculous pericarditis is included in which treatment category of DOTS strategy? A) Category I B) Category II C) Category III D) Category IV",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-b76b0c2b-d98d-41fc-ac1b-eab439544573"
+  },
+  {
+   "back_translation": "In RNTCP, one tuberculosis unit covers how much population? A) 100000 B) 500000 C) 30000 D) 1000",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-b8d6fe74-bcfc-4ec8-96f9-43474f352ec7"
+  },
+  {
+   "back_translation": "Besides the 3 D's (Diarrhoea, Dermatitis, and Dementia) caused by Niacin deficiency, the 4th D indicates: A) Death B) Destruction C) Debilitating D) Disability",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-b954dfb2-598c-4cb6-aca1-3734aaf954f0"
+  },
+  {
+   "back_translation": "The sterilization methods used by family welfare programmes are: A) IUCD B) OCP C) Vasectomy D) Condom",
+   "faithful": false,
+   "issue": "The Odia translation uses 'ବନ୍ଧ୍ୟାକରଣ' (sterilization), which refers specifically to permanent methods, whereas the original English asks about 'spacing methods', which are temporary methods. This changes the meaning of the question and could lead to a different answer, as Vasectomy is not a spacing method.",
+   "id": "medmcqa-train-ba477553-bd0c-46c1-8704-e501fee4d23f"
+  },
+  {
+   "back_translation": "In IMNCI, pneumonia is classified by which of the following- A) Fast breathing B) Wheezing C) Fever D) Chest indrawing",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-bb59359b-4da4-406d-93a9-147d2d7dab9c"
+  },
+  {
+   "back_translation": "Dengue hemorrhagic fever occurs in: A) In the case of malnourished patients B) In the case of patients with reduced immunity C) When type 2 infects a previously infected person D) In the case of persons having high fever",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-bc27633a-1f1d-471d-bb38-798f63ae6636"
+  },
+  {
+   "back_translation": "In chlorination of water, the main disinfecting action occurs due to which of the following:- A) Hydrogen ions B) Hydrochloric acid C) Hypochlorous acid D) Chloride ions",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-bd084936-fc66-4f17-9de3-08b45059a7c9"
+  },
+  {
+   "back_translation": "A 5-year-old child's rash appears on the first day of fever. After a few days, the rash disappears and the child develops ataxia. The most probable diagnosis is: A) Measles B) Fifth disease C) Chicken pox D) Rocky mountain spotted fever",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-bd6e7930-208d-4de6-843d-36f2685f2dc5"
+  },
+  {
+   "back_translation": "Among the following IUCDs, which one has a lifespan of 10 years? A) CuT380A B) CuT200 C) Nova T D) Multiload",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-be294010-f175-4484-bd06-8208174c722f"
+  },
+  {
+   "back_translation": "A mother has a history of antenatal fetal death due to neural tube defect in the first child. During preconceptional counseling, how much folic acid (micrograms/day) will you prescribe?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-be2b135e-9fcf-41e9-8ee8-8c1d792c8b76"
+  },
+  {
+   "back_translation": "Lactose in per 100 grams of mother's milk - A) 3.4 B) 4.4 C) 5.1 D) 7.5",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-be53b0f1-156c-4d00-9771-5124d21cae79"
+  },
+  {
+   "back_translation": "The main carrier of Dengue fever is - A) Aedes aegypti B) Aedes albopictus C) Aedes polynesiensis D) Aedes scutellaris",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-bea7fda7-c42c-4f7f-af59-5459a664b179"
+  },
+  {
+   "back_translation": "Included in arboviral infections are - a) Chikungunya fever b) West Nile fever c) JE d) Sandfly fever e) Malaria A) abcd B) acd C) bcd D) abd",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-bf2fad88-97cd-44c4-b786-312555574d34"
+  },
+  {
+   "back_translation": "According to WHO, the major signs for AIDS case definition are - a) Generalized lymphadenopathy b) Fever lasting more than 1 month c) Cough lasting more than 1 month d) Chronic watery diarrhoea lasting more than 1 month e) Weight loss more than 10%. A) abc B) ade C) ace D) abde",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-bf6f8130-33f6-4061-b322-d8cf45a94b05"
+  },
+  {
+   "back_translation": "Among the following infections, in which is mosquito the main carrier?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-bfc4b4fb-de12-4f16-922f-3a1ee38ddd54"
+  },
+  {
+   "back_translation": "Reversible methods of contraception are: a) Female sterilization b) OCP c) IUCD d) Barrier e) Depot injection A) bce B) abd C) abcd D) bcde",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-c0f7880c-439b-4cf5-aa07-bfc88b443c33"
+  },
+  {
+   "back_translation": "In the case of iron deficiency anemia, when the hemoglobin level becomes normal and iron stores in the body are replenished, for how many days should iron tablets be recommended?\nA) 0-3 months\nB) 3-6 months\nC) 6-12 months\nD) 12-24 months",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-c45a4da3-3b93-42ef-8a0b-89419ae68d24"
+  },
+  {
+   "back_translation": "The incubation period of foodborne salmonella infection is: A) 1-6 hours B) 12-24 hours C) 1-2 days D) 6-12 hours",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-c53f8bc6-9162-474f-8095-650c25209ad7"
+  },
+  {
+   "back_translation": "A child was exposed to excessive fluoride in drinking water for a long time. What will be the earliest symptom of fluorosis in this child? A) ARDS B) Delay in language development C) Mottled enamel D) Osteoporosis",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-c618cc5f-ad00-47fe-a992-6a1ca2c74a1a"
+  },
+  {
+   "back_translation": "Which among the following is the nodal ministry of the Integrated Child Development Services (ICDS) programme? A) Ministry of Human Resource Development B) Ministry of Rural Development C) Ministry of Health and Family Welfare D) Social Justice",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-c64a16b7-86fe-49bd-a7a4-d6a19481ef38"
+  },
+  {
+   "back_translation": "When a definite blue colour is seen from the 3rd cup in the Horrock's test, what is the amount of good quality bleaching powder required to chlorinate a round well of 4 meter diameter and 6 meter water column depth to achieve a specific PPM of residual chlorine?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-c66880b0-c325-4b1d-aa1b-5820bd84b9c5"
+  },
+  {
+   "back_translation": "In maternal and child welfare program, sample collection is done by which method? A) Systematic B) Cluster-30 C) Group D) Stratified",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-c7ab777b-1d31-4260-b7f8-8bd784561e33"
+  },
+  {
+   "back_translation": "In RCA latrine, the depth of water seal is\nA) 1cm\nB) 2cm\nC) 5cm\nD) 12cm",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-c98f181d-d1f1-495a-bf81-3b0f1e018cef"
+  },
+  {
+   "back_translation": "5 year old child has had watery diarrhea for 7 days, at the time of examination weight = 10 kg, skin is wrinkled but skin pinch is normal, the amount of sodium in ORS should be - A) 45 meq/Lit B) 60 meq/Lit C) 75 meq/Lit D) 90 meq/Lit",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-cc455fc2-fcc5-478c-a868-55c192d99058"
+  },
+  {
+   "back_translation": "In child survival and safe motherhood programme, during delivery which one is not advised as a provision - A) Clean room B) Clean tie C) Clean perineum D) Clean cord",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-cd17beac-3c9a-4f75-90ac-eec2c3419e4d"
+  },
+  {
+   "back_translation": "In Africa, for a specific disease, in a local outbreak area, vaccination was being given, but due to shortage of vaccines, mass chemoprophylaxis treatment was given to people who were not diseased. What type of prevention is this? A) Specific protection B) Health promotion C) Early diagnosis and treatment D) Rehabilitation",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-cf9680d4-6b3b-436c-84d2-fe1e2bf482b6"
+  },
+  {
+   "back_translation": "During an acute diarrhea episode, which micronutrient supplement should be given?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-d0c38398-ad8f-413d-9676-9f96a2f10882"
+  },
+  {
+   "back_translation": "Function of female health worker – a) To conduct 50% of deliveries b) To train dais c) To enlist dais of the sub-centre d) Chlorination of water e) Collection of urine samples A) a B) c C) ac D) bc",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-d100d4e7-08a4-49db-a2da-5945265f5905"
+  },
+  {
+   "back_translation": "Among workers working in the industrial sector, the most common heavy metal poisoning is - A) Lead B) Arsenic C) Mercury D) Cadmium",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-d1dad1bc-a245-43b8-a5f0-8100416d2038"
+  },
+  {
+   "back_translation": "A 10-year-old girl has been suffering from a 'cold' for 14 days. In the 2 days before the office visit, she has developed a fever of 39°C (102.2°F), purulent nasal discharge, facial pain, and a daytime cough. On examination of the nose after local decongestant application, pus is seen in the middle meatus. Which of the following is the most likely disease diagnosis?\nA) Brain abscess\nB) Maxillary sinusitis\nC) Streptococcal throat infection\nD) Sphenoid sinusitis",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-d2520b1e-5c32-4b39-a972-eb41d2492b81"
+  },
+  {
+   "back_translation": "The efficiency of the cold chain system for oral polio vaccine as monitored by Vaccine Vial Monitor (VVM) depends on the following: A) Change in the colour of the vaccine B) Temperature indicator of the system C) Viral potency test D) Change in colour of the monitor",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-d3613a67-121c-4492-a85b-98b0feba0eb9"
+  },
+  {
+   "back_translation": "Exclusive breastfeeding should be done till what age- A) 3 months B) 6 months C) 9 months D) 1 year",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-d3c8c9b0-1f6c-44f8-bd89-849129dcfbc5"
+  },
+  {
+   "back_translation": "Exclusive breast feeding is advised till what age- A) 3 months B) 6 months C) 9 months D) 10 months",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-d48354e8-afe7-4473-86cd-3a2ff26cb395"
+  },
+  {
+   "back_translation": "The recommended contact time in chlorination is - A) 30 minutes B) 1 hour C) 2 hours D) 3 hours",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-d5e3e0fd-49a7-4cf1-9c88-c5b47d2f4e09"
+  },
+  {
+   "back_translation": "After how many years should the Cu-T-380A IUCD be replaced: A) 4 years B) 6 years C) 8 years D) 10 years",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-d8170329-2fe7-4175-b471-170c0b25c75d"
+  },
+  {
+   "back_translation": "To prevent yellow fever from spreading across borders, the area around airports and seaports should be free from breeding of Aedes mosquitoes. What is the area to be kept free of Aedes mosquito/vector? A) At least 200m around the sea/airport B) At least 300m around the sea/airport C) At least 400m around the sea/airport D) At least 500m around the sea/airport",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-d83af158-8a05-4717-8254-9bcb579e95d0"
+  },
+  {
+   "back_translation": "Micronutrient associated with rash and watery diarrhea is: A) Manganese B) Copper C) Zinc D) Iron",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-d97e0fca-3912-4e00-96cc-2acf542d2dd8"
+  },
+  {
+   "back_translation": "The earliest clinical sign of Vitamin A deficiency is – A) Conjunctival xerosis B) Corneal xerosis C) Bitot's spots D) Keratomalacia",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-d9d99ea5-93e6-4a28-84a8-1312c8f89d7b"
+  },
+  {
+   "back_translation": "Exclusive breastfeeding is done till how many months: A) 4 months B) 6 months C) 8 months D) 10 months",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-dabd416e-240f-416e-9dfb-302605adf5f8"
+  },
+  {
+   "back_translation": "How is the effect of pyrethrum on mosquitoes described – A) Residual B) Repellent C) Knock down D) Contact",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-daff9edf-0c14-4bb9-bf28-eb78b63c929d"
+  },
+  {
+   "back_translation": "According to international agreement, if measured within the first hour of birth, low birth weight is defined as: A) Less than 2000 grams B) Less than 2800 grams C) Less than 2500 grams D) Less than 3000 grams",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-dc7076ef-0f73-4cb4-bb0c-d810ecf716c7"
+  },
+  {
+   "back_translation": "IMNCI recommendations are applicable up to what age? A) 5 years B) 6 years C) 10 years D) 12 years",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-dce61aa3-4b90-456c-95fa-9322bda8ac08"
+  },
+  {
+   "back_translation": "A patient who has sputum positive pulmonary tuberculosis, has been on ATT for the past 5 months but the patient's sputum is still AFB positive. This case is called - A) New case B) Failure case C) Relapse case D) Drug defaulter",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-ddb03060-5313-48e9-b499-56e4a2bb51c9"
+  },
+  {
+   "back_translation": "In the case of a woman, IUCD should not be used if she has- A) Genital herpes with severe non-purulent discharge B) Pelvic tuberculosis C) AIDS on ARV therapy D) Recto-vaginal fistula",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-ddcf5f2f-c9a2-4c2e-ba72-904e1c5e2b78"
+  },
+  {
+   "back_translation": "Among the following countries, which one is a 'Rabies free country'?\nA) USA\nB) Russia\nC) Australia\nD) France",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-de5154dc-1144-46ed-8b7f-d5dacb375893"
+  },
+  {
+   "back_translation": "According to modified Jones criteria, which of the following is a minor criterion for the diagnosis of Rheumatic fever (RF) - A) ASO titre B) Past history of Rheumatic fever C) Fever D) Subcutaneous nodules",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-e0e380e3-dc45-4cfc-ab3e-d2d8de5068a6"
+  },
+  {
+   "back_translation": "Program for screening developmental delay, deficiency and neonatal genetic defects\nA) Janani Suraksha Yojana (JSY)\nB) Janani Shishu Suraksha Karyakram (JSSK)\nC) Rashtriya Bal Swasthya Karyakram (RBSK)\nD) Rashtriya Kishor Swasthya Karyakram",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-e1408ffc-c61a-4980-9731-290fe27d31a6"
+  },
+  {
+   "back_translation": "The incubation period of yellow fever is - A) 3 to 5 days B) 3-4 weeks C) 1 to 2 weeks D) 8-10 weeks",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-e375bafe-8d79-449e-bac4-eeb67fae47f9"
+  },
+  {
+   "back_translation": "A 10-year-old boy is complaining of acute bloody diarrhea and a history of fever. The doctor on duty suspects it to be due to Shigella infection. What will be the drug of choice for it? A) Penicillin B) Doxycycline C) Azithromycin D) Ciprofloxacin",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-e44ff7a9-a0e1-40c8-aa96-4ef5d3cc44fc"
+  },
+  {
+   "back_translation": "The patient was given chloroquine and doxycycline for 7 days. The patient's fever decreased within 4 days, but in the peripheral smear, some gametocytes of Plasmodium falciparum were seen. This type of drug resistance is - A) R1 type B) R2 type C) R3 type D) R4 type",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-e4db8a6b-f808-46f8-8507-5d0b31789591"
+  },
+  {
+   "back_translation": "Contraindication to breastfeeding: a) Mother's sputum negative b) Mother on bromocriptine therapy c) Excessive breast engorgement d) Breast cancer (Ca Breast) e) Mother is taking domperidone A) c B) d C) bd D) ac",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-e6ab2b6d-d815-4ac3-bd0a-ea6ecdc5e1ef"
+  },
+  {
+   "back_translation": "Where does the Anopheles mosquito lay eggs - A) Clean water B) Chlorinated water C) Flowing water D) Water-logged shallow pools",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-e86fe39f-e1a0-4c85-abb6-029a39036070"
+  },
+  {
+   "back_translation": "Giving iron and folic acid supplementation to children is a type of: A) Health promotion B) Primordial prevention C) Specific protection D) Secondary prevention",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-e902e5f1-9cd9-4e87-b8d0-f7463fca47c7"
+  },
+  {
+   "back_translation": "In ORS, 75 m moUlitre- A) Sodium B) Potassium C) Glucose D) Chloride is present",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-eac495f3-3b3a-490d-8dfe-8c3f8952507b"
+  },
+  {
+   "back_translation": "A 12 kg child has liquid diarrhoea, the amount of fluid substance to be replaced within the first 4 hours:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-eac54d3d-be28-4873-a32a-93bcefa39af4"
+  },
+  {
+   "back_translation": "What is included in Janani Suraksha Yojana? A) Tetanus vaccination B) Institutional delivery C) Iron supplementation D) Abortion",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-ebd1255d-47d2-4f3f-b08f-037f643655bc"
+  },
+  {
+   "back_translation": "The fatty acid that is found exclusively in breast milk is:- A) Linoleic acid B) Linolenic acid C) Docosa hexanoic acid D) Eichosa pentanoic acid",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-ee76a177-3113-44ac-b856-d98c0e45ee98"
+  },
+  {
+   "back_translation": "What is the mortality rate of rabies?\nA) 25%\nB) 50%\nC) 75%\nD) 100%",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-ef24e45e-b742-4617-b1f6-f57df2c4973f"
+  },
+  {
+   "back_translation": "Not a part of DOTS\nA) Accountability\nB) Political commitment\nC) Uninterrupted drug supply\nD) Medicines given for 30 days",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f05d81e5-2a93-4b24-acb7-c97bd55c0640"
+  },
+  {
+   "back_translation": "The amount of iron present in 100 grams of breast milk is: A) 1 ug B) 10 ug C) 50 ug D) 100 ug",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f26afc62-1e95-454a-ba28-270f305223b5"
+  },
+  {
+   "back_translation": "What does the presence of nitrate in drinking water indicate:- A) Recent pollution B) Remote pollution C) Radioactivity D) Coliform",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f2b83ad5-de16-422c-9b5b-d2a93bcb9e40"
+  },
+  {
+   "back_translation": "Under the DOTS strategy of the Revised National Tuberculosis Programme, if after 2 months of intensive phase treatment with 4 drugs, category I patients' sputum is positive, then the recommended management method is -\nA) Start the continuation phase of treatment with INH and rifampicin\nB) Even if the sputum is positive after that, continue the intensive phase treatment with 4 drugs for only 1 month\nC) Continue the intensive phase treatment with 4 drugs until the sputum becomes negative\nD) Add one more drug, that is, use 5 drugs until the sputum becomes negative",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f3859d50-8a76-41ba-b2db-bd2b6dc44497"
+  },
+  {
+   "back_translation": "A 5-year-old child has watery diarrhoea, according to plan A, how much ORS should be given after each diarrhoea episode? A) 50 ml B) 100 ml C) 200 ml D) According to thirst",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f3d9608a-9883-4bbe-aea3-a899a7f077f0"
+  },
+  {
+   "back_translation": "The mosquitoes whose eggs remain attached to aquatic plants are",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f4324d77-d6d8-44dc-9e4d-3e94e4844d09"
+  },
+  {
+   "back_translation": "Which is the most common heavy metal poisoning in the world?\nA) Sisa (Lead)\nB) Arsenic\nC) Parada (Mercury)\nD) Kyanadiyam (Cadmium)",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f4a692e8-2156-44c7-b6ae-543a369d49ae"
+  },
+  {
+   "back_translation": "Exclusive breast feeding means\nA) Only breast feeding on demand + solid foods at other times\nB) Breast feeding + solid foods + water\nC) Breast feeding + water\nD) Only breast feeding",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f514e5ec-8006-4ca3-8740-e05702e90bce"
+  },
+  {
+   "back_translation": "The cause of infective diarrhoea is- a) Rotavirus b) Calcivirus c) Flavivirus d) Enterovirus A) abd B) bcd C) abc D) ab",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f7430763-729b-4a59-aeaa-3844b78d0862"
+  },
+  {
+   "back_translation": "Which of the following is used for sterilizing and disinfecting blood stains?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f7a51d16-7574-46a5-b45d-ce6465767ed7"
+  },
+  {
+   "back_translation": "\"There are three great enemies of mankind: fever, famine, and war; among these, the greatest and most terrible is fever.\" Whose saying is this?\nA) Sir William Osler\nB) William Harvey\nC) Ronald Ross\nD) Joseph Lister",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f81b04ea-ec0b-4987-8e96-ee53f383d8ae"
+  },
+  {
+   "back_translation": "According to RNTCP guidelines, what is the minimum number of sputum samples required to confirm diagnosis of tuberculosis:\nA) One\nB) Two\nC) Three\nD) Four",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f91ee0c0-34af-4a8e-bf29-b3af2d76f79f"
+  },
+  {
+   "back_translation": "After home delivery, the number of ASHA visits is:",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-f9ee5fc6-b1c1-4127-a0e8-ce65e2a4d2f0"
+  },
+  {
+   "back_translation": "A child, after consuming food at a party, complains of vomiting and watery diarrhoea within 1-5 hours. The diagnosis is",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-fa03a678-c496-4d88-9a52-db89de7ee613"
+  },
+  {
+   "back_translation": "A 3 month old child has moderate fever, dry cough and mild respiratory distress. After a mild antibiotic course, the child's condition improved temporarily, but again high fever, cold and cough, and increased respiratory distress are seen. Chest X-ray shows hyperlucency and PFT shows obstructive pattern. What is the most probable diagnosis?\nA) Alveolar microlithiasis\nB) Post viral syndrome\nC) Follicular bronchitis\nD) Bronchiolitis obliterans",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-fa2d43f0-ae19-4eb4-bfec-dff35d3a47e4"
+  },
+  {
+   "back_translation": "What is the cut-off value of Mid Upper Arm Circumference (MUAC) to diagnose severe malnutrition? A) 11.5 cm B) 12.5 cm C) 13.5 cm D) 14.5 cm",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-fac9ea82-f633-4719-8762-e8bdaed51aab"
+  },
+  {
+   "back_translation": "A pregnant woman at 32 weeks of pregnancy has come to OPD for regular antenatal checkup and on examination, swelling in her feet (pedal edema) is seen and on repeated blood pressure measurement it is 150/100 mm of Hg. In her urine, protein is 2+. In the case of this patient, which of the following will be chosen as the first line drug?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-fae31f4a-4de4-4bdf-af92-1adb2931e370"
+  },
+  {
+   "back_translation": "In malaria control, the insecticide used for insecticide-treated bed nets (ITBN) is- A) Deltamethrin B) Malathion C) Lindone D) Fenitrothion",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-fdcdc0e4-cd72-4051-8230-f717d0827412"
+  },
+  {
+   "back_translation": "Prophylactic measures for health workers working in a plague ward are - a) Vaccine b) Tetracycline during duty c) A course of tetracycline d) Vaccine and erythromycin e) Observation A) ac B) a C) ab D) bc",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-ff3bc438-722d-4724-8f52-5f7597ea4bd3"
+  },
+  {
+   "back_translation": "The preferred treatment for sputum positive pulmonary tuberculosis detected in the first trimester of pregnancy is: A) Defer till the second trimester B) Start Cat. I immediately C) Start Cat. II immediately D) Start Cat. III immediately",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-ff811171-e9f5-4425-9e00-25fc9a12cd3a"
+  },
+  {
+   "back_translation": "In the ICDS scheme, children up to .................... years of age are included - A) 6 B) 10 C) 4 D) 8",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-train-ff987c3c-860b-442f-8a7e-161ad414ebd3"
+  },
+  {
+   "back_translation": "An 18-month-old child who has not taken any vaccine till now has presented. Which vaccine will you give?\nA) DPT, OPV and MMR\nB) Only Pentavalent vaccine\nC) BCG and OPV\nD) MMR, OPV, Rotavirus",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-218972be-3960-421c-bdc4-8a7627c5e548"
+  },
+  {
+   "back_translation": "An unimmunized 13-month-old child has come to you in OPD, according to the latest immunization schedule, which vaccines will you advise?\nA) OPV 3 doses, 1 IPV, 3 Pentavalent and 1 measles\nB) BCG, OPV 3 doses, 3 IPV, 3 Pentavalent and 1 measles\nC) OPV 3 doses, 1 IPV, 3 Pentavalent and 2 measles\nD) OPV 3 doses, 3 IPV, 3 DPT : Hep-B",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-238019d8-3c6b-486e-9d00-fda1273d22e7"
+  },
+  {
+   "back_translation": "A 23-year-old woman taking anti-epileptic medicine for seizure disease is getting married. When should folic acid supplementation be advised to the patient? A) At any time as soon as she comes to the clinic irrespective of pregnancy B) Three months before becoming pregnant C) First trimester D) As soon as pregnancy is confirmed",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-35624499-7ec5-46f1-8cc2-befa686829c4"
+  },
+  {
+   "back_translation": "In a case of acute rheumatic fever, the very first valvular lesion is – A) Mitral regurgitation (MR) B) Aortic regurgitation (AR) C) Mitral stenosis (MS) D) Aortic stenosis (AS)",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-3ed188d6-3605-4419-b71e-118167218468"
+  },
+  {
+   "back_translation": "What should be the ideal temperature in the delivery room for keeping the newborn baby in the warmer?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-5fa2e23f-c19c-4828-b240-59b7a0a84834"
+  },
+  {
+   "back_translation": "For monitoring the growth of children, which of the following indicators is used at anganwadi centers?\nA) Height according to age\nB) Weight according to age\nC) Weight according to height\nD) Mid-part circumference of the arm",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-658ebcea-6f61-4281-a426-848ad0dcf8bf"
+  },
+  {
+   "back_translation": "For antenatal detection of Down syndrome, in the quadruple test, which of the following markers is not used?\nA) AFP\nB) ss-hCG\nC) Estradiol\nD) Inhibin",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-762b1d6e-6206-45cf-baa7-55b1c14d5fb1"
+  },
+  {
+   "back_translation": "A 16-year-old girl comes to your clinic and asks for cervical cancer vaccination (Ca cervix vaccination). Which of the following should be given?\nA) Gardasil 9\nB) Biovac\nC) Polymer 7\nD) Cohen 5",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-7bb29056-c6b1-4d7b-b513-e6eab45eeb86"
+  },
+  {
+   "back_translation": "After a disaster, which vaccine is effective for mass vaccination? A) Cholera B) Typhoid C) Measles D) Scrub typhus",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-85377a0a-3388-46b2-b2ba-43b90a2b7955"
+  },
+  {
+   "back_translation": "According to WHO, in pregnancy anemia is diagnosed when hemoglobin level is less than: A) 10.0 gm% B) 11.0 gm% C) 12.0 gm% D) 9.0 gm%",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-89e0b62e-fa1d-4964-8870-d57cb8b871f4"
+  },
+  {
+   "back_translation": "Recommended daily intake of iodine in pregnancy- A) 90 microgram B) 120 microgram C) 150 microgram D) 250 microgram",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-8cc404b2-cdb1-4bea-be17-2dcd2edb48d8"
+  },
+  {
+   "back_translation": "A woman who has recently delivered, with a 15-day-old child, is suffering from cough, sneezing, and fever and needs help. She does not have money to bear the transportation expenses to go to the nearest hospital. Which national programme can help this woman? A) JSSK B) Indira Gandhi Yojana C) F-IMNCI D) Home-based Care",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-98e20d31-45bf-46c2-80cd-a9020dcaf014"
+  },
+  {
+   "back_translation": "In a community, the average haemoglobin level of pregnant women is found to be 10.6 g/dL and the standard deviation is 2 g/dL. Below which of the following haemoglobin levels will 5% of pregnant women have their haemoglobin level?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-9e897983-8674-4556-9457-457acfa15d9e"
+  },
+  {
+   "back_translation": "Improvement of quality of labour room is under which program? A) LaQshya B) Improving care of newborn C) Ayushman Bharat Scheme D) JSSK",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-a95f4998-4d5f-43c4-ba66-78e1a1cb8b57"
+  },
+  {
+   "back_translation": "A 6-month-old conscious child is brought with vomiting and watery diarrhea. RR–45/min, HR–130/min, S P–85 mm of Hg. Capillary refill time is 4 seconds. The diagnosis is –\nA) Early compensated hypovolemic shock\nB) Early decompensated hypovolemic shock\nC) Late compensated hypovolemic shock\nD) Late decompensated shock due to SVT",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-c2c17a3d-3302-481b-8550-6985d54126c7"
+  },
+  {
+   "back_translation": "Vasanthi's child was separated from breastfeeding on the fifth day after birth and was given sugarcane juice. The child developed hypoglycemia and hepatomegaly. In biochemical examination, hypophosphatemia, enzyme deficiency, and reducing substances in urine were observed. The child is probably suffering from deficiency of which of the following enzymes?",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-e621e03f-d935-427f-a7a7-14f6f9a0efab"
+  },
+  {
+   "back_translation": "Which of the following is an indication for tonsillectomy – a) Rheumatic fever b) Glomerulonephritis c) Recurrent upper respiratory infection d) Persistent carrier of diphtheria bacilli A) ab B) cd C) bd D) ac",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-fd315adc-df4b-4a81-895b-6f093eeb71b2"
+  },
+  {
+   "back_translation": "The meaning of malaria control is: A) To reduce malaria-caused death rate to zero B) To prevent local transmission for 3 years C) To reduce malaria disease in such a way that it is no longer a public health problem D) To reduce incidence rate to zero",
+   "faithful": true,
+   "issue": "",
+   "id": "medmcqa-validation-fff1837f-cb64-4f0a-9832-6d611b8e9f28"
+  }
+ ]
+}
