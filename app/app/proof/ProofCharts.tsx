@@ -68,7 +68,7 @@ function Stat({ label, value, sub }: { label: string; value: string | null; sub?
   return (
     <div className="rounded-xl bg-paper p-4">
       <p className="text-xs uppercase tracking-wide text-muted">{label}</p>
-      <p className={`mt-1 text-2xl font-semibold tabular-nums ${value === null ? "text-muted/60 text-base" : ""}`}>
+      <p className={`mt-1 text-2xl font-semibold tabular-nums ${value === null ? "text-muted text-base" : ""}`}>
         {value ?? "pending"}
       </p>
       {value !== null && sub && <p className="text-xs text-muted tabular-nums">{sub}</p>}
