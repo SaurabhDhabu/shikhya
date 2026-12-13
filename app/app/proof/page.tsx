@@ -3,6 +3,7 @@ import Link from "next/link";
 import { headlineGap, loadResults } from "@/lib/results";
 import { PHOTOSYNTHESIS_DOUBT, compareHref } from "@/lib/samples";
 import ProofCharts from "./ProofCharts";
+import { LEXICON_SIZE } from "@/lib/termlens";
 
 export const metadata: Metadata = { title: "Proof · Shikhya" };
 
@@ -13,6 +14,7 @@ const SPONSORS = [
     items: [
       "Translate the English science MCQ set (SciQ) into Odia; answer keys unchanged",
       "Invent an Odia worked-explanation and glossary dataset",
+      `Invent a ${LEXICON_SIZE}-term Odia → English science lexicon that powers Term Lens`,
       "Improve: dedupe and quality pass on the invented data",
       "AutoScientist: LoRA fine-tune for Odia MCQ answering (if time allows)",
     ],
@@ -61,18 +63,18 @@ export default function ProofPage() {
         <p className="text-xs font-semibold uppercase tracking-wide text-brand">Live example</p>
         <p className="odia text-xl font-medium">{PHOTOSYNTHESIS_DOUBT}</p>
         <p className="text-sm text-muted">
-          &ldquo;What is photosynthesis?&rdquo; asked in Odia. Run it both ways, live through Prune: the plain model, and the
-          same model grounded with Adaption-invented Odia notes.
+          &ldquo;What is photosynthesis?&rdquo; asked in Odia. Run it both ways, live through Prune: the plain model, and
+          Shikhya, the same model with Term Lens hints and Adaption-invented Odia notes.
         </p>
         <Link
           href={compareHref(PHOTOSYNTHESIS_DOUBT)}
           className="inline-flex min-h-11 items-center rounded-full bg-brand px-5 py-2 font-medium text-white hover:opacity-90"
         >
-          Run it live: base vs grounded →
+          Run it live: Plain vs Shikhya →
         </Link>
       </section>
 
-      <ProofCharts results={results} />
+      <ProofCharts results={results} lexiconSize={LEXICON_SIZE} />
 
       <section className="space-y-4">
         <h2 className="text-xl font-semibold">Architecture: who does what</h2>

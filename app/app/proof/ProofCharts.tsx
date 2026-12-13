@@ -76,7 +76,13 @@ function Stat({ label, value, sub }: { label: string; value: string | null; sub?
   );
 }
 
-export default function ProofCharts({ results: r }: { results: Results }) {
+/** "p = 0.12 (not yet significant)" style text. */
+function pText(p: number): string {
+  const v = p < 0.001 ? "p < 0.001" : `p = ${p.toFixed(p < 0.01 ? 3 : 2)}`;
+  return p >= 0.05 ? `${v} (not yet significant)` : `${v} (significant at 0.05)`;
+}
+
+export default function ProofCharts({ results: r, lexiconSize }: { results: Results; lexiconSize: number }) {
   const e1 = r.e1;
   const gap = e1 ? pct(e1.en_acc) - pct(e1.or_acc) : null;
   const p = r.prune;
@@ -125,23 +131,47 @@ export default function ProofCharts({ results: r }: { results: Results }) {
                 </>
               ) : null}
               {r.e2.n ? `${e1 ? " · " : ""}n = ${r.e2.n} questions` : ""}
+              {r.e2.p_value !== undefined ? ` · ${pText(r.e2.p_value)}` : ""}
             </p>
+            {r.e2.fixed !== undefined && r.e2.broke !== undefined && (
+              <p className="text-xs text-muted">
+                Context turned {r.e2.fixed} wrong answers right and {r.e2.broke} right answers wrong (McNemar exact test).
+              </p>
+            )}
             </>
           ) : (
             <Pending label="E2" />
           )}
         </Card>
 
-        <Card id="E3" title="Fix B: fine-tuned model" subtitle="AutoScientist LoRA vs its base model on Odia MCQs (stretch goal)">
+        <Card
+          id="E3"
+          title="Term Lens"
+          subtitle={`${lexiconSize} Odia science terms → English, generated with Adaption Invent. Matched terms are sent to the model as hints.`}
+        >
           {r.e3 ? (
-            <Bars
-              data={[
-                { name: "Base", value: pct(r.e3.base), color: OR },
-                { name: "LoRA", value: pct(r.e3.adapted), color: FIX },
-              ]}
-            />
+            <>
+              <Bars
+                data={[
+                  ...(e1 ? [{ name: "Odia", value: pct(e1.or_acc), color: OR }] : []),
+                  { name: "+ hints", value: pct(r.e3.or_acc_hints), color: FIX },
+                  ...(r.e3.or_acc_hints_ctx !== undefined
+                    ? [{ name: "+ hints + notes", value: pct(r.e3.or_acc_hints_ctx), color: FIX }]
+                    : []),
+                ]}
+              />
+              <p className="text-sm text-muted">
+                {e1 ? (
+                  <>
+                    Change vs plain Odia:{" "}
+                    <span className="font-semibold text-ink">{fmtSigned(pct(r.e3.or_acc_hints) - pct(e1.or_acc))} points</span>
+                  </>
+                ) : null}
+                {r.e3.n ? `${e1 ? " · " : ""}n = ${r.e3.n} questions` : ""}
+              </p>
+            </>
           ) : (
-            <Pending label="E3" />
+            <Pending label="E3 (Odia accuracy with term hints)" />
           )}
         </Card>
 
