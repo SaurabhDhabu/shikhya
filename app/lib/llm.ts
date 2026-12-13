@@ -30,7 +30,11 @@ export function llmConfigured() {
   return Boolean(process.env.PRUNE_API_KEY);
 }
 
-export async function complete(system: string, user: string): Promise<LlmResult> {
+/**
+ * `extraSystem` messages go after the main system prompt and before the user turn,
+ * in the same position the eval puts its Term Lens hints.
+ */
+export async function complete(system: string, user: string, extraSystem: string[] = []): Promise<LlmResult> {
   const c = getClient();
   if (!c) {
     return {
@@ -48,6 +52,7 @@ export async function complete(system: string, user: string): Promise<LlmResult>
     max_tokens: 900,
     messages: [
       { role: "system", content: system },
+      ...extraSystem.map((content) => ({ role: "system" as const, content })),
       { role: "user", content: user },
     ],
   });

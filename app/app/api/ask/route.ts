@@ -4,6 +4,7 @@ import { complete } from "@/lib/llm";
 import { contextAvailable, retrieve } from "@/lib/retrieval";
 import { ODIA_TUTOR_SYSTEM, askUserPrompt } from "@/lib/prompts";
 import { jsonError, limitOrNull, parseJson } from "@/lib/http";
+import { findTerms, termHintMessage, toTermInfo } from "@/lib/termlens";
 
 export const runtime = "nodejs";
 
@@ -12,6 +13,8 @@ const Body = z
     question: z.string().trim().min(2, "Question is too short").max(1000, "Question is too long"),
     // true: retrieve Adaption-invented Odia notes as context. false: plain model (the base for comparison).
     grounded: z.boolean().default(true),
+    // true: add Odia→English science term hints (Adaption-built lexicon) as a system message.
+    termLens: z.boolean().default(true),
   })
   .strict();
 
@@ -24,7 +27,9 @@ export async function POST(req: Request) {
   try {
     const groundingAvailable = body.grounded ? await contextAvailable() : false;
     const context = groundingAvailable ? await retrieve(body.question, 3) : [];
-    const r = await complete(ODIA_TUTOR_SYSTEM, askUserPrompt(body.question, context));
+    const hits = body.termLens ? findTerms(body.question) : [];
+    const hint = termHintMessage(hits);
+    const r = await complete(ODIA_TUTOR_SYSTEM, askUserPrompt(body.question, context), hint ? [hint] : []);
     return NextResponse.json(
       {
         answer: r.text,
@@ -33,6 +38,8 @@ export async function POST(req: Request) {
         grounded: body.grounded,
         groundingAvailable,
         contextUsed: context.length,
+        termLens: body.termLens,
+        terms: toTermInfo(hits),
       },
       { headers: { "Cache-Control": "no-store" } },
     );
