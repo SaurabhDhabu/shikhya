@@ -6,6 +6,7 @@ const LINKS = [
   { href: "/practice", label: "Practice" },
   { href: "/ask", label: "Ask" },
   { href: "/proof", label: "Proof" },
+  { href: "/visit", label: "Visit" },
 ];
 
 export default function Nav() {
@@ -17,14 +18,14 @@ export default function Nav() {
           <span className="text-lg font-semibold text-brand">Shikhya</span>
           <span className="odia text-base text-muted">ଶିକ୍ଷା</span>
         </Link>
-        <div className="flex gap-1">
+        <div className="flex gap-0.5 sm:gap-1">
           {LINKS.map((l) => {
             const active = path?.startsWith(l.href);
             return (
               <Link
                 key={l.href}
                 href={l.href}
-                className={`px-3 py-2 rounded-full text-sm font-medium transition-colors ${
+                className={`px-2.5 sm:px-3 py-2 rounded-full text-sm font-medium transition-colors ${
                   active ? "bg-brand text-white" : "text-ink hover:bg-brand-soft"
                 }`}
               >

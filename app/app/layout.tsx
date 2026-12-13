@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Noto_Sans, Noto_Sans_Oriya } from "next/font/google";
 import Nav from "@/components/Nav";
+import FooterNote from "@/components/FooterNote";
 import "./globals.css";
 
 const notoSans = Noto_Sans({ subsets: ["latin"], variable: "--font-noto-sans", display: "swap" });
@@ -36,7 +37,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main className="flex-1 w-full max-w-3xl mx-auto px-4 py-6 sm:py-10">{children}</main>
         <footer className="border-t border-black/5 bg-white/60">
           <div className="max-w-3xl mx-auto px-4 py-4 text-sm text-muted text-center">
-            Explanations are AI-generated; check with your teacher.
+            <FooterNote />
           </div>
         </footer>
       </body>
