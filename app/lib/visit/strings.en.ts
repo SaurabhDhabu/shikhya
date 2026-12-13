@@ -125,6 +125,13 @@ export const EN = {
   "ui.months": "months",
   "ui.days": "days",
   "ui.years": "years",
+  "ui.call_108": "Call 108",
+  "ui.save_visit": "Save summary",
+  "ui.saved": "Saved",
+  "ui.recent_visits": "Recent visits on this phone",
+  "ui.recent_visits_note": "Stored only on this phone, with no names or personal details.",
+  "ui.clear_log": "Clear log",
+  "ui.remove": "Remove",
 } as const;
 
 export type StringKey = keyof typeof EN;

@@ -1,7 +1,15 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { CHECKLISTS, evaluate, tr, type Answers, type Item, type Level, type VisitType } from "@/lib/visit/rules";
 import { EN, type StringKey } from "@/lib/visit/strings.en";
+import {
+  addVisitEntry,
+  clearVisitLog,
+  loadVisitLog,
+  removeVisitEntry,
+  saveVisitLog,
+  type VisitLogEntry,
+} from "@/lib/visit/log";
 
 /**
  * ASHA home-visit checklist. Everything is computed in the browser from fixed rules
@@ -55,6 +63,15 @@ export default function VisitClient() {
   const [raw, setRaw] = useState<Record<string, string | boolean>>({});
   const [fahrenheit, setFahrenheit] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [savedVisit, setSavedVisit] = useState(false);
+  const [visitLog, setVisitLog] = useState<VisitLogEntry[]>([]);
+  const [copiedLogId, setCopiedLogId] = useState<string | null>(null);
+
+  useEffect(() => {
+    // Reading localStorage must wait for the client to avoid hydration mismatch.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setVisitLog(loadVisitLog());
+  }, []);
 
   const answers: Answers = useMemo(() => {
     if (!type) return {};
@@ -82,11 +99,13 @@ export default function VisitClient() {
     setType(t);
     setRaw({});
     setCopied(false);
+    setSavedVisit(false);
     window.scrollTo({ top: 0 });
   }
 
   function set(id: string, v: string | boolean | undefined) {
     setCopied(false);
+    setSavedVisit(false);
     setRaw((r) => {
       const next = { ...r };
       if (v === undefined) delete next[id];
@@ -103,6 +122,39 @@ export default function VisitClient() {
       const el = document.getElementById("anc-msg") as HTMLTextAreaElement | null;
       el?.select();
     }
+  }
+
+  function saveSummary() {
+    if (!type || !result) return;
+    const next = addVisitEntry(visitLog, {
+      visitType: type,
+      level: result.level,
+      flagCount: result.flags.length,
+      message,
+    });
+    setVisitLog(next);
+    saveVisitLog(next);
+    setSavedVisit(true);
+  }
+
+  async function copyLogEntry(entry: VisitLogEntry) {
+    try {
+      await navigator.clipboard.writeText(entry.message);
+      setCopiedLogId(entry.id);
+    } catch {
+      // Ignore clipboard failures on restricted browsers.
+    }
+  }
+
+  function deleteLogEntry(id: string) {
+    const next = removeVisitEntry(visitLog, id);
+    setVisitLog(next);
+    saveVisitLog(next);
+  }
+
+  function clearAllLogs() {
+    setVisitLog([]);
+    clearVisitLog();
   }
 
   if (!type || !result) {
@@ -132,6 +184,83 @@ export default function VisitClient() {
             </button>
           ))}
         </div>
+        {visitLog.length > 0 && (
+          <section aria-labelledby="recent-visits-h" className="space-y-3 rounded-2xl border border-black/5 bg-white p-4 shadow-sm">
+            <div className="flex flex-wrap items-start justify-between gap-2">
+              <div>
+                <h2 id="recent-visits-h" className="text-base font-semibold">
+                  <span className="odia">{tr("ui.recent_visits")}</span>{" "}
+                  <span className="text-muted text-sm font-normal">· {EN["ui.recent_visits"]}</span>
+                </h2>
+                <p className="text-xs text-muted">
+                  <span className="odia">{tr("ui.recent_visits_note")}</span> · {EN["ui.recent_visits_note"]}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={clearAllLogs}
+                className="min-h-9 rounded-full border border-black/15 px-3 text-xs font-medium hover:border-brand"
+              >
+                <span className="odia">{tr("ui.clear_log")}</span> · {EN["ui.clear_log"]}
+              </button>
+            </div>
+            <ul className="space-y-2">
+              {visitLog.map((entry) => {
+                const badge =
+                  entry.level === "red"
+                    ? "bg-red-700 text-white"
+                    : entry.level === "amber"
+                      ? "bg-accent text-white"
+                      : "bg-brand text-white";
+                return (
+                  <li key={entry.id} className="rounded-xl border border-black/10 bg-paper/60 p-3 space-y-2">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className={`rounded-full px-2.5 py-0.5 text-xs font-bold uppercase ${badge}`}>
+                          {entry.level}
+                        </span>
+                        <span className="odia text-sm font-semibold">{tr(`type.${entry.visitType}` as StringKey)}</span>
+                        <span className="text-xs text-muted">
+                          {new Date(entry.timestamp).toLocaleString("en-IN", {
+                            day: "2-digit",
+                            month: "short",
+                            hour: "2-digit",
+                            minute: "2-digit",
+                          })}
+                          {entry.flagCount > 0 ? ` · ${entry.flagCount} sign${entry.flagCount > 1 ? "s" : ""}` : ""}
+                        </span>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => deleteLogEntry(entry.id)}
+                        className="text-xs text-muted hover:text-ink underline"
+                      >
+                        {EN["ui.remove"]}
+                      </button>
+                    </div>
+                    <div className="flex flex-wrap gap-2">
+                      <button
+                        type="button"
+                        onClick={() => copyLogEntry(entry)}
+                        className="min-h-9 rounded-lg border border-brand bg-white px-3 text-xs font-semibold text-brand hover:bg-brand-soft"
+                      >
+                        {copiedLogId === entry.id ? EN["ui.copied"] : EN["ui.copy"]}
+                      </button>
+                      <a
+                        href={`https://wa.me/?text=${encodeURIComponent(entry.message)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="min-h-9 inline-flex items-center rounded-lg bg-brand px-3 text-xs font-semibold text-white hover:opacity-90"
+                      >
+                        {EN["ui.whatsapp"]}
+                      </a>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        )}
         <Footer />
       </div>
     );
@@ -160,18 +289,28 @@ export default function VisitClient() {
       <div
         role="status"
         aria-live="polite"
-        className={`sticky top-16 z-[5] rounded-2xl border-2 px-4 py-3 shadow-md flex items-center gap-3 ${style.box}`}
+        className={`sticky top-16 z-[5] rounded-2xl border-2 px-4 py-3 shadow-md flex flex-wrap items-center justify-between gap-3 ${style.box}`}
       >
-        <span aria-hidden className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-white/20 text-2xl font-bold">
-          {style.icon}
-        </span>
-        <span className="min-w-0">
-          <span className="odia block text-lg font-semibold leading-snug">{tr(style.key)}</span>
-          <span className="block text-sm font-medium">
-            {EN[style.key]}
-            {result.flags.length > 0 && ` · ${result.flags.length} sign${result.flags.length > 1 ? "s" : ""}`}
+        <div className="flex items-center gap-3 min-w-0">
+          <span aria-hidden className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-white/20 text-2xl font-bold">
+            {style.icon}
           </span>
-        </span>
+          <span className="min-w-0">
+            <span className="odia block text-lg font-semibold leading-snug">{tr(style.key)}</span>
+            <span className="block text-sm font-medium">
+              {EN[style.key]}
+              {result.flags.length > 0 && ` · ${result.flags.length} sign${result.flags.length > 1 ? "s" : ""}`}
+            </span>
+          </span>
+        </div>
+        {result.level === "red" && (
+          <a
+            href="tel:108"
+            className="shrink-0 min-h-11 inline-flex items-center rounded-full bg-white px-4 py-2 text-sm font-bold text-red-800 shadow-sm hover:bg-red-50"
+          >
+            <span className="odia">{tr("ui.call_108")}</span> · {EN["ui.call_108"]}
+          </a>
+        )}
       </div>
 
       <p className="text-sm text-ink rounded-xl bg-brand-soft px-4 py-3">
@@ -260,7 +399,7 @@ export default function VisitClient() {
           aria-label={EN["ui.message"]}
           className="odia w-full rounded-xl border border-black/10 bg-paper p-3 text-sm leading-relaxed"
         />
-        <div className="grid grid-cols-2 gap-2">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
           <button
             type="button"
             onClick={copy}
@@ -277,6 +416,14 @@ export default function VisitClient() {
           >
             {EN["ui.whatsapp"]}
           </a>
+          <button
+            type="button"
+            onClick={saveSummary}
+            className="min-h-12 rounded-xl border border-black/20 bg-paper px-3 font-semibold text-ink hover:border-brand"
+          >
+            <span className="odia">{savedVisit ? tr("ui.saved") : tr("ui.save_visit")}</span> ·{" "}
+            {savedVisit ? EN["ui.saved"] : EN["ui.save_visit"]}
+          </button>
         </div>
       </section>
 
