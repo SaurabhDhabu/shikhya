@@ -29,3 +29,78 @@ body {
   outline: 2px solid var(--color-brand);
   outline-offset: 2px;
 }
+
+/* ---------- Design tokens (additive) ---------- */
+@theme inline {
+  --color-brand-strong: #0a5248;
+  --color-accent-soft: #f6ead9;
+  --color-danger: #b42318;
+  --color-danger-soft: #fdecea;
+  --color-line: rgb(41 37 36 / 0.08);
+  --shadow-card: 0 1px 2px rgb(41 37 36 / 0.05), 0 4px 16px -6px rgb(41 37 36 / 0.08);
+  --shadow-card-hover: 0 2px 4px rgb(41 37 36 / 0.06), 0 12px 28px -10px rgb(41 37 36 / 0.16);
+}
+
+body {
+  overflow-x: clip;
+}
+
+/* Full-bleed band inside the layout's narrow <main>; pair with .container-wide inside. */
+.bleed {
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
+}
+
+.container-wide {
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-wide {
+    padding-inline: 1.5rem;
+  }
+}
+
+/* ---------- Entrance animations (CSS only) ---------- */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-rise {
+  animation: rise-in 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.rise-delay-1 {
+  animation-delay: 80ms;
+}
+.rise-delay-2 {
+  animation-delay: 160ms;
+}
+.rise-delay-3 {
+  animation-delay: 240ms;
+}
+.rise-delay-4 {
+  animation-delay: 320ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
