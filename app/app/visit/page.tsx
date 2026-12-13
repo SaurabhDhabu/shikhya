@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Footer from "@/components/Footer";
 import VisitClient from "./VisitClient";
 
 export const metadata: Metadata = {
@@ -8,5 +9,10 @@ export const metadata: Metadata = {
 };
 
 export default function VisitPage() {
-  return <VisitClient />;
+  return (
+    <>
+      <VisitClient />
+      <Footer />
+    </>
+  );
 }

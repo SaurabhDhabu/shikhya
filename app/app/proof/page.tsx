@@ -3,6 +3,8 @@ import Link from "next/link";
 import { MILU, headlineGap, healthGap, loadResults, pText, toPct } from "@/lib/results";
 import { DEMO_DOUBT, compareHref } from "@/lib/samples";
 import { HEALTH_QUESTIONS, HEALTH_TOPICS } from "@/lib/health";
+import Footer from "@/components/Footer";
+import { Badge, Button, SectionHeading } from "@/components/ui";
 import ProofCharts from "./ProofCharts";
 import CostCalculator from "./CostCalculator";
 import { HEALTH_LEXICON_SIZE, LEXICON_SIZE } from "@/lib/termlens";
@@ -53,30 +55,39 @@ export default function ProofPage() {
     .map(([key, v]) => ({ key, en: names.get(key)?.en ?? key, or: names.get(key)?.or ?? "", n: v.n, enPct: toPct(v.en), orPct: toPct(v.or) }))
     .sort((a, b) => b.enPct - b.orPct - (a.enPct - a.orPct));
   return (
-    <div className="space-y-10">
-      <section className="space-y-3">
-        <p className="text-xs font-semibold uppercase tracking-wide text-brand">Proof · ପ୍ରମାଣ</p>
-        <h1 className="text-2xl sm:text-4xl font-semibold leading-tight tracking-tight">
-          {hg ? (
+    <div className="space-y-12">
+      <section className="animate-rise space-y-4">
+        <SectionHeading
+          level={1}
+          eyebrow={<>Proof · <span className="odia normal-case tracking-normal">ପ୍ରମାଣ</span></>}
+          title={
+            hg ? (
+              <>
+                Same AI, same {hg.n ?? HEALTH_QUESTIONS.length} ASHA questions:{" "}
+                <span className="whitespace-nowrap">{hg.en.toFixed(1)}% in English,</span>{" "}
+                <span className="whitespace-nowrap text-accent">{hg.or.toFixed(1)}% in Odia.</span>
+              </>
+            ) : (
+              <>How much worse is AI in Odia on ASHA health questions? We measure it.</>
+            )
+          }
+          description={
             <>
-              Same AI, same {hg.n ?? HEALTH_QUESTIONS.length} ASHA questions:{" "}
-              <span className="whitespace-nowrap">{hg.en.toFixed(1)}% in English,</span>{" "}
-              <span className="whitespace-nowrap text-accent">{hg.or.toFixed(1)}% in Odia.</span>
+              Every number on this page is read from the eval output file. Anything still running shows as <em>measuring…</em>{" "}
+              and anything not done as <em>pending</em>.
             </>
-          ) : (
-            <>How much worse is AI in Odia on ASHA health questions? We measure it.</>
-          )}
-        </h1>
-        <p className="text-muted">
-          Every number on this page is read from the eval output file. Anything still running shows as <em>measuring…</em>{" "}
-          and anything not done as <em>pending</em>.
-        </p>
+          }
+        />
+        <div className="flex flex-wrap gap-2">
+          <Badge tone="accent">Measured by us</Badge>
+          <Badge tone="neutral">Published benchmarks labelled &ldquo;not ours&rdquo;</Badge>
+        </div>
       </section>
 
-      <section className="rounded-2xl bg-white border border-accent/30 shadow-sm p-5 space-y-4" aria-labelledby="health">
+      <section className="rounded-2xl bg-white border border-accent/30 shadow-card p-5 sm:p-6 space-y-4" aria-labelledby="health">
         <div>
           <p className="text-xs font-semibold uppercase tracking-wide text-accent">Health · ASHA set</p>
-          <h2 id="health" className="text-lg font-semibold">English vs Odia on {HEALTH_QUESTIONS.length} ASHA-level questions</h2>
+          <h2 id="health" className="text-xl sm:text-2xl font-semibold tracking-tight">English vs Odia on {HEALTH_QUESTIONS.length} ASHA-level questions</h2>
           <p className="text-sm text-muted">
             {HEALTH_QUESTIONS.length} MedMCQA questions across {HEALTH_TOPICS.length} ASHA topics, translated to Odia with Adaption.
           </p>
@@ -111,8 +122,8 @@ export default function ProofPage() {
       </section>
 
       {byTopic.length > 0 && (
-        <section className="rounded-2xl bg-white border border-black/5 shadow-sm p-5 space-y-3" aria-labelledby="bytopic">
-          <h2 id="bytopic" className="text-lg font-semibold">Where Odia loses most, by topic</h2>
+        <section className="rounded-2xl bg-white border border-line shadow-card p-5 sm:p-6 space-y-3" aria-labelledby="bytopic">
+          <h2 id="bytopic" className="text-xl sm:text-2xl font-semibold tracking-tight">Where Odia loses most, by topic</h2>
           <ul className="space-y-3">
             {byTopic.map((t) => (
               <li key={t.key} className="space-y-1">
@@ -135,25 +146,20 @@ export default function ProofPage() {
         </section>
       )}
 
-      <section className="rounded-2xl border border-brand/20 bg-white p-5 shadow-sm space-y-3">
+      <section className="rounded-2xl border border-brand/25 bg-white p-5 sm:p-6 shadow-card space-y-3">
         <p className="text-xs font-semibold uppercase tracking-wide text-brand">Live example</p>
         <p className="odia text-xl font-medium">{DEMO_DOUBT}</p>
         <p className="text-sm text-muted">
           &ldquo;How do we make ORS for diarrhoea?&rdquo; asked in Odia. Run it both ways, live through Prune: the plain
           model, and Shikhya, the same model with health Term Lens hints and Adaption ASHA notes.
         </p>
-        <Link
-          href={compareHref(DEMO_DOUBT)}
-          className="inline-flex min-h-11 items-center rounded-full bg-brand px-5 py-2 font-medium text-white hover:opacity-90"
-        >
-          Run it live: Plain vs Shikhya →
-        </Link>
+        <Button href={compareHref(DEMO_DOUBT)}>Run it live: Plain vs Shikhya →</Button>
       </section>
 
       <section className="space-y-4" aria-labelledby="method">
         <div>
           <p className="text-xs font-semibold uppercase tracking-wide text-brand">Method validation · science set</p>
-          <h2 id="method" className="text-xl font-semibold">
+          <h2 id="method" className="text-xl sm:text-2xl font-semibold tracking-tight">
             We built and checked the method on a science set first
             {sg ? `: ${sg.en.toFixed(1)}% English vs ${sg.or.toFixed(1)}% Odia` : ""}.
           </h2>
@@ -168,10 +174,10 @@ export default function ProofPage() {
 
 
       {results.prune?.calls && results.prune.total_cost_usd !== undefined ? (
-        <section className="rounded-2xl bg-white border border-black/5 shadow-sm p-5 space-y-4" aria-labelledby="cost">
+        <section className="rounded-2xl bg-white border border-line shadow-card p-5 sm:p-6 space-y-4" aria-labelledby="cost">
           <div>
             <p className="text-xs font-semibold uppercase tracking-wide text-brand">Prune · cost &amp; caching</p>
-            <h2 id="cost" className="text-lg font-semibold">What the AI cost, as Prune reported it</h2>
+            <h2 id="cost" className="text-xl sm:text-2xl font-semibold tracking-tight">What the AI cost, as Prune reported it</h2>
             <p className="text-sm text-muted">Prune-reported totals for the eval runs, read from results.json (₹ at 84/USD).</p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
@@ -209,8 +215,8 @@ export default function ProofPage() {
       ) : null}
 
       <section className="space-y-4">
-        <h2 className="text-xl font-semibold">Sponsors: who does what</h2>
-        <div className="rounded-2xl bg-white border border-black/5 p-4 text-sm text-muted">
+        <h2 className="text-xl sm:text-2xl font-semibold tracking-tight">Sponsors: who does what</h2>
+        <div className="rounded-2xl bg-white border border-line shadow-card p-4 text-sm text-muted">
           <ol className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
             <li className="rounded-lg bg-paper px-3 py-2"><span className="text-ink font-medium">ASHA</span> (types an Odia doubt)</li>
             <li aria-hidden className="hidden sm:block">→</li>
@@ -223,7 +229,7 @@ export default function ProofPage() {
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
           {SPONSORS.map((s) => (
-            <div key={s.name} className="rounded-2xl bg-white border border-black/5 shadow-sm p-5">
+            <div key={s.name} className="rounded-2xl bg-white border border-line shadow-card p-5">
               <div className="flex items-baseline justify-between">
                 <h3 className="font-semibold text-brand">{s.name}</h3>
                 <span className="text-xs uppercase tracking-wide text-muted">{s.role}</span>
@@ -241,8 +247,8 @@ export default function ProofPage() {
         )}
       </section>
 
-      <section className="rounded-2xl bg-white border border-black/5 shadow-sm p-5 space-y-2" aria-labelledby="licences">
-        <h2 id="licences" className="text-lg font-semibold">Data &amp; licences</h2>
+      <section className="rounded-2xl bg-white border border-line shadow-card p-5 sm:p-6 space-y-2" aria-labelledby="licences">
+        <h2 id="licences" className="text-xl sm:text-2xl font-semibold tracking-tight">Data &amp; licences</h2>
         <ul className="list-disc pl-5 text-sm text-ink space-y-1">
           <li>Health questions: MedMCQA (MIT / Apache-2.0).</li>
           <li>Science validation questions: SciQ (CC BY-NC 3.0).</li>
@@ -251,6 +257,7 @@ export default function ProofPage() {
           <li>Published benchmark cited: MILU, arXiv 2411.02538 (NAACL 2025).</li>
         </ul>
       </section>
+      <Footer />
     </div>
   );
 }

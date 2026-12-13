@@ -6,6 +6,7 @@ import { SAMPLE_DOUBTS } from "@/lib/samples";
 import ReferralBanner from "@/components/ReferralBanner";
 import ListenButton from "@/components/ListenButton";
 import MicButton from "@/components/MicButton";
+import SectionHeading from "@/components/ui/SectionHeading";
 import { TermChips, TermLensText, useTermSheet, useTerms, type Term } from "@/components/TermLens";
 
 type Mode = { grounded: boolean; termLens: boolean };
@@ -148,21 +149,27 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
 
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-semibold">Ask a doubt</h1>
-        <p className="odia text-muted">ଓଡ଼ିଆରେ ଆପଣଙ୍କ ସନ୍ଦେହ ଲେଖନ୍ତୁ</p>
-        <p className="text-sm text-muted">
-          A doubt desk for ASHAs: simple Odia answers. It never diagnoses or prescribes. If your question mentions a danger
-          sign, a fixed keyword check shows a red &ldquo;Refer now / call 108&rdquo; banner and fixed NHM steps; the AI is not used.
-        </p>
-      </div>
+      <SectionHeading
+        level={1}
+        eyebrow={<>Doubt desk · <span className="odia normal-case tracking-normal">ସନ୍ଦେହ</span></>}
+        title="Ask a doubt"
+        description={
+          <>
+            <p className="odia text-ink">ଓଡ଼ିଆରେ ଆପଣଙ୍କ ସନ୍ଦେହ ଲେଖନ୍ତୁ</p>
+            <p className="mt-1 text-sm">
+              A doubt desk for ASHAs: simple Odia answers. It never diagnoses or prescribes. If your question mentions a danger
+              sign, a fixed keyword check shows a red &ldquo;Refer now / call 108&rdquo; banner and fixed NHM steps; the AI is not used.
+            </p>
+          </>
+        }
+      />
 
       <form
         onSubmit={(e) => {
           e.preventDefault();
           run(text, false);
         }}
-        className="rounded-2xl bg-white border border-black/5 shadow-sm p-4 sm:p-5 space-y-4"
+        className="rounded-2xl bg-white border border-line shadow-card p-4 sm:p-5 space-y-4"
       >
         <label htmlFor="q" className="sr-only">Your question</label>
         <textarea

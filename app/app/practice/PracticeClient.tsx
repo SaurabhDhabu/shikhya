@@ -7,6 +7,7 @@ import ReferralBanner from "@/components/ReferralBanner";
 import { accuracy, pickNext, record, type Stats } from "@/lib/adaptive";
 import ReportOdia from "@/components/ReportOdia";
 import Flashcards from "@/components/practice/Flashcards";
+import SectionHeading from "@/components/ui/SectionHeading";
 
 export type PracticeQ = {
   id: string;
@@ -118,14 +119,20 @@ export default function PracticeClient({ questions, topics }: { questions: Pract
 
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-semibold">Practice</h1>
-        <p className="odia text-muted">ଛୋଟ ଅଭ୍ୟାସ: ପରବର୍ତ୍ତୀ ପ୍ରଶ୍ନ ଆପଣଙ୍କ ଦୁର୍ବଳ ବିଷୟରୁ ଆସେ</p>
-        <p className="text-sm text-muted">
-          Adaptive training on {questions.length} ASHA-level questions in {topics.length} topics. The next question comes from
-          your weakest topic (1 in 5 is random). Progress is saved on this phone only.
-        </p>
-      </div>
+      <SectionHeading
+        level={1}
+        eyebrow={<>Practice · <span className="odia normal-case tracking-normal">ଅଭ୍ୟାସ</span></>}
+        title="Ten minutes of Odia practice"
+        description={
+          <>
+            <p className="odia text-ink">ଛୋଟ ଅଭ୍ୟାସ: ପରବର୍ତ୍ତୀ ପ୍ରଶ୍ନ ଆପଣଙ୍କ ଦୁର୍ବଳ ବିଷୟରୁ ଆସେ</p>
+            <p className="mt-1 text-sm">
+              Adaptive training on {questions.length} ASHA-level questions in {topics.length} topics. The next question comes from
+              your weakest topic (1 in 5 is random). Progress is saved on this phone only.
+            </p>
+          </>
+        }
+      />
 
       <div role="tablist" aria-label="Practice mode" className="flex flex-wrap gap-2">
         {([
@@ -138,7 +145,7 @@ export default function PracticeClient({ questions, topics }: { questions: Pract
             role="tab"
             aria-selected={mode === k}
             onClick={() => setMode(k)}
-            className={`min-h-11 rounded-full px-4 py-2 font-medium border ${mode === k ? "bg-brand text-white border-brand" : "border-brand/30 text-brand hover:bg-brand-soft"}`}
+            className={`min-h-11 rounded-full px-4 py-2 font-medium border transition-colors ${mode === k ? "bg-brand text-white border-brand shadow-card" : "border-brand/30 bg-white text-brand hover:bg-brand-soft"}`}
           >
             {en} · <span className="odia">{or}</span>
           </button>
@@ -150,9 +157,9 @@ export default function PracticeClient({ questions, topics }: { questions: Pract
       ) : (
       <>
       {!q ? (
-        <p className="rounded-2xl bg-white p-6 text-muted border border-black/5">Loading a question…</p>
+        <p className="rounded-2xl bg-white p-6 text-muted border border-line shadow-card animate-pulse">Loading a question…</p>
       ) : (
-        <article className="rounded-2xl bg-white border border-black/5 shadow-sm p-5 sm:p-6 space-y-5">
+        <article className="animate-rise rounded-2xl bg-white border border-line shadow-card p-5 sm:p-6 space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <span className="text-xs font-medium uppercase tracking-wide text-muted">
               {topic?.en} · <span className="odia normal-case">{topic?.or}</span>
@@ -223,7 +230,7 @@ export default function PracticeClient({ questions, topics }: { questions: Pract
                 type="button"
                 onClick={check}
                 disabled={picked === null}
-                className="min-h-11 rounded-full bg-brand px-6 py-2 text-white font-medium disabled:opacity-40"
+                className="min-h-11 rounded-full bg-brand px-6 py-2 text-white font-medium shadow-card transition-colors hover:bg-brand-strong disabled:opacity-40"
               >
                 Check answer <span className="odia">· ଉତ୍ତର ଯାଞ୍ଚ</span>
               </button>

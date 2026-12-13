@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Footer from "@/components/Footer";
 import AskClient from "./AskClient";
 
 export const metadata: Metadata = {
@@ -15,5 +16,10 @@ export default async function AskPage({
   const q = typeof sp.q === "string" ? sp.q.trim().slice(0, 1000) : "";
   const compare = sp.compare === "1";
   // key: a new ?q= link remounts the client so it pre-fills and runs again.
-  return <AskClient key={`${q}|${compare}`} initialQuestion={q} autoCompare={compare} />;
+  return (
+    <>
+      <AskClient key={`${q}|${compare}`} initialQuestion={q} autoCompare={compare} />
+      <Footer />
+    </>
+  );
 }
