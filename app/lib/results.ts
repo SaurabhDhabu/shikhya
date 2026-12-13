@@ -1,7 +1,8 @@
 import "server-only";
-import { promises as fs } from "fs";
-import path from "path";
 import { z } from "zod";
+// Static import: bundled at build time, so it always ships with the serverless
+// deployment (no runtime fs read, no file-tracing surprises on Vercel).
+import rawResults from "@/data/results.json";
 
 /**
  * Reads data/results.json written by the eval pipeline. Every key is optional;
@@ -11,17 +12,31 @@ const num = z.number().finite();
 const opt = <T extends z.ZodType>(s: T) => s.optional().catch(undefined);
 
 const Schema = z.object({
-  e1: opt(z.object({ en_acc: num, or_acc: num, n: num.optional() })),
-  e2: opt(z.object({ or_acc_with_context: num })),
+  e1: opt(z.object({ en_acc: num, or_acc: num, n: opt(num), model: opt(z.string().max(120)) })),
+  e2: opt(z.object({ or_acc_with_context: num, n: opt(num) })),
   e3: opt(z.object({ base: num, adapted: num })),
-  e4: opt(z.object({ fidelity_pct: num })),
+  e4: opt(
+    z.object({
+      fidelity_pct: num,
+      judge_model: opt(z.string().max(120)),
+      e1_on_faithful: opt(z.object({ n: num, en_acc: num, or_acc: num })),
+    }),
+  ),
   e5: opt(z.object({ base: num, adapted: num })),
   prune: opt(
     z.object({
-      calls: num.optional(),
-      cache_hits: num.optional(),
-      total_cost_usd: num.optional(),
-      saved_usd: num.optional(),
+      calls: opt(num),
+      cache_hits: opt(num),
+      total_cost_usd: opt(num),
+      saved_usd: opt(num),
+    }),
+  ),
+  translation_qc: opt(
+    z.object({
+      pairs: opt(num),
+      duplicate_options: opt(num),
+      answer_letter_changed: opt(num),
+      usable: opt(num),
     }),
   ),
   argos: opt(z.object({ before: z.union([num, z.string().max(40)]), after: z.union([num, z.string().max(40)]) })),
@@ -29,12 +44,20 @@ const Schema = z.object({
 
 export type Results = z.infer<typeof Schema>;
 
-export async function loadResults(): Promise<Results> {
-  try {
-    const raw = await fs.readFile(path.join(process.cwd(), "data", "results.json"), "utf8");
-    const parsed = Schema.safeParse(JSON.parse(raw));
-    return parsed.success ? parsed.data : {};
-  } catch {
-    return {};
-  }
+/** Accuracies may arrive as 0-1 fractions or 0-100 percents. */
+export function toPct(v: number): number {
+  return v <= 1 ? v * 100 : v;
+}
+
+export function loadResults(): Results {
+  const parsed = Schema.safeParse(rawResults);
+  return parsed.success ? parsed.data : {};
+}
+
+/** The headline gap, in percent and points, or null if E1 has not run. */
+export function headlineGap(r: Results): { en: number; or: number; gap: number; n?: number } | null {
+  if (!r.e1) return null;
+  const en = toPct(r.e1.en_acc);
+  const or = toPct(r.e1.or_acc);
+  return { en, or, gap: en - or, n: r.e1.n };
 }

@@ -36,6 +36,12 @@ const nextConfig: NextConfig = {
     },
   },
   productionBrowserSourceMaps: false,
+  // /api/ask reads data/odia_context.jsonl with fs at runtime (it may not exist at
+  // build time), so make sure the data files ship with the serverless function.
+  // questions.json and results.json are statically imported and bundled anyway.
+  outputFileTracingIncludes: {
+    "/api/ask": ["./data/*.jsonl", "./data/*.json"],
+  },
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
