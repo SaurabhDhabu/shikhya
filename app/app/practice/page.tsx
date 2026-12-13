@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
-import { QUESTIONS } from "@/lib/questions";
-import PracticeClient from "./PracticeClient";
+import { HEALTH_QUESTIONS, HEALTH_TOPICS } from "@/lib/health";
+import PracticeClient, { type PracticeQ } from "./PracticeClient";
 
-export const metadata: Metadata = { title: "Practice · Shikhya" };
+export const metadata: Metadata = {
+  title: "Practice · Shikhya for ASHAs",
+  description: "Adaptive Odia micro-training for ASHA workers: the next question comes from your weakest topic.",
+};
 
 export default function PracticePage() {
-  return <PracticeClient questions={QUESTIONS} />;
+  // Ship only what the client needs (the English reference explanation stays on the server).
+  const questions: PracticeQ[] = HEALTH_QUESTIONS.map(({ id, topic, en, or, answer }) => ({ id, topic, en, or, answer }));
+  return <PracticeClient questions={questions} topics={HEALTH_TOPICS} />;
 }
