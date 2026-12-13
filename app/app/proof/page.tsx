@@ -4,6 +4,7 @@ import { MILU, headlineGap, healthGap, loadResults, pText, toPct } from "@/lib/r
 import { DEMO_DOUBT, compareHref } from "@/lib/samples";
 import { HEALTH_QUESTIONS, HEALTH_TOPICS } from "@/lib/health";
 import ProofCharts from "./ProofCharts";
+import CostCalculator from "./CostCalculator";
 import { HEALTH_LEXICON_SIZE, LEXICON_SIZE } from "@/lib/termlens";
 
 export const metadata: Metadata = {
@@ -164,6 +165,48 @@ export default function ProofPage() {
         </div>
         <ProofCharts results={results} lexiconSize={LEXICON_SIZE} />
       </section>
+
+
+      {results.prune?.calls && results.prune.total_cost_usd !== undefined ? (
+        <section className="rounded-2xl bg-white border border-black/5 shadow-sm p-5 space-y-4" aria-labelledby="cost">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-wide text-brand">Prune · cost &amp; caching</p>
+            <h2 id="cost" className="text-lg font-semibold">What the AI cost, as Prune reported it</h2>
+            <p className="text-sm text-muted">Prune-reported totals for the eval runs, read from results.json (₹ at 84/USD).</p>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div className="rounded-xl bg-paper p-4">
+              <p className="text-xs uppercase tracking-wide text-muted">Calls</p>
+              <p className="mt-1 text-2xl font-semibold tabular-nums">{results.prune.calls.toLocaleString("en-IN")}</p>
+            </div>
+            <div className="rounded-xl bg-paper p-4">
+              <p className="text-xs uppercase tracking-wide text-muted">Cache hits</p>
+              <p className="mt-1 text-2xl font-semibold tabular-nums">{results.prune.cache_hits ?? 0}</p>
+            </div>
+            <div className="rounded-xl bg-paper p-4">
+              <p className="text-xs uppercase tracking-wide text-muted">Total cost</p>
+              <p className="mt-1 text-2xl font-semibold tabular-nums">${results.prune.total_cost_usd.toFixed(4)}</p>
+              <p className="text-sm text-muted tabular-nums">≈ ₹{(results.prune.total_cost_usd * 84).toFixed(2)}</p>
+            </div>
+            <div className="rounded-xl bg-paper p-4">
+              <p className="text-xs uppercase tracking-wide text-muted">Avg per call</p>
+              <p className="mt-1 text-2xl font-semibold tabular-nums">${(results.prune.total_cost_usd / results.prune.calls).toFixed(6)}</p>
+              <p className="text-sm text-muted tabular-nums">≈ ₹{((results.prune.total_cost_usd / results.prune.calls) * 84).toFixed(4)}</p>
+            </div>
+          </div>
+          {results.prune.saved_usd !== undefined && (
+            <p className="text-sm text-muted">Saved by Prune cache: ${results.prune.saved_usd.toFixed(6)}.</p>
+          )}
+          <h3 className="font-semibold">Monthly cost for a district rollout</h3>
+          <CostCalculator avgUsd={Number((results.prune.total_cost_usd / results.prune.calls).toFixed(6))} />
+          <h3 className="font-semibold">Spend cap</h3>
+          <p className="text-sm text-muted">
+            The server rate-limits each IP address per minute: 20 requests to /api/ask and 20 to /api/explain (the AI calls),
+            30 to /api/tts, 20 to /api/stt, 120 to /api/terms (no AI). Limits are in memory per server instance. We have not
+            configured a Prune-side spend cap.
+          </p>
+        </section>
+      ) : null}
 
       <section className="space-y-4">
         <h2 className="text-xl font-semibold">Sponsors: who does what</h2>
