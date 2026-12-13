@@ -2,6 +2,7 @@
 import { useMemo, useState } from "react";
 import type { Question } from "@/lib/questions";
 import PruneChip from "@/components/PruneChip";
+import Markdown from "@/components/Markdown";
 
 const SUBJECTS = [
   { key: "Physics", odia: "ପଦାର୍ଥ ବିଜ୍ଞାନ" },
@@ -187,7 +188,7 @@ export default function PracticeClient({ questions }: { questions: Question[] })
               {error && <p className="text-sm text-rose-600">{error}</p>}
               {explain && (
                 <>
-                  <p className="odia whitespace-pre-wrap">{explain.text}</p>
+                  <Markdown text={explain.text} className="odia" />
                   <PruneChip prune={explain.prune} mock={explain.mock} />
                 </>
               )}

@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import PruneChip from "@/components/PruneChip";
+import Markdown from "@/components/Markdown";
 
 type Turn = {
   id: number;
@@ -209,7 +210,7 @@ export default function AskClient() {
             {t.error && <p className="text-sm text-rose-600">{t.error}</p>}
             {t.answer && (
               <>
-                <p className="odia whitespace-pre-wrap text-base">{t.answer}</p>
+                <Markdown text={t.answer} className="odia text-base" />
                 <div className="flex flex-wrap items-center gap-3">
                   <button
                     type="button"
