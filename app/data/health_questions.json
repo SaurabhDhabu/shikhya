@@ -918,33 +918,6 @@
 "source": "MedMCQA (MIT/Apache-2.0)"
 },
 {
-"id": "medmcqa-train-1e7b247b-8c73-47e2-8a2b-ce74f9f7a575",
-"topic": "maternal_antenatal",
-"topic_en": "Pregnancy care",
-"topic_or": "ଗର୍ଭାବସ୍ଥା ଯତ୍ନ",
-"en": {
-"question": "Copper-T with threads is visible in a case of early pregnancy. Treatment of choice is",
-"options": [
-"Remove CuT only",
-"Suction evacuation with Copper-T removal",
-"Reassurance and continue pregnancy",
-"Laparotomy"
-]
-},
-"or": {
-"question": "ପ୍ରାରମ୍ଭିକ ଗର୍ଭାବସ୍ଥାରେ ସୂତା ସହିତ Copper-T ଦୃଶ୍ୟମାନ ହେଉଛି । ଏହାର ଚିକିତ୍ସା ପଦ୍ଧତି ହେଉଛି:",
-"options": [
-"କେବଳ CuT କାଢ଼ିଦେବା",
-"ସକସନ୍ ଏଭାକୁଏସନ୍ ସହିତ Copper-T କାଢ଼ିଦେବା",
-"ଆଶ୍ୱାସନା ଦେବା ଏବଂ ଗର୍ଭାବସ୍ଥା ଜାରି ରଖିବା",
-"ଲାପାରୋଟୋମି"
-]
-},
-"answer": 0,
-"explanation_en": "If the woman wishes to continue with the pregnancy and the threads of Cu T are visible, the device should be removed by gently pulling through threads. Removal of IUCD in the early pregnancy has been found to reduce the aboion rate Reference : Park&;s textbook of preventive and social medicine, 23rd edition, Page no: 499",
-"source": "MedMCQA (MIT/Apache-2.0)"
-},
-{
 "id": "medmcqa-train-1f278c06-d2bf-41ec-be34-690107f150f9",
 "topic": "newborn_care",
 "topic_en": "Newborn care",
@@ -3969,33 +3942,6 @@
 "source": "MedMCQA (MIT/Apache-2.0)"
 },
 {
-"id": "medmcqa-train-8115ef03-15d2-4886-b375-e120a7c1ac83",
-"topic": "fever_danger_signs",
-"topic_en": "Fever & danger signs",
-"topic_or": "ଜ୍ୱର ଓ ବିପଦ ସଙ୍କେତ",
-"en": {
-"question": "A 3-month-old child has moderate fever and non productive cough and mild dyspnea. After a course of antibiotic, the condition of the child improved transiently but he again develops high fever, productive cough and increased respiratory distress. CXR shows hyperlucency and PFT shows obstructive pattern. Most probable diagnosis is:",
-"options": [
-"Alveolar microlithiasis",
-"Postviral syndrome",
-"Follicular bronchitis",
-"Bronchiolitis obliterans"
-]
-},
-"or": {
-"question": "୩ ମାସର ଶିଶୁଟିର ମଧ୍ୟମ ଜ୍ୱର, ଶୁଷ୍କ କାଶ ଏବଂ ମୃଦୁ ଶ୍ୱାସକଷ୍ଟ ଅଛି । ଆଣ୍ଟିବାୟୋଟିକ୍ କୋର୍ସ ପରେ ଶିଶୁର ଅବସ୍ଥା ଅସ୍ଥାୟୀ ଭାବରେ ଉନ୍ନତ ହୋଇଥିଲା, କିନ୍ତୁ ପୁନର୍ବାର ଉଚ୍ଚ ଜ୍ୱର, ସଶ୍ଳେଷ୍ମ କାଶ ଏବଂ ବର୍ଦ୍ଧିତ ଶ୍ୱାସକଷ୍ଟ ଦେଖାଦେଇଛି । CXR ରେ ହାଇପରଲୁସେନ୍ସି ଏବଂ PFT ରେ ଅବରୋଧକ ପ୍ୟାଟର୍ନ ଦେଖାଯାଉଛି । ସର୍ବାଧିକ ସମ୍ଭାବ୍ୟ ରୋଗ ନିର୍ଣ୍ଣୟ ହେଉଛି:",
-"options": [
-"Alveolar microlithiasis",
-"Postviral syndrome",
-"Follicular bronchitis",
-"Bronchiolitis obliterans"
-]
-},
-"answer": 3,
-"explanation_en": "d. Bronchiolitis obliterans(Ref: Nelson's 20/e p 2044-2047, Ghai 8/e p 381-382)Bronchiolitis obliterans (BO)What is it?A chronic obstructive lung disease of bronchioles and smaller airways, that results from an insult to the lower respiratory tract leading to fibrosis of small airwaysPathogenesis* After the initial insult, inflammation affecting terminal bronchioles, respiratory bronchioles and alveolar ducts can result in the obliteration of the airway lumen* Epithelial damage resulting in abnormal repair is characteristic of BO* Complete or partial obstruction of the airway lumen can result ",
-"source": "MedMCQA (MIT/Apache-2.0)"
-},
-{
 "id": "medmcqa-train-823673ec-8927-412c-a134-1a1390e31c44",
 "topic": "immunization",
 "topic_en": "Immunization",
@@ -6777,33 +6723,6 @@
 "source": "MedMCQA (MIT/Apache-2.0)"
 },
 {
-"id": "medmcqa-train-e44ff7a9-a0e1-40c8-aa96-4ef5d3cc44fc",
-"topic": "diarrhoea_ors",
-"topic_en": "Diarrhoea & ORS",
-"topic_or": "ଝାଡ଼ା ଓ ORS",
-"en": {
-"question": "A 10 yr old boy complains of acute bloody diarrhea along with history of fever. The doctor on duty suspects it to be due to Shigella infection. what would be the Drug of choice for it?",
-"options": [
-"Pencillin",
-"Doxycycline",
-"Azithromycin",
-"Ciprofloxacin"
-]
-},
-"or": {
-"question": "ଜଣେ ୧୦ ବର୍ଷୀୟ ବାଳକ ତୀବ୍ର ରକ୍ତାକ୍ତ ଝାଡ଼ା ଏବଂ ଜ୍ୱରର ଇତିହାସ ସହିତ ଅଭିଯୋଗ କରୁଛି । କର୍ତ୍ତବ୍ୟରତ ଡାକ୍ତର ଏହାକୁ Shigella ସଂକ୍ରମଣ ଯୋଗୁଁ ହୋଇଥିବା ସନ୍ଦେହ କରୁଛନ୍ତି । ଏହାର ପାଇଁ ଔଷଧର ପସନ୍ଦ କ'ଣ ହେବ?",
-"options": [
-"Pencillin",
-"Doxycycline",
-"Azithromycin",
-"Ciprofloxacin"
-]
-},
-"answer": 3,
-"explanation_en": "History of fever along with acute bloody diarrhoea indicates Shigella infection. DOC for Shigella infection is Ciprofloxacin. Symptoms of Shigella Symptoms Shigella Diarrhoea Acute bloody Fever Yes Abdominal cramps Yes Vomiting No Rectal pain Yes Stool > 3 stools/day, with blood or pus.",
-"source": "MedMCQA (MIT/Apache-2.0)"
-},
-{
 "id": "medmcqa-train-e4db8a6b-f808-46f8-8507-5d0b31789591",
 "topic": "malaria",
 "topic_en": "Malaria",
@@ -7425,33 +7344,6 @@
 "source": "MedMCQA (MIT/Apache-2.0)"
 },
 {
-"id": "medmcqa-train-fa2d43f0-ae19-4eb4-bfec-dff35d3a47e4",
-"topic": "fever_danger_signs",
-"topic_en": "Fever & danger signs",
-"topic_or": "ଜ୍ୱର ଓ ବିପଦ ସଙ୍କେତ",
-"en": {
-"question": "A 3 month old child has moderate fever and non productive cough and mild dyspnea. After course of mild antibiotic the condition of the child improved transiently but he again develops high fever, productive cough and increased respiratory distress. Chest X ray shows hyperluscency and PFT shows obstructive pattern. Most probable diagnosis is ?",
-"options": [
-"Alveolar microlithiasis",
-"Post viral syndrome",
-"Follicular bronchitis",
-"Bronchiolitis obliterans"
-]
-},
-"or": {
-"question": "୩ ମାସର ଏକ ଶିଶୁର ମଧ୍ୟମ ଜ୍ୱର, ଶୁଷ୍କ କାଶ ଏବଂ ସାମାନ୍ୟ ଶ୍ୱାସକଷ୍ଟ ଅଛି । ହାଲୁକା ଆଣ୍ଟିବାୟୋଟିକ୍ କୋର୍ସ ପରେ ଶିଶୁର ଅବସ୍ଥା ଅସ୍ଥାୟୀ ଭାବରେ ଉନ୍ନତ ହୋଇଥିଲା, କିନ୍ତୁ ପୁନର୍ବାର ଉଚ୍ଚ ଜ୍ୱର, ସର୍ଦ୍ଦି କାଶ ଏବଂ ବର୍ଦ୍ଧିତ ଶ୍ୱାସକଷ୍ଟ ଦେଖାଦେଇଛି । ଛାତିର ଏକ୍ସ-ରେ (Chest X-ray) ହାଇପରଲୁସେନ୍ସି (hyperlucency) ଏବଂ PFT ରେ ଅବଷ୍ଟ୍ରକ୍ଟିଭ୍ ପ୍ୟାଟର୍ନ (obstructive pattern) ଦେଖାଯାଉଛି । ସର୍ବାଧିକ ସମ୍ଭାବ୍ୟ ରୋଗ ନିର୍ଣ୍ଣୟ କ'ଣ?",
-"options": [
-"Alveolar microlithiasis",
-"Post viral syndrome",
-"Follicular bronchitis",
-"Bronchiolitis obliterans"
-]
-},
-"answer": 3,
-"explanation_en": "Ans. is `d' i.e., Bronchiolitis obliterans Bronchiolitis obliterans o Bronchiolitis obliterans. is a rare chronic lung disease of the bronchioles and smaller airways. o Bronchiolitis obliterans most commonly occurs inpediatric population after respiratory infections (i.e. adenovirus, mycoplasma, measles, influenza, peussis). o Other causes include connective tissue disease (i.e. juvenile rheumatoid ahritis, systemic lupus erythematosis, scleroderma) o Bronchiolitis occurs in all age groups. Pathogenesis o After the initial insult, inflammation affecting terminal bronchioles, respiratory bronch",
-"source": "MedMCQA (MIT/Apache-2.0)"
-},
-{
 "id": "medmcqa-train-fac9ea82-f633-4719-8762-e8bdaed51aab",
 "topic": "nutrition_anaemia",
 "topic_en": "Nutrition & anaemia",
@@ -7476,33 +7368,6 @@
 },
 "answer": 0,
 "explanation_en": "Ans. A. 11.5cmsMUAC is widely used measurement and requires minimum equipment. It increases rapidly in the first year (11-16cms) and then is found to be relatively stable between the ages 1 and 5 years at a value of 16-17cms. Any value below 13.5cms is abnormal and suggestive of malnutrition. However, a value below 11.5cms is suggestive of severe malnutrition.",
-"source": "MedMCQA (MIT/Apache-2.0)"
-},
-{
-"id": "medmcqa-train-fae31f4a-4de4-4bdf-af92-1adb2931e370",
-"topic": "maternal_antenatal",
-"topic_en": "Pregnancy care",
-"topic_or": "ଗର୍ଭାବସ୍ଥା ଯତ୍ନ",
-"en": {
-"question": "A pregnant woman at 32 weeks gestation presents to OPD for routine antenatal checkup and an examination she has pedal edema and her BP on repeated recordings is 150/100 mm of Hg. Her urine protein is 2+. Which of the following will be the first line drug of choice in the patient?",
-"options": [
-"Metoprolol",
-"Methyl dopa",
-"Losartan",
-"Nifedipine"
-]
-},
-"or": {
-"question": "ଗର୍ଭାବସ୍ଥାର ୩୨ ସପ୍ତାହରେ ଥିବା ଜଣେ ଗର୍ଭବତୀ ମହିଳା ନିୟମିତ ପ୍ରସୂତିପୂର୍ବ ଚେକଅପ୍ ପାଇଁ OPD କୁ ଆସିଛନ୍ତି ଏବଂ ପରୀକ୍ଷାରେ ତାଙ୍କର ପାଦରେ ଫୁଲା (pedal edema) ଦେଖାଯାଇଛି ଏବଂ ବାରମ୍ବାର ରକ୍ତଚାପ ମାପରେ ୧୫୦/୧୦୦ mm of Hg ରହିଛି। ତାଙ୍କ ମୂତ୍ରରେ ପ୍ରୋଟିନ ୨+ ଅଛି। ରୋଗୀଙ୍କ କ୍ଷେତ୍ରରେ ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ପ୍ରଥମ ଧାଡ଼ିର ଔଷଧ ଭାବରେ ବଛାଯିବ?",
-"options": [
-"Metoprolol",
-"Methyl dopa",
-"Losartan",
-"Nifedipine"
-]
-},
-"answer": 3,
-"explanation_en": "Ans. is d, i.e. NifedipineThis patient came for antenatal checkup and was detected with high BP at 32 weeks which indicates that it is PIH. In PIH Metoprolol and Losartan is contraindicated. Now the choice is between Methyldopa and Nifedipine. Between the two, methyldopa is used for the management of chronic hypertension and Nifedipine is used for the management of PIH.",
 "source": "MedMCQA (MIT/Apache-2.0)"
 },
 {
@@ -7560,33 +7425,6 @@
 "source": "MedMCQA (MIT/Apache-2.0)"
 },
 {
-"id": "medmcqa-train-ff811171-e9f5-4425-9e00-25fc9a12cd3a",
-"topic": "tuberculosis",
-"topic_en": "Tuberculosis",
-"topic_or": "ଯକ୍ଷ୍ମା",
-"en": {
-"question": "Treatment of choice for sputum positive pulmonary tuberculosis detected in Ist trimester of pregnancy:",
-"options": [
-"Defer till second trimester",
-"Sta cat. I immediately",
-"Sta cat. II immediately",
-"Sta cat. III immediately"
-]
-},
-"or": {
-"question": "ଗର୍ଭାବସ୍ଥାର ପ୍ରଥମ ତ୍ରୈମାସିକରେ ଚିହ୍ନଟ ହୋଇଥିବା ସ୍ପୁଟମ୍ ପଜିଟିଭ୍ ପଲମୋନାରୀ ଯକ୍ଷ୍ମାର ପସନ୍ଦଯୋଗ୍ୟ ଚିକିତ୍ସା ହେଉଛି:",
-"options": [
-"ଦ୍ୱିତୀୟ ତ୍ରୈମାସିକ ପର୍ଯ୍ୟନ୍ତ ସ୍ଥଗିତ ରଖନ୍ତୁ",
-"ତୁରନ୍ତ Cat. I ଆରମ୍ଭ କରନ୍ତୁ",
-"ତୁରନ୍ତ Cat. II ଆରମ୍ଭ କରନ୍ତୁ",
-"ତୁରନ୍ତ Cat. III ଆରମ୍ଭ କରନ୍ତୁ"
-]
-},
-"answer": 1,
-"explanation_en": "Sta cat. I immediately Repeat May 10",
-"source": "MedMCQA (MIT/Apache-2.0)"
-},
-{
 "id": "medmcqa-train-ff987c3c-860b-442f-8a7e-161ad414ebd3",
 "topic": "nutrition_anaemia",
 "topic_en": "Nutrition & anaemia",
@@ -7638,33 +7476,6 @@
 },
 "answer": 0,
 "explanation_en": "Age Vaccine At bih BCG, bOPV-0, Hep B-0 6 weeks bOPV-1, Pentavalent-1, Rotavirus-1*, fIPV-1, PCV-1* 10 weeks bOPV-2, Pentavalent-2, Rotavirus-2* 14 weeks bOPV-3, Pentavalent-3, Rotavirus-3*, fIPV-2, PCV-2* 9 months MR-1*, JE-1*, PCV-3* 16-24 months DPT-B1, bOPV-B, JE-2*, MR-2* 5-6 years DPT-B2 11-13 yrs HPV-1*, HPV-2* BCG and Pentavalent can be given only up to 1st yr. of age, as per national immunization schedule",
-"source": "MedMCQA (MIT/Apache-2.0)"
-},
-{
-"id": "medmcqa-validation-238019d8-3c6b-486e-9d00-fda1273d22e7",
-"topic": "immunization",
-"topic_en": "Immunization",
-"topic_or": "ଟୀକାକରଣ",
-"en": {
-"question": "An un-immunized 13 months old child comes to you in OPD, according to the latest immunizations schedule, what vaccines will you advise??",
-"options": [
-"OPV 3 doses, I IPV 3 Pentavalent and I measles",
-"BCG, OPV 3 doses, 3 lPV, 3 Pentavalent and I measles",
-"OPV 3 doses, I IPV 3 Pentavalent and 2 measles",
-"OPV 3 doses, 3 IPV 3 DPI : Hep-B"
-]
-},
-"or": {
-"question": "ଜଣେ ଟିକାକରଣ ନ ହୋଇଥିବା ୧୩ ମାସର ଶିଶୁ ଆପଣଙ୍କ ପାଖକୁ OPD କୁ ଆସିଛି, ସର୍ବଶେଷ ଟିକାକରଣ ସୂଚୀ ଅନୁଯାୟୀ, ଆପଣ କେଉଁ ଟିକାଗୁଡ଼ିକ ପରାମର୍ଶ ଦେବେ??",
-"options": [
-"OPV 3 ଡୋଜ୍, 1 IPV, 3 Pentavalent ଏବଂ 1 measles",
-"BCG, OPV 3 ଡୋଜ୍, 3 IPV, 3 Pentavalent ଏବଂ 1 measles",
-"OPV 3 ଡୋଜ୍, 1 IPV, 3 Pentavalent ଏବଂ 2 measles",
-"OPV 3 ଡୋଜ୍, 3 IPV, 3 DPT : Hep-B"
-]
-},
-"answer": 3,
-"explanation_en": "Ans: D. OPV 3 doses, 3 IPV 3 DPI : Hep-BRef: ip. o rg/file s/I A P-imm unizution-sc he du le- 2 0 I 6- I P- 2 0 I 6-E p u b. p df* The latest schedule of immunization under NIS is as follows:* vNational Immunization Schedule (NIS) for Infants, children and Presnant women - - OPV 3 doses, 3 IPV 3 DPI : Hep-B",
 "source": "MedMCQA (MIT/Apache-2.0)"
 },
 {
