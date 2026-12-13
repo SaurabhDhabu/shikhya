@@ -4,6 +4,8 @@ import PruneChip from "@/components/PruneChip";
 import Markdown from "@/components/Markdown";
 import { SAMPLE_DOUBTS } from "@/lib/samples";
 import ReferralBanner from "@/components/ReferralBanner";
+import ListenButton from "@/components/ListenButton";
+import MicButton from "@/components/MicButton";
 import { TermChips, TermLensText, useTermSheet, useTerms, type Term } from "@/components/TermLens";
 
 type Mode = { grounded: boolean; termLens: boolean };
@@ -79,6 +81,8 @@ function AnswerCard({ a, labelled }: { a: Answer; labelled: boolean }) {
       {a.answer !== undefined && (
         <>
           <AnswerText text={a.answer} />
+          {/* Fixed referral steps are Odia, blank line, then English: read the Odia block aloud. */}
+          <ListenButton text={a.fixed ? a.answer.split("\n\n")[0] : a.answer} lang="or" />
           {a.fixed && (
             <p className="text-xs font-semibold text-muted">
               Danger sign found, so the AI is not used: these are fixed NHM referral steps. ବିପଦ ସଙ୍କେତ ମିଳିଲା, ତେଣୁ AI ବ୍ୟବହାର ହୋଇନାହିଁ।
@@ -171,6 +175,7 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
           placeholder="ଆପଣଙ୍କ ପ୍ରଶ୍ନ ଏଠାରେ ଲେଖନ୍ତୁ… (e.g. ନବଜାତ ଶିଶୁକୁ କିପରି ଗରମ ରଖିବା?)"
           className="odia w-full resize-y rounded-xl border border-black/10 bg-paper/50 p-4 text-lg outline-none focus:border-brand focus:bg-white"
         />
+        <MicButton onTranscript={(t) => setText((x) => (x.trim() ? `${x.trimEnd()} ${t}` : t).slice(0, MAX_LEN))} />
         <div aria-live="polite">
           <TermChips terms={live.terms} onOpen={showTerm} label="Term Lens · health terms found" />
         </div>
