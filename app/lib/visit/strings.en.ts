@@ -139,6 +139,26 @@ export const EN = {
   "pnc.sad": "Very sad, crying a lot, or not able to care for the baby",
   "pnc.home_delivery": "Delivery was at home",
   "ui.call108": "Call 108",
+  // ---------- EDD / gestational age ----------
+  "pg.title": "Due date and weeks of pregnancy",
+  "pg.lmp": "First day of the last period (LMP), optional",
+  "pg.edd": "Expected date of delivery (EDD)",
+  "pg.ga": "Weeks of pregnancy today",
+  "ui.weeks": "weeks",
+  "pg.trimester.1": "1st trimester (up to 13 weeks)",
+  "pg.trimester.2": "2nd trimester (14 to 27 weeks)",
+  "pg.trimester.3": "3rd trimester (28 weeks to delivery)",
+  "pg.next": "Next ANC check-up",
+  "pg.anc.1": "1st ANC: register now and get the first check-up (by 12 weeks).",
+  "pg.anc.2": "2nd ANC: between 14 and 26 weeks.",
+  "pg.anc.3": "3rd ANC: between 28 and 34 weeks.",
+  "pg.anc.4": "4th ANC: from 36 weeks until delivery.",
+  "pg.anc.past_edd": "The expected delivery date has passed. Inform the ANM today and plan delivery at a health facility.",
+  "pg.anc.missed": "If an earlier check-up was missed, get it done now.",
+  "pg.err.future": "This date is in the future. Enter the first day of the last period.",
+  "pg.err.too_old": "This date is more than 44 weeks ago. Check the date again.",
+  "pg.err.invalid": "Enter a valid date.",
+  "pg.note": "Counted as LMP + 280 days. An ultrasound date, if available, is more accurate; follow the ANM.",
 } as const;
 
 export type StringKey = keyof typeof EN;

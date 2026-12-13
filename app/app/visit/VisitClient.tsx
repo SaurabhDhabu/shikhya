@@ -2,6 +2,7 @@
 import { useMemo, useState } from "react";
 import { CHECKLISTS, evaluate, tr, type Answers, type Item, type Level, type VisitType } from "@/lib/visit/rules";
 import { EN, type StringKey } from "@/lib/visit/strings.en";
+import PregnancyCalc from "@/components/visit/PregnancyCalc";
 
 /**
  * ASHA home-visit checklist. Everything is computed in the browser from fixed rules
@@ -191,6 +192,8 @@ export default function VisitClient() {
         <span className="odia block">{tr("ui.privacy")}</span>
         <span className="block text-muted">{EN["ui.privacy"]}</span>
       </p>
+
+      {type === "anc" && <PregnancyCalc />}
 
       <ul className="space-y-2">
         {CHECKLISTS[type].map((it) => (
