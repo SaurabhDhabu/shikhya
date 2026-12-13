@@ -37,5 +37,21 @@
    "en_acc": 0.9719298245614035,
    "or_acc": 0.775438596491228
   }
+ },
+ "e3": {
+  "or_acc_hints": 0.8013,
+  "or_acc_hints_ctx": 0.8114,
+  "n": 297,
+  "hints": {
+   "fixed": 24,
+   "broke": 13,
+   "p_value": 0.099
+  },
+  "hints_ctx": {
+   "fixed": 31,
+   "broke": 17,
+   "p_value": 0.06
+  },
+  "note": "Term Lens hints from 787-term Adaption lexicon; McNemar exact vs plain Odia"
  }
 }

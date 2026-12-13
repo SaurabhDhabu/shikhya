@@ -7,10 +7,11 @@ State (dataset ids) is kept in data/adaption/state.json."""
 import json, sys, pathlib, time
 from dotenv import load_dotenv
 root = pathlib.Path(__file__).resolve().parent.parent
+import os as _os; DATA = root / _os.getenv('DATA_DIR', 'data')
 load_dotenv(root / '.env')
 from adaption import Adaption
 c = Adaption()
-out = root / 'data/adaption'; out.mkdir(parents=True, exist_ok=True)
+out = DATA / 'adaption'; out.mkdir(parents=True, exist_ok=True)
 state_f = out / 'state.json'
 state = json.loads(state_f.read_text()) if state_f.exists() else {}
 def save(): state_f.write_text(json.dumps(state, indent=2))
@@ -18,7 +19,7 @@ def dump(x): return x.model_dump() if hasattr(x, 'model_dump') else x
 LET = 'ABCD'
 
 def build_mcq_file():
-    rows = [json.loads(l) for l in (root / 'data/source_en.jsonl').read_text().splitlines() if l.strip()]
+    rows = [json.loads(l) for l in (DATA / 'source_en.jsonl').read_text().splitlines() if l.strip()]
     f = out / 'mcq_en.jsonl'
     with f.open('w') as w:
         for r in rows:
