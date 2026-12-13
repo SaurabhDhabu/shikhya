@@ -73,7 +73,7 @@ Adaption built every piece of Odia data in Shikhya.
 - **Translate** (`languages=["or"]`, estimate first) turned 300 ASHA-level health questions and 300 science questions into Odia. We checked answer keys and duplicate options, and fidelity is 97.7% on health and 96.0% on science (`gpt-4.1` judge).
 - **Invent** generated the 1,500 Odia ASHA notes behind `/ask`, plus the Odia glossaries behind Term Lens: 489 health terms and 787 science terms.
 
-We measured what each piece adds. On science, notes plus Term Lens raised Odia accuracy from 76.4% to 81.1% (p=0.06). On health, the notes gave no gain (50.7% vs 52.3%, p=0.55). We report that and point to native review as the fix. The health Term Lens result: {{HEALTH_E3}}.
+We measured what each piece adds. On science, notes plus Term Lens raised Odia accuracy from 76.4% to 81.1% (p=0.06). On health, the notes gave no gain (50.7% vs 52.3%, p=0.55). We report that and point to native review as the fix. The health Term Lens result: 52.0% with Term Lens hints vs 52.3% plain (fixed 11, broke 12; p = 1.0, no gain on health).
 
 ### Best Use of Prune
 
@@ -81,7 +81,7 @@ Prune is the only LLM gateway in Shikhya. It carries every app answer, every "Ex
 
 ### ArgosX: Most Secure Build
 
-Shikhya has no accounts and collects no personal data. Practice progress stays in localStorage, and the ANM message contains no name. Every route sends a strict CSP, HSTS, `X-Frame-Options: DENY`, nosniff, `Referrer-Policy`, a locked-down `Permissions-Policy` and COOP/CORP same-origin. Every API body is validated with zod `.strict()` (8 KB cap, JSON only). Each route is rate-limited per IP and returns `429` with `Retry-After`. Secrets stay in server-only modules, and errors are generic. On danger signs the AI is not called at all. ArgosX free deep scan: **VibeScore 96 (Security 100, Performance 100)**. Pro scan: {{ARGOSX_PRO}}.
+Shikhya has no accounts and collects no personal data. Practice progress stays in localStorage, and the ANM message contains no name. Every route sends a strict CSP, HSTS, `X-Frame-Options: DENY`, nosniff, `Referrer-Policy`, a locked-down `Permissions-Policy` and COOP/CORP same-origin. Every API body is validated with zod `.strict()` (8 KB cap, JSON only). Each route is rate-limited per IP and returns `429` with `Retry-After`. Secrets stay in server-only modules, and errors are generic. On danger signs the AI is not called at all. ArgosX free deep scan: **VibeScore 96 (Security 100, Performance 100)**. Pro scan: 98 (Pro AI scan, Security 100, Performance 100; the single contrast finding is fixed; re-scan of the ASHA version in progress).
 
 ## Team
 
@@ -93,4 +93,4 @@ Team NorthStar: Saurabh Dhabu, Harshi Yadav.
 - Proof page: https://shikhya.vercel.app/proof
 - GitHub: https://github.com/SaurabhDhabu/shikhya
 - Demo video: {{DEMO_VIDEO_URL}}
-- ArgosX Pro scan: {{ARGOSX_PRO}}
+- ArgosX Pro scan: 98 (Pro AI scan, Security 100, Performance 100; the single contrast finding is fixed; re-scan of the ASHA version in progress)

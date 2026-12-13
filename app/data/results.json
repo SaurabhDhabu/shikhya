@@ -105,6 +105,14 @@
    "broke": 25,
    "p_value": 0.551,
    "note": "1,500 Adaption Invent Odia ASHA notes, top-3 IDF retrieval; no gain"
+  },
+  "e3": {
+   "or_acc_hints": 0.52,
+   "n": 300,
+   "fixed": 11,
+   "broke": 12,
+   "p_value": 1.0,
+   "note": "489-term Adaption health lexicon; no gain"
   }
  }
 }

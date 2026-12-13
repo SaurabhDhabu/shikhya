@@ -39,7 +39,7 @@ All numbers come from `app/data/results.json`. Model under test: `gpt-4o-mini` v
 | **E4** | Translation fidelity: Odia back-translated to English, `gpt-4.1` judges whether the meaning is unchanged | **97.7%** faithful (293/300). On faithful items only: English 59.7%, Odia 52.2% |
 | By topic | E1 split by topic (n = 21–28 per topic, so treat these as indicative only) | Danger signs **86% → 64%** (n=28) · Pregnancy care **50% → 32%** (n=28) · First aid **81% → 62%** (n=21) · Newborn care **86% → 71%** (n=28) |
 | **E2** | Odia + top-3 retrieved Adaption Odia ASHA notes as context | **50.7%**, no gain over 52.3% (p=0.55; 20 fixed, 25 broken). Reported as measured; see Limitations |
-| **E3** | Odia + Term Lens hints (health lexicon) | {{HEALTH_E3}} |
+| **E3** | Odia + Term Lens hints (health lexicon) | 52.0% with Term Lens hints vs 52.3% plain (fixed 11, broke 12; p = 1.0, no gain on health) |
 
 ### Science (method validation)
 
@@ -82,7 +82,7 @@ App (Next.js 16 on Vercel): /visit rules (no AI) · /practice · /ask (danger ch
 3. **The fixed steps were back-translation checked**, so the Odia says what the English says.
 4. **Even when the AI is used**, the prompt restricts any danger-sign advice to the same referral steps: no medicines, no home remedies, no "wait and watch".
 5. **No personal data.** No accounts, no logins. Practice progress stays in localStorage. The ANM message contains no name and is shared only by the ASHA herself.
-6. **Hardened web app:** strict CSP and security headers, zod `.strict()` input validation with size limits, per-IP rate limiting, server-only secrets, generic error messages. ArgosX free deep scan: **VibeScore 96** (Security 100, Performance 100). ArgosX Pro scan: {{ARGOSX_PRO}}.
+6. **Hardened web app:** strict CSP and security headers, zod `.strict()` input validation with size limits, per-IP rate limiting, server-only secrets, generic error messages. ArgosX free deep scan: **VibeScore 96** (Security 100, Performance 100). ArgosX Pro scan: 98 (Pro AI scan, Security 100, Performance 100; the single contrast finding is fixed; re-scan of the ASHA version in progress).
 
 ## Data and licences
 
@@ -159,4 +159,4 @@ Team NorthStar: Saurabh Dhabu, Harshi Yadav.
 
 - **Adaption:** translated both question sets to Odia, and invented the 1,500 Odia ASHA notes and the Odia glossaries behind both Term Lens lexicons (489 health terms, 787 science terms). Every job priced with `estimate=True` first.
 - **Prune:** every LLM call (app and evals) goes through Prune. The signed receipt and cost are shown under each AI answer, and eval receipts are saved with the results.
-- **ArgosX:** free deep scan VibeScore 96 (Security 100, Performance 100). Pro scan: {{ARGOSX_PRO}}.
+- **ArgosX:** free deep scan VibeScore 96 (Security 100, Performance 100). Pro scan: 98 (Pro AI scan, Security 100, Performance 100; the single contrast finding is fixed; re-scan of the ASHA version in progress).
