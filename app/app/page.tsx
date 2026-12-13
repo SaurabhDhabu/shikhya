@@ -11,7 +11,7 @@ const CARDS = [
     href: "/ask",
     title: "Ask a doubt",
     odia: "ପ୍ରଶ୍ନ ପଚାରନ୍ତୁ",
-    body: "Type or speak your doubt. Get a simple Odia answer, read aloud, with a signed cost receipt.",
+    body: "Type your doubt in Odia. Get a simple Odia answer grounded in Adaption Odia notes, with a signed cost receipt.",
   },
   {
     href: "/proof",

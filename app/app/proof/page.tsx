@@ -27,11 +27,6 @@ const SPONSORS = [
     ],
   },
   {
-    name: "Gnani.ai",
-    role: "Odia voice",
-    items: ["Speech-to-text for spoken doubts (Hindi fallback)", "Text-to-speech to read answers aloud"],
-  },
-  {
     name: "ArgosX",
     role: "Security",
     items: ["Automated scan of the deployed URL; fix the findings and rescan"],
@@ -56,15 +51,13 @@ export default async function ProofPage() {
         <h2 className="text-xl font-semibold">Architecture: who does what</h2>
         <div className="rounded-2xl bg-white border border-black/5 p-4 text-sm text-muted">
           <ol className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
-            <li className="rounded-lg bg-paper px-3 py-2"><span className="text-ink font-medium">Student</span> (text or voice)</li>
-            <li aria-hidden className="hidden sm:block">→</li>
-            <li className="rounded-lg bg-paper px-3 py-2"><span className="text-ink font-medium">Gnani</span> STT</li>
+            <li className="rounded-lg bg-paper px-3 py-2"><span className="text-ink font-medium">Student</span> (types an Odia doubt)</li>
             <li aria-hidden className="hidden sm:block">→</li>
             <li className="rounded-lg bg-paper px-3 py-2"><span className="text-ink font-medium">Shikhya API</span> + Adaption Odia context</li>
             <li aria-hidden className="hidden sm:block">→</li>
             <li className="rounded-lg bg-paper px-3 py-2"><span className="text-ink font-medium">Prune</span> → LLM</li>
             <li aria-hidden className="hidden sm:block">→</li>
-            <li className="rounded-lg bg-paper px-3 py-2">Odia answer + receipt (+ Gnani TTS)</li>
+            <li className="rounded-lg bg-paper px-3 py-2">Odia answer + signed receipt</li>
           </ol>
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
