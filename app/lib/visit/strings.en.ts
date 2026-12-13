@@ -115,7 +115,7 @@ export const EN = {
   "ui.message": "Message for ANM",
   "ui.copy": "Copy",
   "ui.copied": "Copied",
-  "ui.whatsapp": "Share on WhatsApp",
+  "ui.whatsapp": "Open WhatsApp",
   "ui.privacy": "Nothing you enter leaves this phone. No name or phone number is asked or stored.",
   "ui.disclaimer": "A training and checklist aid based on NHM guidance. It does not diagnose. Always follow your ANM and Medical Officer.",
   "ui.msg.visit": "Visit",
@@ -125,6 +125,20 @@ export const EN = {
   "ui.months": "months",
   "ui.days": "days",
   "ui.years": "years",
+
+  // ---------- mother after delivery (PNC) and 108 ----------
+  "type.pnc": "Mother after delivery (up to 42 days)",
+  "type.pnc.sub": "Postnatal home visit for the mother",
+  "advice.pnc": "No danger signs today. Rest, eat well, continue IFA tablets, give only breast milk to the baby, and talk about family planning.",
+  "pnc.heavy_bleeding": "Heavy bleeding (soaks a pad in less than 1 hour, or passing clots)",
+  "pnc.foul_discharge": "Foul-smelling discharge from the vagina",
+  "pnc.headache_vision": "Severe headache or blurred vision",
+  "pnc.unconscious": "Unconscious or very drowsy",
+  "pnc.urine_pain": "Pain or burning when passing urine",
+  "pnc.breast": "Breast red, swollen or painful",
+  "pnc.sad": "Very sad, crying a lot, or not able to care for the baby",
+  "pnc.home_delivery": "Delivery was at home",
+  "ui.call108": "Call 108",
 } as const;
 
 export type StringKey = keyof typeof EN;

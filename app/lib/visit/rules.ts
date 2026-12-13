@@ -11,7 +11,7 @@ import ORJSON from "./strings.or.json";
 
 const OR = ORJSON as Partial<Record<string, string>>;
 
-export type VisitType = "anc" | "newborn" | "child";
+export type VisitType = "anc" | "pnc" | "newborn" | "child";
 export type Level = "red" | "amber" | "green";
 export type Answers = Record<string, boolean | number | null | undefined>;
 
@@ -44,6 +44,7 @@ export const LEVEL_RANK: Record<Level, number> = { green: 0, amber: 1, red: 2 };
 
 export const SOURCES: Record<VisitType, string> = {
   anc: "NHM ASHA Module 6–7 · ANC danger signs",
+  pnc: "NHM ASHA Module 6–7 · PNC / HBNC",
   newborn: "NHM HBNC guidelines (ASHA Module 6–7)",
   child: "IMNCI (MoHFW)",
 };
@@ -92,6 +93,24 @@ export const CHECKLISTS: Record<VisitType, Item[]> = {
     num("age", "anc.age", "years", 10, 60),
     yn("prev_complication", "anc.prev_complication"),
     yn("twins", "anc.twins"),
+  ],
+  pnc: [
+    yn("heavy_bleeding", "pnc.heavy_bleeding"),
+    yn("convulsions", "anc.convulsions"),
+    num("temp", "anc.temp", "°C", 30, 45, 0.1),
+    yn("foul_discharge", "pnc.foul_discharge"),
+    yn("headache_vision", "pnc.headache_vision"),
+    yn("breathing", "anc.breathing"),
+    yn("abdominal_pain", "anc.abdominal_pain"),
+    yn("unconscious", "pnc.unconscious"),
+    num("bp_sys", "anc.bp_sys", "mmHg", 50, 260),
+    num("bp_dia", "anc.bp_dia", "mmHg", 30, 180),
+    yn("swelling", "anc.swelling"),
+    yn("urine_pain", "pnc.urine_pain"),
+    yn("breast", "pnc.breast"),
+    yn("sad", "pnc.sad"),
+    yn("ifa", "anc.ifa", "no"),
+    yn("home_delivery", "pnc.home_delivery"),
   ],
   newborn: [
     yn("not_feeding", "nb.not_feeding"),
@@ -187,6 +206,39 @@ function ancFlags(a: Answers): Flag[] {
   return f;
 }
 
+/** Mother after delivery, up to 42 days (NHM ASHA Module 6–7, PNC / HBNC). */
+function pncFlags(a: Answers): Flag[] {
+  const f: Flag[] = [];
+  const red = (id: string, key: StringKey) => f.push(flag("pnc", id, "red", key));
+  const amber = (id: string, key: StringKey) => f.push(flag("pnc", id, "amber", key));
+
+  const RED_YN: [string, StringKey][] = [
+    ["heavy_bleeding", "pnc.heavy_bleeding"],
+    ["convulsions", "anc.convulsions"],
+    ["foul_discharge", "pnc.foul_discharge"],
+    ["headache_vision", "pnc.headache_vision"],
+    ["breathing", "anc.breathing"],
+    ["abdominal_pain", "anc.abdominal_pain"],
+    ["unconscious", "pnc.unconscious"],
+  ];
+  for (const [id, key] of RED_YN) if (yes(a, id)) red(id, key);
+  const temp = n(a, "temp");
+  if (temp !== undefined && temp >= 38.0) red("temp", "anc.flag.temp");
+
+  const sys = n(a, "bp_sys");
+  const dia = n(a, "bp_dia");
+  if ((sys ?? 0) >= 160 || (dia ?? 0) >= 110) red("bp", "anc.flag.bp.red");
+  else if ((sys ?? 0) >= 140 || (dia ?? 0) >= 90) amber("bp", "anc.flag.bp.amber");
+
+  if (yes(a, "swelling")) amber("swelling", "anc.swelling");
+  if (yes(a, "urine_pain")) amber("urine_pain", "pnc.urine_pain");
+  if (yes(a, "breast")) amber("breast", "pnc.breast");
+  if (yes(a, "sad")) amber("sad", "pnc.sad");
+  if (no(a, "ifa")) amber("ifa", "anc.flag.ifa");
+  if (yes(a, "home_delivery")) amber("home_delivery", "pnc.home_delivery");
+  return f;
+}
+
 function newbornFlags(a: Answers): Flag[] {
   const f: Flag[] = [];
   const red = (id: string, key: StringKey) => f.push(flag("newborn", id, "red", key));
@@ -245,11 +297,15 @@ function childFlags(a: Answers): Flag[] {
   return f;
 }
 
-const ADVICE: Record<VisitType, StringKey> = { anc: "advice.anc", newborn: "advice.newborn", child: "advice.child" };
+const ADVICE: Record<VisitType, StringKey> = { anc: "advice.anc", pnc: "advice.pnc", newborn: "advice.newborn", child: "advice.child" };
 
 export function evaluate(visitType: VisitType, answers: Answers): Result {
   const flags =
-    visitType === "anc" ? ancFlags(answers) : visitType === "newborn" ? newbornFlags(answers) : childFlags(answers);
+    visitType === "anc"
+      ? ancFlags(answers)
+      : visitType === "pnc"
+        ? pncFlags(answers)
+        : visitType === "newborn" ? newbornFlags(answers) : childFlags(answers);
   // Red flags first, then amber, keeping checklist order within a level.
   flags.sort((x, y) => LEVEL_RANK[y.level] - LEVEL_RANK[x.level]);
   const level: Level = flags.some((x) => x.level === "red") ? "red" : flags.length ? "amber" : "green";

@@ -8,7 +8,7 @@ import { EN, type StringKey } from "@/lib/visit/strings.en";
  * (lib/visit/rules.ts); nothing is sent to the server and nothing is stored.
  */
 
-const TYPES: VisitType[] = ["anc", "newborn", "child"];
+const TYPES: VisitType[] = ["anc", "pnc", "newborn", "child"];
 const UNIT_KEY: Partial<Record<string, StringKey>> = { years: "ui.years", months: "ui.months", days: "ui.days" };
 
 const LEVEL_STYLE: Record<Level, { box: string; icon: string; key: StringKey }> = {
@@ -160,18 +160,31 @@ export default function VisitClient() {
       <div
         role="status"
         aria-live="polite"
-        className={`sticky top-16 z-[5] rounded-2xl border-2 px-4 py-3 shadow-md flex items-center gap-3 ${style.box}`}
+        className={`sticky top-16 z-[5] rounded-2xl border-2 px-4 py-3 shadow-md space-y-3 ${style.box}`}
       >
-        <span aria-hidden className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-white/20 text-2xl font-bold">
-          {style.icon}
-        </span>
-        <span className="min-w-0">
-          <span className="odia block text-lg font-semibold leading-snug">{tr(style.key)}</span>
-          <span className="block text-sm font-medium">
-            {EN[style.key]}
-            {result.flags.length > 0 && ` · ${result.flags.length} sign${result.flags.length > 1 ? "s" : ""}`}
+        <div className="flex items-center gap-3">
+          <span aria-hidden className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-white/20 text-2xl font-bold">
+            {style.icon}
           </span>
-        </span>
+          <span className="min-w-0">
+            <span className="odia block text-lg font-semibold leading-snug">{tr(style.key)}</span>
+            <span className="block text-sm font-medium">
+              {EN[style.key]}
+              {result.flags.length > 0 && ` · ${result.flags.length} sign${result.flags.length > 1 ? "s" : ""}`}
+            </span>
+          </span>
+        </div>
+        {result.level === "red" && (
+          <a
+            href="tel:108"
+            className="flex min-h-14 w-full items-center justify-center gap-2 rounded-xl bg-white px-4 text-center text-xl font-bold text-red-800 shadow hover:bg-red-50"
+          >
+            <span aria-hidden>☎</span>
+            <span>
+              {EN["ui.call108"]} · <span className="odia">{tr("ui.call108")}</span>
+            </span>
+          </a>
+        )}
       </div>
 
       <p className="text-sm text-ink rounded-xl bg-brand-soft px-4 py-3">
@@ -260,23 +273,25 @@ export default function VisitClient() {
           aria-label={EN["ui.message"]}
           className="odia w-full rounded-xl border border-black/10 bg-paper p-3 text-sm leading-relaxed"
         />
-        <div className="grid grid-cols-2 gap-2">
+        <a
+          href={waHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex min-h-14 w-full items-center justify-center rounded-xl bg-[#128C7E] px-4 text-center text-lg font-bold text-white shadow hover:opacity-90"
+        >
+          <span>
+            <span className="odia">{tr("ui.whatsapp")}</span> · {EN["ui.whatsapp"]}
+          </span>
+        </a>
+        <div>
           <button
             type="button"
             onClick={copy}
-            className="min-h-12 rounded-xl border-2 border-brand bg-white px-3 font-semibold text-brand hover:bg-brand-soft"
+            className="min-h-12 w-full rounded-xl border-2 border-brand bg-white px-3 font-semibold text-brand hover:bg-brand-soft"
           >
             <span className="odia">{copied ? tr("ui.copied") : tr("ui.copy")}</span> ·{" "}
             {copied ? EN["ui.copied"] : EN["ui.copy"]}
           </button>
-          <a
-            href={waHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="min-h-12 grid place-items-center rounded-xl bg-brand px-3 text-center font-semibold text-white hover:opacity-90"
-          >
-            {EN["ui.whatsapp"]}
-          </a>
         </div>
       </section>
 

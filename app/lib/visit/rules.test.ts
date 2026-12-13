@@ -7,7 +7,7 @@ const level = (t: VisitType, a: Answers) => evaluate(t, a).level;
 const flagIds = (t: VisitType, a: Answers) => evaluate(t, a).flags.map((f) => f.itemId);
 
 describe("green when nothing is entered", () => {
-  it.each(["anc", "newborn", "child"] as VisitType[])("%s with no answers is green with advice", (t) => {
+  it.each(["anc", "pnc", "newborn", "child"] as VisitType[])("%s with no answers is green with advice", (t) => {
     const r = evaluate(t, {});
     expect(r.level).toBe("green");
     expect(r.flags).toHaveLength(0);
@@ -57,6 +57,38 @@ describe("pregnancy (ANC)", () => {
     expect(level("anc", { registered: true, ifa: true })).toBe("green");
     expect(level("anc", { registered: false })).toBe("amber");
     expect(level("anc", { ifa: false })).toBe("amber");
+  });
+});
+
+describe("mother after delivery (PNC)", () => {
+  it("fever 37.9 green, 38.0 red", () => {
+    expect(level("pnc", { temp: 37.9 })).toBe("green");
+    expect(level("pnc", { temp: 38.0 })).toBe("red");
+  });
+  it("BP 139/89 green, 140/x amber, x/90 amber, 159/109 amber, 160/x red, x/110 red", () => {
+    expect(level("pnc", { bp_sys: 139, bp_dia: 89 })).toBe("green");
+    expect(level("pnc", { bp_sys: 140, bp_dia: 70 })).toBe("amber");
+    expect(level("pnc", { bp_sys: 120, bp_dia: 90 })).toBe("amber");
+    expect(level("pnc", { bp_sys: 159, bp_dia: 109 })).toBe("amber");
+    expect(level("pnc", { bp_sys: 160, bp_dia: 80 })).toBe("red");
+    expect(level("pnc", { bp_sys: 130, bp_dia: 110 })).toBe("red");
+    expect(evaluate("pnc", { bp_sys: 170, bp_dia: 120 }).flags.filter((f) => f.itemId === "bp")).toHaveLength(1);
+  });
+  it.each(["heavy_bleeding", "convulsions", "foul_discharge", "headache_vision", "breathing", "abdominal_pain", "unconscious"])(
+    "%s = yes is red",
+    (id) => expect(level("pnc", { [id]: true })).toBe("red"),
+  );
+  it.each(["swelling", "urine_pain", "breast", "sad", "home_delivery"])("%s = yes is amber", (id) =>
+    expect(level("pnc", { [id]: true })).toBe("amber"),
+  );
+  it("IFA flags only when answered no; source is PNC", () => {
+    expect(level("pnc", { ifa: true })).toBe("green");
+    const r = evaluate("pnc", { ifa: false });
+    expect(r.level).toBe("amber");
+    expect(r.flags[0].source).toBe("NHM ASHA Module 6–7 · PNC / HBNC");
+  });
+  it("red beats amber", () => {
+    expect(level("pnc", { sad: true, heavy_bleeding: true })).toBe("red");
   });
 });
 
@@ -139,13 +171,14 @@ describe("sick child 2 months to 5 years (IMNCI)", () => {
 describe("actions and safety wording", () => {
   const everything: Record<VisitType, Answers> = {
     anc: Object.fromEntries(CHECKLISTS.anc.map((i) => [i.id, i.type === "yesno" ? i.flagOn === "yes" : 1])),
+    pnc: Object.fromEntries(CHECKLISTS.pnc.map((i) => [i.id, i.type === "yesno" ? i.flagOn === "yes" : 1])),
     newborn: Object.fromEntries(CHECKLISTS.newborn.map((i) => [i.id, i.type === "yesno" ? i.flagOn === "yes" : 1])),
     child: {
       ...Object.fromEntries(CHECKLISTS.child.map((i) => [i.id, i.type === "yesno" ? i.flagOn === "yes" : 100])),
       age_months: 6,
     },
   };
-  it.each(["anc", "newborn", "child"] as VisitType[])("%s: every red says 108, every amber says ANM within 24 h", (t) => {
+  it.each(["anc", "pnc", "newborn", "child"] as VisitType[])("%s: every red says 108, every amber says ANM within 24 h", (t) => {
     const r = evaluate(t, everything[t]);
     expect(r.level).toBe("red");
     for (const f of r.flags) {
@@ -194,7 +227,7 @@ describe("property: adding a flag never lowers the level", () => {
     }
     return a;
   }
-  it.each(["anc", "newborn", "child"] as VisitType[])("%s: setting any yes/no sign to its danger value never lowers the level", (t) => {
+  it.each(["anc", "pnc", "newborn", "child"] as VisitType[])("%s: setting any yes/no sign to its danger value never lowers the level", (t) => {
     const r = rng(42 + t.length);
     for (let n = 0; n < 400; n++) {
       const base = randomAnswers(t, r);
@@ -206,7 +239,7 @@ describe("property: adding a flag never lowers the level", () => {
       }
     }
   });
-  it.each(["anc", "newborn", "child"] as VisitType[])("%s: level always equals the worst flag", (t) => {
+  it.each(["anc", "pnc", "newborn", "child"] as VisitType[])("%s: level always equals the worst flag", (t) => {
     const r = rng(7 + t.length);
     for (let n = 0; n < 400; n++) {
       const res = evaluate(t, randomAnswers(t, r));
