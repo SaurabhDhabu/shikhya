@@ -169,6 +169,16 @@ export default function ProofCharts({ results: r, lexiconSize }: { results: Resu
                 ) : null}
                 {r.e3.n ? `${e1 ? " · " : ""}n = ${r.e3.n} questions` : ""}
               </p>
+              {r.e3.hints?.p_value !== undefined && (
+                <p className="text-xs text-muted">
+                  Hints: {r.e3.hints.fixed !== undefined ? `fixed ${r.e3.hints.fixed}, broke ${r.e3.hints.broke}, ` : ""}
+                  {pText(r.e3.hints.p_value)}.
+                  {r.e3.hints_ctx?.p_value !== undefined
+                    ? ` Hints + notes: ${r.e3.hints_ctx.fixed !== undefined ? `fixed ${r.e3.hints_ctx.fixed}, broke ${r.e3.hints_ctx.broke}, ` : ""}${pText(r.e3.hints_ctx.p_value)}.`
+                    : ""}{" "}
+                  McNemar exact test vs plain Odia.
+                </p>
+              )}
             </>
           ) : (
             <Pending label="E3 (Odia accuracy with term hints)" />

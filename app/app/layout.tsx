@@ -12,8 +12,9 @@ const notoOriya = Noto_Sans_Oriya({
   display: "swap",
 });
 
-const TITLE = "Shikhya (ଶିକ୍ଷା): closing the AI language gap for Odia-medium students";
-const DESCRIPTION = "AI is measurably worse in Odia than in English. Shikhya measures the gap and is built to close it.";
+const TITLE = "Shikhya (ଶିକ୍ଷା): Odia training and home-visit support for ASHA workers";
+const DESCRIPTION =
+  "An Odia AI tutor for ASHA workers in Odisha that measures its own accuracy, checks every home visit against NHM danger signs, and always says when to refer to the ANM. A training aid, not a diagnosis tool.";
 export const metadata: Metadata = {
   metadataBase: new URL("https://shikhya.vercel.app"),
   title: TITLE,
