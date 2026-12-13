@@ -1,7 +1,9 @@
 """Adaption glossary rows -> app/data/term_lexicon.json {odia_term: {en, def, confuse}} for the Term Lens."""
 import json, re, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
-rows = [json.loads(l) for l in (root / 'data/adaption/odia_glossary.jsonl').read_text().splitlines() if l.strip()]
+import sys
+SRC = sys.argv[1] if len(sys.argv) > 1 else 'data/adaption/odia_glossary.jsonl'; DST = sys.argv[2] if len(sys.argv) > 2 else 'app/data/term_lexicon.json'
+rows = [json.loads(l) for l in (root / SRC).read_text().splitlines() if l.strip()]
 ODIA = re.compile(r'[଀-୿]')
 lex, skipped = {}, 0
 for r in rows:
@@ -18,6 +20,6 @@ for r in rows:
     en = re.sub(r'^[\-\*\d\.\s:=]+|[\s:=\-]+$', '', en)
     if not term or not en or ODIA.search(en) or len(en) > 60 or len(term) < 2: skipped += 1; continue
     lex.setdefault(term, {'en': en, 'def': d[:220], 'confuse': conf[:200]})
-(root / 'app/data/term_lexicon.json').write_text(json.dumps(lex, ensure_ascii=False, indent=0))
+(root / DST).write_text(json.dumps(lex, ensure_ascii=False, indent=0))
 print(len(lex), 'terms, skipped', skipped)
 for k in ['ପ୍ରକାଶ ସଂଶ୍ଳେଷଣ', 'ଅମ୍ଳଜାନ', 'ଜୀବକୋଷ', 'ଉଦଜାନ']: print(k, '->', lex.get(k, {}).get('en'))
