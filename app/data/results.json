@@ -26,5 +26,16 @@
   "broke": 15,
   "p_value": 0.117,
   "note": "Adaption Invent Odia explanation notes, top-3 IDF retrieval, gpt-4o-mini via Prune; McNemar exact test vs plain Odia"
+ },
+ "e4": {
+  "fidelity_pct": 0.9595959595959596,
+  "faithful": 285,
+  "n": 297,
+  "judge_model": "openai/gpt-4.1",
+  "e1_on_faithful": {
+   "n": 285,
+   "en_acc": 0.9719298245614035,
+   "or_acc": 0.775438596491228
+  }
  }
 }

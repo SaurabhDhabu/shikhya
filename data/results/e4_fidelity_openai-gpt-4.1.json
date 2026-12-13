@@ -1,0 +1,1795 @@
+{
+ "n_judged": 297,
+ "errors": 0,
+ "faithful": 285,
+ "fidelity_pct": 0.9595959595959596,
+ "e1_on_faithful": {
+  "n": 285,
+  "en_acc": 0.9719298245614035,
+  "or_acc": 0.775438596491228
+ },
+ "items": [
+  {
+   "back_translation": "Which compounds are capable of accepting electrons, such as O2 or F2, what are they called?\nA) Oxygen\nB) Oxidants\nC) Antioxidants\nD) Residues",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-0"
+  },
+  {
+   "back_translation": "In biotechnology, which term refers to a genetically exact copy of an organism?\nA) phenotype\nB) clone\nC) male\nD) adult",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-1"
+  },
+  {
+   "back_translation": "Vertebrata are described by the presence of which of the following? A) Bone B) Muscle C) Thumb D) Backbone",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-2"
+  },
+  {
+   "back_translation": "What is the height above or below sea level called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-3"
+  },
+  {
+   "back_translation": "Ice core, varve and what else indicate the environmental condition at the time of their creation?\nA) Fossil\nB) Tree ring\nC) Magma\nD) Mountain range",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-4"
+  },
+  {
+   "back_translation": "Which chemical signals in plants control different processes? A) plant hormones B) produced hormones C) human hormones D) nitrogen hormones",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-5"
+  },
+  {
+   "back_translation": "Meiosis is a part of the process of gametogenesis, which is the production of what? A) only sperm B) only egg C) chromosome D) sperm and egg",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-6"
+  },
+  {
+   "back_translation": "In temperate forests, which type of tree is dominant? A) shrubs B) vines C) deciduous D) fungus",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-7"
+  },
+  {
+   "back_translation": "What type of viscosity is seen in long-chain hydrocarbons? A) extremely viscous B) low viscosity C) intense viscosity D) increased viscosity",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-8"
+  },
+  {
+   "back_translation": "In ionic compounds, there is strong electrostatic attraction between oppositely charged ions? Where is this found?\nA) regular arrangement\nB) impure arrangement\nC) ordinary arrangement\nD) occasional arrangement",
+   "faithful": false,
+   "issue": "Option B in Odia ('ଅଶୁଦ୍ଧ ବ୍ୟବସ୍ଥା' = 'impure arrangement') does not faithfully translate 'incorrect array'. 'Impure' refers to contamination, not incorrectness, so a reader might interpret the option differently and answer differently.",
+   "id": "sciq-test-9"
+  },
+  {
+   "back_translation": "About how tall can mid-oceanic mountain ranges be? A) 2 inches B) about 2 feet C) about 2 meters D) about 2 km",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-10"
+  },
+  {
+   "back_translation": "Which is the most common invertebrate animal?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-11"
+  },
+  {
+   "back_translation": "What do waves deposit to form sandbars and barrier islands? A) sediments B) organisms C) magma D) glaciers",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-12"
+  },
+  {
+   "back_translation": "Penis, testes, and epididymis are organs of which system?\nA) female reproductive system\nB) male reproductive system\nC) virus reproductive system\nD) plant reproductive system",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-13"
+  },
+  {
+   "back_translation": "About one percent of plants have lost which ability, which has turned them from producers into consumers and predators?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-14"
+  },
+  {
+   "back_translation": "How does a neon light produce visible light? A) mitosis B) radiation C) electroluminescence D) luminescence",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-15"
+  },
+  {
+   "back_translation": "Which feature did the bird ancestor living in trees develop that is commonly associated with birds? A) wings B) beaks C) tails D) webbed feet",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-16"
+  },
+  {
+   "back_translation": "What do most organisms use to produce ATP from glucose?\nA) Oxygen\nB) Carbon\nC) Enzyme\nD) Nitrogen",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-17"
+  },
+  {
+   "back_translation": "What are the two most common silicates? A) Mica and feldspar B) Mica and quartz C) Feldspar and quartz D) Olivine and quartz",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-18"
+  },
+  {
+   "back_translation": "By which word is the amount of water vapor present in air indicated?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-19"
+  },
+  {
+   "back_translation": "Paracrine signals move through the extracellular matrix by which method?\nA) deposition\nB) diffusion\nC) transfusion\nD) osmosis",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-20"
+  },
+  {
+   "back_translation": "Presence of cell wall, large central vacuole, and organelles called plastids distinguish which type of cell?\nA) plant\nB) reproductive\nC) heterotroph\nD) animal",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-21"
+  },
+  {
+   "back_translation": "When mammals, with the help of tiny muscles in the skin, raise their hair, what happens?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-22"
+  },
+  {
+   "back_translation": "People suffering from osteoporosis are at increased risk of which danger?\nA) epilepsy\nB) rapid growth\nC) bone breaking\nD) age-related mental weakness",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-23"
+  },
+  {
+   "back_translation": "Where is energy stored in a chemical substance? A) on the surface B) between atoms C) between molecules D) inside atoms",
+   "faithful": false,
+   "issue": "Option C in Odia says 'between molecules' instead of 'in molecules' as in the original English. This changes the scientific meaning and could lead to a different answer.",
+   "id": "sciq-test-24"
+  },
+  {
+   "back_translation": "By the year 2050, 25 percent of the population of the United States will be 60 years or older. The CDC estimates that 80 percent of those aged 60 years and above have one or more chronic diseases associated with deficiency of which of these?\nA) Respiratory system\nB) Cardiovascular system\nC) Immune system\nD) Blood vessels",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-25"
+  },
+  {
+   "back_translation": "After the death of an organism, during decomposition, which returns to the soil as ammonium ions? A) hydrogen B) nitrogen C) calcium D) potassium",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-26"
+  },
+  {
+   "back_translation": "Most insects reproduce quickly and through what type of reproduction do they increase their population?\nA) Sexual reproduction\nB) Spores\nC) Photosynthesis\nD) Asexual reproduction",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-27"
+  },
+  {
+   "back_translation": "In which organ does the digestion of protein begin with acid?\nA) Large intestine\nB) Brain\nC) Liver\nD) Stomach",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-28"
+  },
+  {
+   "back_translation": "Many species of rotifers exhibit haplodiploidy, which is a method of what? A) respiration B) digestion C) circulation D) gender determination",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-29"
+  },
+  {
+   "back_translation": "Which is the most abundant metal in the earth's crust? A) Calcium B) Aluminum C) Magnetite D) Copper",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-30"
+  },
+  {
+   "back_translation": "Which word is used for the total kinetic energy of moving particles?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-31"
+  },
+  {
+   "back_translation": "Which part of the eye allows light to enter? A) eyelid B) retina C) iris D) pupil",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-32"
+  },
+  {
+   "back_translation": "The body cannot maintain for a long time the bursts of energy mediated by epinephrine and norepinephrine; these hormones are associated with which stress response?\nA) sink-or-swim\nB) fight-or-flight\nC) fainting\nD) do-or-die",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-33"
+  },
+  {
+   "back_translation": "Which system enters the brain stem and influences the activity of the cerebellum, spinal cord, and cerebral cortex? A) blood vessel system B) vestibular system C) lipid system D) ventricular system",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-34"
+  },
+  {
+   "back_translation": "In what type of animals can a body cavity be present or not present?\nA) nonvascular\nB) vertebrate\nC) triploblastic\nD) bicellular",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-35"
+  },
+  {
+   "back_translation": "In a chemical reaction, transfer of heat energy occurs, which is measured in which unit?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-36"
+  },
+  {
+   "back_translation": "Trees and shrubs are examples of what type of plant? A) biennial B) grass C) annual D) perennial",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-37"
+  },
+  {
+   "back_translation": "For cellular respiration, the products of which process are needed, and vice versa?\nA) Spermatogenesis\nB) Photosynthesis\nC) Digestion\nD) Circulation",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-38"
+  },
+  {
+   "back_translation": "Most fungi get organic compounds from what? A) dead organisms B) living organisms C) carnivorous organisms D) inorganic material",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-39"
+  },
+  {
+   "back_translation": "How do very massive stars end their lives? A) become supernovas B) become red supergiants C) explode D) are consumed by black hole",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-40"
+  },
+  {
+   "back_translation": "Pairs of nitrogenous bases are joined to each other by which of the following?\nA) Ionic bond\nB) Hydrogen bond\nC) Potassium bond\nD) Magnetism",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-41"
+  },
+  {
+   "back_translation": "If a blood vessel ruptures, fragments of which thing can travel via the bloodstream and become lodged in another artery? A) red blood cells B) enamel C) white blood cells D) plaque",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-42"
+  },
+  {
+   "back_translation": "When dissolved in water, the strength of a base depends on the concentration of _______ produced by it?\nA) calcium ions\nB) monoxide ions\nC) combustion ions\nD) hydroxide ions",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-43"
+  },
+  {
+   "back_translation": "Therefore, the total voltage of the battery is the sum of the ________ of the individual cells. A) currents B) voltages C) resistances D) weights",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-44"
+  },
+  {
+   "back_translation": "Organisms living in the depths of the ocean must adapt to what? A) extreme water pressure B) tsunami C) the sun D) significant water pressure",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-45"
+  },
+  {
+   "back_translation": "The brain and spinal cord are part of which system?\nA) Cerebral cortex\nB) Limbic system\nC) Large nervous system\nD) Central nervous system",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-46"
+  },
+  {
+   "back_translation": "What are the biochemical catalysts that accelerate biochemical reactions?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-47"
+  },
+  {
+   "back_translation": "Which process can make harmful alleles fixed?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-48"
+  },
+  {
+   "back_translation": "Which record shows that dinosaurs originated 200-250 million years ago? A) species record B) biological record C) ancient record D) fossil record",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-49"
+  },
+  {
+   "back_translation": "In a laboratory, which instrument is used to make very sensitive mass measurements, usually in grams?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-50"
+  },
+  {
+   "back_translation": "What is the purpose of having bright colors on a flower's petals? A) To attract a mate B) To attract pollinators C) To absorb light D) To distract predators",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-51"
+  },
+  {
+   "back_translation": "Collateral ganglia controls the organs located in which cavity of the body? A) heart B) skull C) abdomen D) pelvis",
+   "faithful": false,
+   "issue": "Option A in Odia ('ହୃତ୍‌ପିଣ୍ଡ' = heart) is not a cavity but an organ, whereas the original English option is 'cardiac' (referring to the cardiac cavity or region). This could confuse the reader, as the question asks about cavities, not organs. The other options are faithful.",
+   "id": "sciq-test-52"
+  },
+  {
+   "back_translation": "A bee sometimes dances to tell other bees in the hive where they can find what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-53"
+  },
+  {
+   "back_translation": "The lens focuses light on the retina, which covers the back part inside the eye. In the retina, the light-sensitive photoreceptor cells are called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-54"
+  },
+  {
+   "back_translation": "Temperature, water, soil, and air are examples of the nonliving factors of an ecosystem, what else are they called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-55"
+  },
+  {
+   "back_translation": "Ibuprofen and albuterol are examples of such drugs whose _________ have different effects.",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-56"
+  },
+  {
+   "back_translation": "Although magma once filled our moon's craters, which is believed to have ended there a billion years ago? A) oceanic activity B) desert activity C) mineral activity D) volcanic activity",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-57"
+  },
+  {
+   "back_translation": "Sensory nerves carry nerve impulses from sensory receptors to which system?\nA) Circulatory system\nB) Endocrine system\nC) Central nervous\nD) Muscular system",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-58"
+  },
+  {
+   "back_translation": "In the lungs, which type of muscle controls air flow?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-59"
+  },
+  {
+   "back_translation": "By the side-to-side overlap of p orbitals, what type of bond is formed? A) theta bond B) pi bond C) sigma bond D) omega bond",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-60"
+  },
+  {
+   "back_translation": "On which day of the cycle is the ovum usually released?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-61"
+  },
+  {
+   "back_translation": "The majority of animals belong to which category, identified by the absence of a backbone? A) Arthropod B) Nematode C) Invertebrate D) Vertebrate",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-62"
+  },
+  {
+   "back_translation": "What is another name of the vertebral column?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-63"
+  },
+  {
+   "back_translation": "At which temperature a substance liquefies, what point of it is it called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-64"
+  },
+  {
+   "back_translation": "Oogenesis, which is gametogenesis in females, begins from what type of stem cell? A) ovarian B) digestive C) secretion D) uterian",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-65"
+  },
+  {
+   "back_translation": "Humans are the most versatile mammals, what type is their diet? A) vegetarian B) herbivore C) carnivore D) omnivore",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-66"
+  },
+  {
+   "back_translation": "Which law of Newton is not just a definition, but a relationship among acceleration, force, and mass?\nA) Gravitation\nB) Motion\nC) Change\nD) Interference",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-68"
+  },
+  {
+   "back_translation": "What is the physical change of an insect moving through different stages of life?\nA) Transition\nB) Growth and Development\nC) parthenogenesis\nD) metamorphosis",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-69"
+  },
+  {
+   "back_translation": "When a strong acid like hydrochloric acid and a strong base like sodium hydroxide are mixed in equal amounts, what kind of solution is the result?\nA) a thermodynamic solution\nB) a lateral solution\nC) an economical solution\nD) a neutral solution",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-70"
+  },
+  {
+   "back_translation": "What are fast moving air rivers that are moving in opposite directions called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-71"
+  },
+  {
+   "back_translation": "Nephrons, renal tubules and loop of Henle are parts of the process of blood purification, which is performed by which organ?\nA) bladder\nB) liver\nC) lungs\nD) kidneys",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-72"
+  },
+  {
+   "back_translation": "Fungi like black bread fungus (Rhizopus nigricans) have haploid-dominant what?\nA) mutation\nB) birth cycle\nC) life cycle\nD) gene pool",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-73"
+  },
+  {
+   "back_translation": "The electrode at which oxidation occurs is called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-74"
+  },
+  {
+   "back_translation": "About 6200 known species of what are there? A) amphibians B) primates C) mammals D) reptiles",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-75"
+  },
+  {
+   "back_translation": "The lens and other parts of the eye together create a real image on which eye structure?\nA) Retina\nB) Cornea\nC) Iris\nD) Pupil",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-76"
+  },
+  {
+   "back_translation": "What is necessary to transfer or change matter from one state to another?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-77"
+  },
+  {
+   "back_translation": "A food web can be divided into which subsequent subdivision that usually contains a few links? A) oxygen chain B) water chain C) food chain D) food pyramid",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-78"
+  },
+  {
+   "back_translation": "Which living bird species is considered the largest raptor? A) golden eagle B) peregrine falcon C) pterodactyl D) California condor",
+   "faithful": false,
+   "issue": "Option C, 'pterodactyl', is not a living bird species; it is an extinct flying reptile. The Odia translation uses 'ଟେରାଡାକ୍ଟିଲ୍', which is also not a living bird. This could confuse readers, as the question asks for a living species, but one option is not a bird or living. This may lead to a different answering strategy or confusion, so the translation is not fully faithful.",
+   "id": "sciq-test-79"
+  },
+  {
+   "back_translation": "In which are positive protons and neutral neutrons present?\nA) nucleus\nB) epidermis\nC) electrons\nD) ions",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-80"
+  },
+  {
+   "back_translation": "The horny ridges present in turtles serve the same function as which of the following? A) teeth B) taste buds C) skin D) hair",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-81"
+  },
+  {
+   "back_translation": "Natural gas is mainly composed of which? A) Methane B) Carbon C) Sulfur D) Hydrogen",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-82"
+  },
+  {
+   "back_translation": "Which organs control the amount of water, ions, and other substances in the blood by excreting more or less of them through urine? A) tongue B) kidneys C) lungs D) ears",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-83"
+  },
+  {
+   "back_translation": "Which unit of measurement is defined as the number of atoms present in 12g of carbon-12? A) one ohm B) one quark C) one mole D) one joule",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-84"
+  },
+  {
+   "back_translation": "What involves experiencing and focusing light from people and objects?\nA) projection\nB) vision\nC) sensory perception\nD) echolocation",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-85"
+  },
+  {
+   "back_translation": "In which is the embryo born in an immature state, that therian mammal is what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-86"
+  },
+  {
+   "back_translation": "The fungi which survive depending on living cells, what are they called?\nA) symbiotic\nB) parasitic\nC) predatory\nD) static",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-87"
+  },
+  {
+   "back_translation": "Which type of rock is the richest source of fossils?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-88"
+  },
+  {
+   "back_translation": "What is the diffusion of water through a semipermeable membrane according to its concentration gradient?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-89"
+  },
+  {
+   "back_translation": "Isotopes are named by adding their number of protons and what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-90"
+  },
+  {
+   "back_translation": "The movements happening in the mantle cause the plates to move over time; what is this process called? A) Continental expansion B) Boundary drift C) Continental change D) Continental drift",
+   "faithful": false,
+   "issue": "Option C in Odia ('ମହାଦେଶୀୟ ପରିବର୍ତ୍ତନ' = 'continental change') does not match the original English ('continental shift'). 'Change' and 'shift' have different scientific meanings, so a reader might answer differently.",
+   "id": "sciq-test-91"
+  },
+  {
+   "back_translation": "In physics, what is considered as the rotational version of force?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-92"
+  },
+  {
+   "back_translation": "Skeletal muscles are connected to the skeleton by tough connective fibers, what are they called?\nA) tendons\nB) fibers\nC) veins\nD) cords",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-93"
+  },
+  {
+   "back_translation": "What is the ability to see called? A) smell B) hearing C) vision D) thought",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-94"
+  },
+  {
+   "back_translation": "Through which two major innovations were seed-producing plants able to reproduce without water? A) root and pollen B) seed and pollen C) salt and pollen D) bee and pollen",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-95"
+  },
+  {
+   "back_translation": "To break water into hydrogen and oxygen gases, which is added?\nA) energy\nB) demand\nC) motion\nD) mineral",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-96"
+  },
+  {
+   "back_translation": "Which anatomical feature is common to all chordates? A) notochord B) botachord C) laxchord D) isochord",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-97"
+  },
+  {
+   "back_translation": "Out of light with wavelength 400-700 nm, which type of light represents only a very small part of the spectrum?\nA) Invisible light\nB) Visible light\nC) Ultraviolet light\nD) Sunlight",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-98"
+  },
+  {
+   "back_translation": "In the case of humans, which reproductive cells are the only haploid cells? A) Sperm and DNA B) Sperm and egg C) DNA and egg D) Uterus and sperm",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-99"
+  },
+  {
+   "back_translation": "Where is the spinal trigeminal nucleus located? A) medulla B) pons C) cerebrum D) spinal cord",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-100"
+  },
+  {
+   "back_translation": "The lithosphere is divided into about a dozen major and some minor what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-101"
+  },
+  {
+   "back_translation": "During the first year after birth, what is a baby called?\nA) infant\nB) fetus\nC) newborn\nD) toddler",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-102"
+  },
+  {
+   "back_translation": "What is used to indicate the number of atoms of an element present in a compound?\nA) indices\nB) prefixes\nC) suffixes\nD) digits",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-103"
+  },
+  {
+   "back_translation": "Area, volume, and speed are all examples of what type of units? A) fundamental units B) calculated measure C) known units D) derived units",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-104"
+  },
+  {
+   "back_translation": "What type of energy does any moving object have? A) magnetic B) kinetic C) thermal D) potential",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-105"
+  },
+  {
+   "back_translation": "When will a skydiver reach it, when the air resistance becomes equal to their weight? A) building velocity B) constant velocity C) terminal velocity D) ending velocity",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-106"
+  },
+  {
+   "back_translation": "Which organs are considered as female gonads? A) Ovaries B) Fallopian tubes C) Uterus D) Testes",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-107"
+  },
+  {
+   "back_translation": "Which adaptation do some animals use to become less visible to predators and prey? A) insulation B) camouflage C) speed D) skeleton",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-108"
+  },
+  {
+   "back_translation": "What is another word for blood clotting?\nA) differentiation\nB) praise\nC) liquid clotting (Coagulation)\nD) oxidation",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-109"
+  },
+  {
+   "back_translation": "What do you call the study of how organisms interact with their environment and with each other?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-110"
+  },
+  {
+   "back_translation": "Childbirth usually starts with the breaking of which sac?\nA) amniotic\nB) uterine\nC) protein\nD) umbilical",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-111"
+  },
+  {
+   "back_translation": "Which phenomenon, which is most important in small populations, occurs because the alleles present in the offspring generation are a random sample of the alleles present in the parent generation?\nA) genetic drift\nB) genetic DNA\nC) genetic mutation\nD) genetic code",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-112"
+  },
+  {
+   "back_translation": "What is the process called when an embryo attaches to the side of the uterus? A) investigation B) bacterial C) parasite D) implantation",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-113"
+  },
+  {
+   "back_translation": "When coming into contact with ultraviolet rays, some substances like minerals glow at specific visible wavelengths, this process is called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-114"
+  },
+  {
+   "back_translation": "When the cell cycle is no longer regulated, which disease occurs? A) allergy B) malnutrition C) cancer D) schizophrenia",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-115"
+  },
+  {
+   "back_translation": "If a lump of clay is dropped into water, what will happen? A) Will float B) Will break into pieces C) It will sink D) Will dissolve",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-116"
+  },
+  {
+   "back_translation": "Nerve cells that sense touch are mainly found where?\nA) lungs\nB) brain\nC) skin\nD) stomach",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-117"
+  },
+  {
+   "back_translation": "What do concentric circles on a topographic map indicate? A) a lake B) a hill C) a crater D) a forest",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-118"
+  },
+  {
+   "back_translation": "Today arthropods have two unusual hox genes, which influence what? A) motility B) contraction C) segmentation D) reproduction",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-119"
+  },
+  {
+   "back_translation": "What are the small sacs at the end of the bronchioles called?\nA) respiratory sacs\nB) ganglion\nC) alveoli\nD) lung",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-120"
+  },
+  {
+   "back_translation": "How many times should women do a breast self-exam? A) weekly B) yearly C) quarterly D) monthly",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-121"
+  },
+  {
+   "back_translation": "The spokes of which structure that distinguish Saturn from other planets are seen seasonally, whose origin is still unknown?\nA) rings\nB) satellites\nC) craters\nD) moons",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-122"
+  },
+  {
+   "back_translation": "Air circulation prevents ethylene from accumulating, and carbon dioxide inhibits the synthesis of new what?\nA) sulfur\nB) cellulose\nC) alcohol\nD) ethylene",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-123"
+  },
+  {
+   "back_translation": "The sternocleidomastoid is the main muscle which laterally bends and rotates which one?\nA) eye\nB) knee\nC) head\nD) tongue",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-125"
+  },
+  {
+   "back_translation": "Human welfare mainly depends on which type of plant?\nA) fertilizer plants\nB) moss\nC) fern\nD) seed plants",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-126"
+  },
+  {
+   "back_translation": "What is formed when secondary alcohols are oxidized? A) Chromosomes B) Electrons C) Ions D) Ketones",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-127"
+  },
+  {
+   "back_translation": "What are cells without a nucleus called? A) Prokaryotic cells B) Heterogeneous cells C) Crystal cells D) Monocyte cells",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-128"
+  },
+  {
+   "back_translation": "Bones, cartilage, and what other thing form the skeletal system? A) lungs B) muscles C) nerves D) organs",
+   "faithful": false,
+   "issue": "Option C in the original is 'ligaments', but in the Odia it is 'ସ୍ନାୟୁ' (nerves), which is a different anatomical structure. This changes the scientific concept and could lead to a different answer.",
+   "id": "sciq-test-129"
+  },
+  {
+   "back_translation": "The hypothalamus is actually a part of the brain, but what does it secrete?\nA) hormones\nB) acids\nC) enzymes\nD) electrolytes",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-130"
+  },
+  {
+   "back_translation": "Which disease, caused by roundworm infection and characterized by extreme swelling of the limbs, is it?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-131"
+  },
+  {
+   "back_translation": "What is the study of water movement, such as waves and ocean currents called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-132"
+  },
+  {
+   "back_translation": "In which part of the sperm is the nucleus present?\nA) head\nB) tail\nC) body\nD) nucleus",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-133"
+  },
+  {
+   "back_translation": "There are many types of asexual spores. Conidiospores are unicellular or multicellular spores which are directly released from the tip or side of which part of this?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-134"
+  },
+  {
+   "back_translation": "When nitrogen and sulfur oxides present in air dissolve in rainwater, what is formed?\nA) acid rain\nB) carbon rain\nC) acid snow\nD) dioxide rain",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-135"
+  },
+  {
+   "back_translation": "Where do mushrooms get their energy from?\nA) By killing organisms\nB) By decomposing dead organisms\nC) By accumulating dead organisms\nD) By producing dead organisms",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-136"
+  },
+  {
+   "back_translation": "Which hormone helps a plant to grow? A) pores B) sporozoans C) pistils D) gibberellins",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-137"
+  },
+  {
+   "back_translation": "The ileum is the last part of which digestive system organ?\nA) small intestine\nB) esophagus\nC) large intestine\nD) stomach",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-138"
+  },
+  {
+   "back_translation": "What is the smallest structural and functional unit of all living organisms? A) proteins B) neutrons C) lipids D) cells",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-139"
+  },
+  {
+   "back_translation": "Clubfoot, which is also called talipes, is a congenital (present at birth) disease whose cause is unknown and where is it the most common deformity?\nA) genitals\nB) upper limb\nC) cranium\nD) lower limb",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-140"
+  },
+  {
+   "back_translation": "Somatic cells come from the body and are not what, like sperm or eggs?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-141"
+  },
+  {
+   "back_translation": "What is formed when nitrogen and oxygen mix at high temperature?\nA) Nitric acid\nB) Hydrocarbon\nC) Nitrogen oxide\nD) Calcium oxide",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-142"
+  },
+  {
+   "back_translation": "In which diagram are the numerical values of variables shown by the height or length of lines or rectangles of equal width, what is it called?\nA) circle graph\nB) venn diagram\nC) bar graph\nD) pie chart",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-143"
+  },
+  {
+   "back_translation": "Which one opens the two strands of DNA? A) adenylate B) replication C) helicase D) chromosome",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-144"
+  },
+  {
+   "back_translation": "What things come together to create continents and supercontinents? A) island groups B) microcontinents C) volcanic sediment D) mountains",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-145"
+  },
+  {
+   "back_translation": "Most hybrids are sterile because which genetic structures are not homologous and cannot pair during meiosis? A) ribosome B) phenotype C) chromosome D) zygote",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-146"
+  },
+  {
+   "back_translation": "Vultures, raccoons and blowflies are examples of what? A) scavenger (dead-eater) B) predator C) consumer D) producer",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-147"
+  },
+  {
+   "back_translation": "According to climatic factors and types of primary producers, which are classified?\nA) equivalent biomes\nB) terrestrial biomes\nC) old biomes\nD) fossil biomes",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-148"
+  },
+  {
+   "back_translation": "All organisms can be classified into one of the following three least specific classifications?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-149"
+  },
+  {
+   "back_translation": "Which artery takes blood to the brain? A) coronary B) carotid C) veins D) pulmonary",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-150"
+  },
+  {
+   "back_translation": "The Bohr model is applicable only for which atom? A) Helium B) Hydrogen C) Carbon D) Boron",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-151"
+  },
+  {
+   "back_translation": "What holds together adenine and thymine? A) covalent bonds B) hydrogen bonds C) potassium bonds D) helium bonds",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-152"
+  },
+  {
+   "back_translation": "Approximately 20% of the atmosphere is made up of which element? A) hydrogen B) carbon C) oxygen D) nitrogen",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-153"
+  },
+  {
+   "back_translation": "When nonmetal atoms combine to form a molecule, by which bond are they held together?\nA) covalent bond\nB) magnetic bond\nC) dissonance bond\nD) phenotype bond",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-154"
+  },
+  {
+   "back_translation": "Which property makes diamond so hard? A) chemical bonds B) non-covalent bonds C) carbon bonds D) metal-metal bonds",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-155"
+  },
+  {
+   "back_translation": "In which bony socket do the eyeball and associated muscles reside, what is it called?\nA) cavity\nB) glenoid fossa\nC) orbit\nD) acetabulum",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-157"
+  },
+  {
+   "back_translation": "From where does the energy produced by plants come?\nA) evaporation\nB) animals\nC) sunlight\nD) groundwater",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-158"
+  },
+  {
+   "back_translation": "Which main structural material of plants can the human body not digest, which is among the most abundant organic substances on earth?\nA) carbonate\nB) sulfur\nC) cellulose\nD) zinc",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-159"
+  },
+  {
+   "back_translation": "The cell walls of which organisms are strengthened by chitin, which is different from plant cell walls that contain cellulose?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-160"
+  },
+  {
+   "back_translation": "Into which three parts is the earth divided?\nA) Troposphere, atmosphere, xerosphere\nB) Crust, mantle, core\nC) Ocean, land, air\nD) Crust, core, magma",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-161"
+  },
+  {
+   "back_translation": "For which work is AC better compared to DC? A) Cooking electrical energy B) Stopping electrical energy C) Storing electrical energy D) Transporting electrical energy",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-162"
+  },
+  {
+   "back_translation": "What is created as a result of crossing over, independent assortment, and the random union of gametes? A) susceptible variation B) genetic variation C) recessive variation D) alternative variation",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-163"
+  },
+  {
+   "back_translation": "Myofibrils are long cylindrical structures that lie parallel to which fibers and extend throughout their entire length? A) heart muscle fibers B) uplift muscle fibers C) luminous muscle fibers D) skeletal muscle fibers",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-164"
+  },
+  {
+   "back_translation": "Hydrogen atoms form only one covalent bond because they have only one what to pair with it? A) modular electron B) loops electron C) Water electron D) valence electron",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-165"
+  },
+  {
+   "back_translation": "The ionic end of a detergent can be sulfate or what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-166"
+  },
+  {
+   "back_translation": "Inside part of the small intestine has many folds, which are called villi. Microvilli are lined with blood vessels and lymphatic vessels. What is the inside part of the small intestine called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-167"
+  },
+  {
+   "back_translation": "Why do fish have short food pipes? A) No mouth B) Big tail C) No intestines D) No lungs",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-168"
+  },
+  {
+   "back_translation": "About 150 million years ago, from theropod dinosaurs, which broad animal group is believed to have evolved?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-169"
+  },
+  {
+   "back_translation": "During evolution, which organ's size in humans increased compared to that of chimpanzees? A) brain B) stomach C) liver D) lung",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-170"
+  },
+  {
+   "back_translation": "Which is that protein present in red blood cells which transports oxygen in the body? A) hydrogen B) hemoglobin C) plasma D) hematocrit",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-171"
+  },
+  {
+   "back_translation": "The glass hydrometer is filled with air and weighted with lead at the bottom. It floats highest in the densest liquid substances and it has been calibrated and labeled so that you can read from it?\nA) volume\nB) density\nC) specific gravity\nD) mass",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-172"
+  },
+  {
+   "back_translation": "Which system provides a major route for heat flow between the interior of the body and the external environment?\nA) circulatory system\nB) respiratory system\nC) excretory system\nD) nervous system",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-173"
+  },
+  {
+   "back_translation": "Organs involved in digestion in which food does not move/pass, what are they called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-174"
+  },
+  {
+   "back_translation": "At a synapse, which objects are released to carry a nerve impulse from one neuron to the next neuron?\nA) viruses\nB) receptors\nC) neurotransmitter\nD) microorganisms",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-175"
+  },
+  {
+   "back_translation": "In all cells, there is a jelly-like substance in which cellular components are suspended. What is that substance?\nA) glycerol\nB) plasma\nC) cortisol\nD) cytosol",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-176"
+  },
+  {
+   "back_translation": "In physics, when the frictional force is subtracted from the force applied on an object, what is the result?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-177"
+  },
+  {
+   "back_translation": "What is the name of the force that attracts objects toward the earth? A) Centrifugal B) Weight C) Light D) Gravity",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-178"
+  },
+  {
+   "back_translation": "Skyscrapers and other large structures built on soft soil must be connected with which thing located below the ground surface?\nA) water table\nB) groundwater\nC) bedrock\nD) ocean floor",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-179"
+  },
+  {
+   "back_translation": "When your brain senses that your body temperature is increasing, it sends messages to the blood vessels in the skin to increase in what? A) weight B) height C) diameter D) surface",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-180"
+  },
+  {
+   "back_translation": "Ingestion and propulsion are the first two steps of which process that describes how humans ingest and process food?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-181"
+  },
+  {
+   "back_translation": "Which fish has a round sucker organ to suck the blood of other fish?\nA) abalone\nB) lamprey\nC) shark\nD) moray",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-182"
+  },
+  {
+   "back_translation": "When the physical properties of a substance are changed, what type of change occurs? A) thermal B) genetic C) atmospheric D) physical",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-183"
+  },
+  {
+   "back_translation": "Digestive enzymes are released or secreted by the organs of which system of the body?\nA) nervous system\nB) endocrine system\nC) digestive system\nD) urinary system",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-184"
+  },
+  {
+   "back_translation": "When water is aerated, it provides which gas to the plant's roots for cellular respiration? A) nitrogen B) carbon C) carbon dioxide D) oxygen",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-185"
+  },
+  {
+   "back_translation": "Where is the mouth opening of a jellyfish located? A) lower side B) left side C) upper D) right side",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-186"
+  },
+  {
+   "back_translation": "Calcium ion is an example of what type of messenger? A) first B) second C) third D) fourth",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-187"
+  },
+  {
+   "back_translation": "Aspirin and ibuprofen reduce pain by inhibiting the synthesis of which? A) lipids B) prostaglandins C) hormones D) triglycerides",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-188"
+  },
+  {
+   "back_translation": "To describe distances in space, which unit do astronomers use?\nA) light year\nB) quantum year\nC) light month\nD) gravity year",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-189"
+  },
+  {
+   "back_translation": "What is the process by which water moves from one part of the body to another part through a semi-permeable membrane?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-190"
+  },
+  {
+   "back_translation": "What is the phenotypic range of a particular genotype called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-191"
+  },
+  {
+   "back_translation": "What are the fundamental cells of nervous tissue? A) Osteoclast B) Neuron C) Erythrocyte D) Lipocyte",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-192"
+  },
+  {
+   "back_translation": "Pure carbon can exist in different forms depending on how its atoms are arranged. Among these forms are diamond, graphite, and what else? A) lead B) calcite C) fullerene D) ligand",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-193"
+  },
+  {
+   "back_translation": "Which cavity, present between the epicardium and the pericardium, is filled with lubricating serous fluid?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-194"
+  },
+  {
+   "back_translation": "Which part of the male reproductive system is associated with the most common diseases?\nA) ureter\nB) penis\nC) testes\nD) glans",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-195"
+  },
+  {
+   "back_translation": "Layers of which create a volcano? A) limestone B) rock C) crust D) lava",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-196"
+  },
+  {
+   "back_translation": "In the case of amphibians, reptiles, birds, and mammals, blood flow is controlled through two circuits: one through the lungs and then returns to the heart, what is this called?\nA) systemic circulation\nB) sensory circulation\nC) metabolic circulation\nD) pulmonary circulation",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-197"
+  },
+  {
+   "back_translation": "Which non-human organisms mainly consume plants or other primary producers as food, what are they called? A) omnivores B) amphibians C) carnivores D) herbivores",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-198"
+  },
+  {
+   "back_translation": "In the microbiology laboratory, which technique refers to the procedures that are carried out under sterile conditions?\nA) aseptic\nB) personal hygiene\nC) ionization\nD) experimental control",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-199"
+  },
+  {
+   "back_translation": "If a magnesium rod is connected to an underground steel pipeline, the pipeline is protected from corrosion. Because magnesium (e° = −2.37 v) is more easily oxidized than iron (e° = −0.45 v), the Mg rod acts as the anode in what type of cell?\nA) Anode cell\nB) Stimulation cell\nC) Voltaic cell\nD) Galvanic cell",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-200"
+  },
+  {
+   "back_translation": "Matrix is the name of the fluid-filled internal part of that structure, where most of the cell's ATP is produced? A) enzyme B) nucleus C) Golgi apparatus D) mitochondria",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-201"
+  },
+  {
+   "back_translation": "Chitin, which is also found in the exoskeleton of insects, gives structural strength to the cell wall of fungi. The cell wall protects the cell from what? A) dryness and predators B) fermentation and predators C) entrainment and predators D) hunger and predators",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-202"
+  },
+  {
+   "back_translation": "Which word is used for air moving over the surface of the earth? A) spin cycle B) humidity C) tide D) air",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-203"
+  },
+  {
+   "back_translation": "Among the following paired organs, which one is located within a cavity surrounded by the pleura? A) bones B) ovaries C) lungs D) heart",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-204"
+  },
+  {
+   "back_translation": "What are the most well-known extinct vertebrate animals?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-205"
+  },
+  {
+   "back_translation": "Before cell division, centrioles help arrange the chromosomes, so that in each daughter cell the correct number of which is present?\nA) cells\nB) ribosomes\nC) receptors\nD) chromosomes",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-206"
+  },
+  {
+   "back_translation": "Which development is less risky for the mother? A) mutation B) marsupial C) atypical D) gastrointestinal",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-207"
+  },
+  {
+   "back_translation": "In chemistry, what does the term 'decay' related to atoms indicate?\nA) Pressure in the nucleus\nB) Change in the nucleus\nC) Division of the nucleus\nD) Destruction of the nucleus",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-208"
+  },
+  {
+   "back_translation": "How does increasing the temperature of reactants affect the rate of their reaction?\nA) It remains unchanged\nB) It patterns it\nC) It decreases it\nD) It increases it",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-209"
+  },
+  {
+   "back_translation": "When a full moon moves through Earth's shadow, what type of eclipse occurs? A) solar eclipse B) cycle C) lunar eclipse D) planetary",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-210"
+  },
+  {
+   "back_translation": "Dynamite is an example of which type of potential energy?\nA) carbon\nB) chemical\nC) thermal\nD) mineral",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-211"
+  },
+  {
+   "back_translation": "In all the atoms of a given element, which number is the same?\nA) neutrons and electrons\nB) protons and electrons\nC) cells and electrons\nD) neutrons and protons",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-212"
+  },
+  {
+   "back_translation": "Which structures located in chromosomes control the characteristics of life and are transferred from parents to offspring? A) axon B) gene C) cell D) egg",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-213"
+  },
+  {
+   "back_translation": "Lattice energy is usually the most important energy factor in determining the stability of which? A) Ionic compound B) Salt compound C) Harmonic compound D) Magnetic compound",
+   "faithful": false,
+   "issue": "Option B in Odia ('ଲବଣ ଯୌଗିକ' = 'salt compound') is not equivalent to the English 'saline compound'. In English, 'saline compound' is not a standard term and could be interpreted as 'salt compound', but in the context of chemistry, 'ionic compound' and 'salt compound' can overlap, potentially causing confusion or merging of options. This could lead to a reader answering differently, as both A and B could be considered correct in Odia, but only A is correct in English.",
+   "id": "sciq-test-214"
+  },
+  {
+   "back_translation": "What type of organism helps to hold soil in place and slow soil erosion? A) animals B) flowers C) bacteria D) plants",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-215"
+  },
+  {
+   "back_translation": "What is the water found on the surface of the earth called?\nA) runoff\nB) surface water\nC) reservoir water\nD) groundwater",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-216"
+  },
+  {
+   "back_translation": "Which planet has been named after the Roman goddess of love? A) Neptune B) Jupiter C) Venus D) Mercury",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-217"
+  },
+  {
+   "back_translation": "In astronomy, which object is so dense that even light cannot escape from their gravity?\nA) black rod\nB) red hole\nC) black hole\nD) dwarf star",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-218"
+  },
+  {
+   "back_translation": "What are the simplest organic compounds? A) protein B) hydrocarbon C) carbohydrate D) enzyme",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-219"
+  },
+  {
+   "back_translation": "Animals are classified according to physical and developmental characteristics, such as body structure (body plan). Except for sponges, the animal body structure is symmetrical. This means that the distribution of their body parts is balanced around this ______?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-220"
+  },
+  {
+   "back_translation": "The competition that occurs among members of the same species and which improves the adaptation of that species, what is it called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-221"
+  },
+  {
+   "back_translation": "When we were working with electrical effects, at that time it was very useful to talk about an electric field that surrounds what?\nA) star charge\nB) liquid charge\nC) sunlight charge\nD) electric charge",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-222"
+  },
+  {
+   "back_translation": "To live and survive, plants need air, water, nutrients, and what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-223"
+  },
+  {
+   "back_translation": "Exothermic reactions, like all other chemical reactions, require what to start? A) membrane energy B) surface energy C) specific energy D) activation energy",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-224"
+  },
+  {
+   "back_translation": "The first true tetrapod animals, who have four limbs, belong to which broad animal group?\nA) Mammals\nB) Reptiles\nC) Amphibians\nD) Fish",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-225"
+  },
+  {
+   "back_translation": "In most fungi, the haploid nuclei provided by each parent do not do what immediately? A) filter B) disperse C) fuse D) vaporize",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-226"
+  },
+  {
+   "back_translation": "Which is associated with telomere shortening? A) aging B) sleeping C) reducing D) changing",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-227"
+  },
+  {
+   "back_translation": "When dead organisms and other organic materials decompose, which gas is released? A) nitrous oxide B) carbon dioxide C) carbon monoxide D) hydrogen peroxide",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-228"
+  },
+  {
+   "back_translation": "Which type of lens has edges thicker than the middle part?\nA) surface lens\nB) glass lens\nC) concave lens\nD) convex lens",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-229"
+  },
+  {
+   "back_translation": "A collapsing nebula leads to which process?\nA) Destructive fusion\nB) Nuclear fusion\nC) Chemical reaction\nD) Nuclear reaction",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-230"
+  },
+  {
+   "back_translation": "The lenses that concentrate (focus) light, what are they called? A) Powering lens B) Active lens C) Sensing lens D) Converging lens",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-231"
+  },
+  {
+   "back_translation": "When more gas is added to a rigid container, what happens to the pressure?\nA) happens/occurs\nB) more/higher\nC) increases\nD) changes",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-232"
+  },
+  {
+   "back_translation": "Often represented by an arrow, a vector is a measurement which has both size and what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-233"
+  },
+  {
+   "back_translation": "A solenoid wrapped around a rod of iron or other ferromagnetic material forms what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-234"
+  },
+  {
+   "back_translation": "Enzymes can catalyze crores and crores of reactions in how much time? A) minute B) second C) day D) hour",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-235"
+  },
+  {
+   "back_translation": "Unipolar, bipolar, multipolar, and pseudounipolar are the four basic types of what? A) neuron B) electron C) ion D) proton",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-236"
+  },
+  {
+   "back_translation": "Known quarks are divided into how many families? A) two B) five C) three D) four",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-237"
+  },
+  {
+   "back_translation": "The nervous system mainly has two parts, which are called the central nervous system and what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-238"
+  },
+  {
+   "back_translation": "In which is the dense outer layer of bone formed? A) Adipose tissue B) Ligament C) Plasma D) Compact bone",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-239"
+  },
+  {
+   "back_translation": "Which type of behavior is rigid and predictable, and usually includes basic life functions? A) protective behavior B) diverse behavior C) impulsive behavior D) innate behavior",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-240"
+  },
+  {
+   "back_translation": "Yeast, mold, and mushroom are all different types of what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-241"
+  },
+  {
+   "back_translation": "Which word is used for the preserved remains or traces of organisms that lived in the past?\nA) detritis\nB) corals\nC) fossils\nD) bones",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-242"
+  },
+  {
+   "back_translation": "Which process, which is similar to mitosis, is a sequential event of arranging and separating chromosomes and chromatids into daughter cells?\nA) digestion\nB) meiosis\nC) apoptosis\nD) inhibition",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-243"
+  },
+  {
+   "back_translation": "How many electrons do all the elements of group 9 have?",
+   "faithful": false,
+   "issue": "The Odia question asks for the total number of electrons in group 9 elements, while the original English asks specifically about nine electrons of a certain type (valence, ionic, shell, or gradient). The Odia version loses the key concept of 'nine of which electrons', so a reader could answer differently.",
+   "id": "sciq-test-244"
+  },
+  {
+   "back_translation": "The force of attraction between a positively charged metal ion and the bonding electrons it shares with other metal ions is called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-245"
+  },
+  {
+   "back_translation": "When a car is stopped on level ground by friction, what does it lose? A) mass energy B) residual energy C) exhibited energy D) kinetic energy",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-246"
+  },
+  {
+   "back_translation": "Which system of the body is responsible for transmitting, processing, and responding to most of the sensory information created by various stimuli? A) circulatory system B) nervous system C) respiratory system D) attentive system",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-247"
+  },
+  {
+   "back_translation": "Among vascular or nonvascular plants, in which are tracheids not present? A) nonvascular B) vascular C) Both have D) Both do not have",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-248"
+  },
+  {
+   "back_translation": "When the earth is between the moon and the sun, what type of moon is visible? A) full moon B) waning moon C) half moon D) half moon",
+   "faithful": false,
+   "issue": "Option C and D both translate to 'half moon' (ଅର୍ଧଚନ୍ଦ୍ର and ଅଧା ଚନ୍ଦ୍ର), merging two distinct options from the original (crescent moon and half moon). This could confuse the reader and affect their answer.",
+   "id": "sciq-test-249"
+  },
+  {
+   "back_translation": "What is the stored chemical energy of trees and other plants called? A) biocomposte energy B) biomass energy C) decomposition energy D) byproduct energy",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-250"
+  },
+  {
+   "back_translation": "What is the name of the star closest to the Earth?\nA) Proxima Centauri\nB) Apollinaris Centauri\nC) Andromeda Centauri\nD) Alpha Centauri",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-251"
+  },
+  {
+   "back_translation": "Most of the properties of a solution depend on which factor?\nA) Acidic state of solute\nB) Similar state of solute\nC) Gaseous state of solute\nD) Chemical state of solute",
+   "faithful": false,
+   "issue": "The original English asks about 'acid state', 'similar state', 'gas state', and 'chemical state' of the solute. The Odia translation changes 'acid state' to 'acidic state', which is a minor difference, but 'similar state' is ambiguous in both. However, the main issue is that the Odia options specify 'acidic', 'similar', 'gaseous', and 'chemical' states, which could be interpreted differently by Odia readers, especially 'similar state' (ସମାନ ଅବସ୍ଥା) which is unclear and may not convey the intended scientific meaning. This could lead to a different answer choice. Therefore, the translation is not fully faithful.",
+   "id": "sciq-test-252"
+  },
+  {
+   "back_translation": "To give a halogen a positive oxidation number, what must be combined with it?\nA) calcium\nB) oxygen\nC) nitrogen\nD) carbon",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-253"
+  },
+  {
+   "back_translation": "Hormones are often regulated by which of the following?\nA) Feedback loop\nB) Alternating loop\nC) Intensity loop\nD) Response loop",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-254"
+  },
+  {
+   "back_translation": "A sudden increase in hormones causes adolescents to experience what?\nA) rapid growth\nB) swelling of muscles\nC) unconsciousness\nD) change in mood",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-255"
+  },
+  {
+   "back_translation": "What is the name of the force applied by a magnet on certain specific materials?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-256"
+  },
+  {
+   "back_translation": "Which cells does the skeletal system produce? A) Brain cells B) Blood cells C) Osteoclast D) Dendritic cells",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-257"
+  },
+  {
+   "back_translation": "When the speed of a stream or river decreases, what does it drop/release?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-258"
+  },
+  {
+   "back_translation": "Which process, which is in many ways the opposite of photosynthesis, shows the interdependence between producers and consumers? A) primarily respiration B) osmosis C) decomposition D) cellular respiration",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-259"
+  },
+  {
+   "back_translation": "In a cell, which membranous organelles arrange enzyme and electron molecules in sequence for efficient cellular respiration?\nA) proton\nB) bacterial\nC) mitochondria\nD) glucose",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-260"
+  },
+  {
+   "back_translation": "In a plant, what is found inside the flower? A) bee and bud B) seed and leaf C) pollen and egg cell D) bud and stem",
+   "faithful": false,
+   "issue": "Option A in Odia says 'bee and bud' instead of 'bees and blossoms' in English. 'Blossoms' means flowers, but 'bud' is an immature flower, and 'bee' is an animal not part of the flower. This changes the meaning and could affect the answer. The other options are faithful.",
+   "id": "sciq-test-261"
+  },
+  {
+   "back_translation": "What is formed when one substance dissolves in another substance? A) a solution B) a change C) complex D) concentrated",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-262"
+  },
+  {
+   "back_translation": "Which are believed to have evolved from gymnosperms such as gnetae about 200 million years ago?\nA) flowering plants\nB) cone-bearing plants\nC) yeasts\nD) deciduous trees",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-263"
+  },
+  {
+   "back_translation": "The chemical and/or physical agents that create mutations, what are they called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-264"
+  },
+  {
+   "back_translation": "What is the force that opposes motion between two surfaces in contact?\nA) friction\nB) vibration\nC) tension\nD) gravity",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-265"
+  },
+  {
+   "back_translation": "Skeletal, cardiac, and smooth muscles are all types of what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-266"
+  },
+  {
+   "back_translation": "The speed of a wave through connected harmonic oscillators depends on the distance between them, the spring constant, and which one?\nA) concentration\nB) temperature\nC) density\nD) mass",
+   "faithful": false,
+   "issue": "Options C and D are swapped: 'mass' (original C) is now D, and 'density' (original D) is now C. This could lead to a different answer, so the translation is not faithful.",
+   "id": "sciq-test-267"
+  },
+  {
+   "back_translation": "Traits may also be controlled by multiple alleles or multiple what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-268"
+  },
+  {
+   "back_translation": "How many atoms are there in water?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-269"
+  },
+  {
+   "back_translation": "Which is the only light that people can see? A) Infrared light B) Visible light C) UV light D) Spectrum light",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-270"
+  },
+  {
+   "back_translation": "What is the name of the system in which there is an arrangement of taxa in order from kingdom to species?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-271"
+  },
+  {
+   "back_translation": "If the DNA of all 46 chromosomes present in the nucleus of a human cell is arranged one after another, then what would be its approximate length?\nA) Four meters\nB) Two meters\nC) Three meters\nD) One meter",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-272"
+  },
+  {
+   "back_translation": "What is the mixture of a solute in a solvent called?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-273"
+  },
+  {
+   "back_translation": "Silver is an example of a mineral which contains only one kind of what?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-274"
+  },
+  {
+   "back_translation": "Which particles did the ancient Greeks propose that matter is made of? A) ether B) ions C) molecules D) atoms",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-275"
+  },
+  {
+   "back_translation": "Repolarization occurs when the membrane potential begins to return toward its resting ___?\nA) charge\nB) tension\nC) voltage\nD) resistance",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-276"
+  },
+  {
+   "back_translation": "Mollusks have a true coelom and a complete what? A) skeletal system B) nervous system C) tissue system D) digestive system",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-277"
+  },
+  {
+   "back_translation": "In the cytoplasm of the cell, which organelles, made of protein and ribosomal RNA, create cellular proteins?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-278"
+  },
+  {
+   "back_translation": "Most of the universe is made up of what type of matter?\nA) liquid\nB) plasma\nC) carbon\nD) gas",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-279"
+  },
+  {
+   "back_translation": "Most mammals are viviparous, which refers to what reproductive result?\nA) laying eggs\nB) live birth\nC) twin offspring\nD) fish egg production",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-280"
+  },
+  {
+   "back_translation": "Proteins are polymers of what kind of acid?\nA) Acetic\nB) Lactic\nC) Lipid\nD) Amino",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-281"
+  },
+  {
+   "back_translation": "What is the official name of the study of life? A) Botany B) Chemistry C) Geology D) Biology",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-282"
+  },
+  {
+   "back_translation": "What does an invertebrate animal, such as a snail, not possess? A) eyes B) reproductive organs C) heart D) backbone",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-283"
+  },
+  {
+   "back_translation": "Which is the dinosaur genus closest to modern birds?\nA) Rapter\nB) diplodocus\nC) sauropods\nD) deinonychus",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-284"
+  },
+  {
+   "back_translation": "In what type of organisms are daughter cells individuals? A) unicellular organisms B) blood-forming organisms C) multicellular organisms D) macroscopic organisms",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-285"
+  },
+  {
+   "back_translation": "Which group was for a long time considered a part of the plant kingdom because there are clear similarities among them; both are immobile, have cell walls, and grow in soil?\nA) coral\nB) moss\nC) fungi\nD) bacteria",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-286"
+  },
+  {
+   "back_translation": "Which type of waves transmit the energy of an earthquake? A) volcanic waves B) sound waves C) tectonic waves D) seismic waves",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-287"
+  },
+  {
+   "back_translation": "In our body, the chest cavity is a clear example that it is a system in which state?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-288"
+  },
+  {
+   "back_translation": "How do prokaryotic cells divide? A) Fusion B) binary fission C) multiple fission D) function fission",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-289"
+  },
+  {
+   "back_translation": "What is the word for the sequence of biochemical reactions that an organism follows to convert a specific reactant into a specific final product?\nA) hydrogen pathway\nB) metabolic pathway\nC) internal pathway\nD) direct pathway",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-290"
+  },
+  {
+   "back_translation": "Exemplified by sea stars and sand dollars, echinoderms have a calcareous structure which is developed by pigment cells and made of ossicles, what is it called?\nA) Hydrostatic skeleton\nB) Endoskeleton\nC) Exoskeleton\nD) Thorax",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-291"
+  },
+  {
+   "back_translation": "In which phase does the nuclear envelope start to break?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-292"
+  },
+  {
+   "back_translation": "When the cells of the male and female parts of a plant combine, what is formed?\nA) tree\nB) seed\nC) type/variety\nD) atom.",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-293"
+  },
+  {
+   "back_translation": "What is another name for pollen sacs?",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-294"
+  },
+  {
+   "back_translation": "What is released to make the vagina slippery to facilitate intercourse?\nA) vaginal discharge\nB) urine\nC) semen\nD) blood",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-295"
+  },
+  {
+   "back_translation": "Cnidarians are an example of those organisms which possess a simple type of which system, used for sensing touch?\nA) bacterial system\nB) lymphatic system\nC) circulatory system\nD) nervous system",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-296"
+  },
+  {
+   "back_translation": "By determining the product of a wave's wavelength and frequency, what can we know about the wave?\nA) speed\nB) decibels\nC) type\nD) volume",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-297"
+  },
+  {
+   "back_translation": "Where are liverworts usually found? A) in deserts B) on river banks C) on mountains D) in the sea",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-298"
+  },
+  {
+   "back_translation": "What does a continuous stream of earthquakes in a volcano indicate?\nA) Extinction is near\nB) Eruption is near\nC) It is getting heated\nD) It is getting cold",
+   "faithful": true,
+   "issue": "",
+   "id": "sciq-test-299"
+  }
+ ]
+}
