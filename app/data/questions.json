@@ -1,41 +1,6833 @@
 [
-  {
-    "id": "placeholder-phy-1",
-    "subject": "Physics",
-    "en": {
-      "question": "[PLACEHOLDER] Sample Physics question 1. Real NEET data will replace this.",
-      "options": ["[PLACEHOLDER] Option A", "[PLACEHOLDER] Option B", "[PLACEHOLDER] Option C", "[PLACEHOLDER] Option D"]
-    },
-    "or": {
-      "question": "[PLACEHOLDER] ପଦାର୍ଥ ବିଜ୍ଞାନ ନମୁନା ପ୍ରଶ୍ନ ୧। ପ୍ରକୃତ ତଥ୍ୟ ପରେ ଆସିବ।",
-      "options": ["[PLACEHOLDER] ବିକଳ୍ପ କ", "[PLACEHOLDER] ବିକଳ୍ପ ଖ", "[PLACEHOLDER] ବିକଳ୍ପ ଗ", "[PLACEHOLDER] ବିକଳ୍ପ ଘ"]
-    },
-    "answer": 0
+ {
+  "id": "sciq-test-0",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Compounds that are capable of accepting electrons, such as o 2 or f2, are called what?",
+   "options": [
+    "Oxygen",
+    "oxidants",
+    "antioxidants",
+    "residues"
+   ]
   },
-  {
-    "id": "placeholder-chem-1",
-    "subject": "Chemistry",
-    "en": {
-      "question": "[PLACEHOLDER] Sample Chemistry question 1. Real NEET data will replace this.",
-      "options": ["[PLACEHOLDER] Option A", "[PLACEHOLDER] Option B", "[PLACEHOLDER] Option C", "[PLACEHOLDER] Option D"]
-    },
-    "or": {
-      "question": "[PLACEHOLDER] ରସାୟନ ବିଜ୍ଞାନ ନମୁନା ପ୍ରଶ୍ନ ୧। ପ୍ରକୃତ ତଥ୍ୟ ପରେ ଆସିବ।",
-      "options": ["[PLACEHOLDER] ବିକଳ୍ପ କ", "[PLACEHOLDER] ବିକଳ୍ପ ଖ", "[PLACEHOLDER] ବିକଳ୍ପ ଗ", "[PLACEHOLDER] ବିକଳ୍ପ ଘ"]
-    },
-    "answer": 1
+  "or": {
+   "question": "ଯେଉଁ ଯୌଗିକଗୁଡ଼ିକ ଇଲେକ୍ଟ୍ରନ୍ ଗ୍ରହଣ କରିବାରେ ସକ୍ଷମ, ଯେପରିକି O2 କିମ୍ବା F2, ସେଗୁଡ଼ିକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ଅମ୍ଳଜାନ",
+    "ଜାରକ (oxidants)",
+    "ପ୍ରତିଜାରକ (antioxidants)",
+    "ଅବଶିଷ୍ଟାଂଶ (residues)"
+   ]
   },
-  {
-    "id": "placeholder-bio-1",
-    "subject": "Biology",
-    "en": {
-      "question": "[PLACEHOLDER] Sample Biology question 1. Real NEET data will replace this.",
-      "options": ["[PLACEHOLDER] Option A", "[PLACEHOLDER] Option B", "[PLACEHOLDER] Option C", "[PLACEHOLDER] Option D"]
-    },
-    "or": {
-      "question": "[PLACEHOLDER] ଜୀବ ବିଜ୍ଞାନ ନମୁନା ପ୍ରଶ୍ନ ୧। ପ୍ରକୃତ ତଥ୍ୟ ପରେ ଆସିବ।",
-      "options": ["[PLACEHOLDER] ବିକଳ୍ପ କ", "[PLACEHOLDER] ବିକଳ୍ପ ଖ", "[PLACEHOLDER] ବିକଳ୍ପ ଗ", "[PLACEHOLDER] ବିକଳ୍ପ ଘ"]
-    },
-    "answer": 2
-  }
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-1",
+  "subject": "Biology",
+  "en": {
+   "question": "What term in biotechnology means a genetically exact copy of an organism?",
+   "options": [
+    "phenotype",
+    "clone",
+    "male",
+    "adult"
+   ]
+  },
+  "or": {
+   "question": "ଜୈବପ୍ରଯୁକ୍ତିବିଦ୍ୟାରେ କେଉଁ ଶବ୍ଦଟି ଏକ ଜୀବର ଜେନେଟିକ୍ ଭାବରେ ସଠିକ୍ ପ୍ରତିଲିପିକୁ ସୂଚାଏ?",
+   "options": [
+    "phenotype",
+    "clone",
+    "male",
+    "adult"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-2",
+  "subject": "Biology",
+  "en": {
+   "question": "Vertebrata are characterized by the presence of what?",
+   "options": [
+    "Bones",
+    "Muscles",
+    "Thumbs",
+    "backbone"
+   ]
+  },
+  "or": {
+   "question": "Vertebrata କୁ କେଉଁଥିର ଉପସ୍ଥିତି ଦ୍ୱାରା ବର୍ଣ୍ଣନା କରାଯାଏ?",
+   "options": [
+    "ହାଡ",
+    "ମାଂସପେଶୀ",
+    "ବୁଢ଼ା ଆଙ୍ଗୁଠି",
+    "ମେରୁଦଣ୍ଡ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-3",
+  "subject": "Physics",
+  "en": {
+   "question": "What is the height above or below sea level called?",
+   "options": [
+    "variation",
+    "elevation",
+    "latitude",
+    "depth"
+   ]
+  },
+  "or": {
+   "question": "ସମୁଦ୍ର ପୃଷ୍ଠରୁ ଉପରେ କିମ୍ବା ତଳେ ଥିବା ଉଚ୍ଚତାକୁ କଣ କୁହାଯାଏ?",
+   "options": [
+    "variation",
+    "elevation",
+    "latitude",
+    "depth"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-4",
+  "subject": "Biology",
+  "en": {
+   "question": "Ice cores, varves and what else indicate the environmental conditions at the time of their creation?",
+   "options": [
+    "fossils",
+    "tree rings",
+    "magma",
+    "mountain ranges"
+   ]
+  },
+  "or": {
+   "question": "ବରଫ କୋର, ଭାର୍ଭ ଏବଂ ଆଉ କେଉଁଟି ସେମାନଙ୍କ ସୃଷ୍ଟି ସମୟର ପରିବେଶ ଅବସ୍ଥାକୁ ସୂଚିତ କରେ?",
+   "options": [
+    "ଜୀବାଶ୍ମ",
+    "ଗଛର ବଳୟ",
+    "ମ୍ୟାଗ୍ମା",
+    "ପର୍ବତ ଶ୍ରେଣୀ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-5",
+  "subject": "Biology",
+  "en": {
+   "question": "What chemical signals in plants control different processes?",
+   "options": [
+    "plant hormones",
+    "produce hormones",
+    "Human Hormones",
+    "nitrogen hormones"
+   ]
+  },
+  "or": {
+   "question": "ଉଦ୍ଭିଦରେ କେଉଁ ରାସାୟନିକ ସଙ୍କେତ ବିଭିନ୍ନ ପ୍ରକ୍ରିୟାକୁ ନିୟନ୍ତ୍ରଣ କରେ?",
+   "options": [
+    "ଉଦ୍ଭିଦ ହରମୋନ",
+    "ଉତ୍ପାଦିତ ହରମୋନ",
+    "ମାନବ ହରମୋନ",
+    "ନାଇଟ୍ରୋଜେନ ହରମୋନ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-6",
+  "subject": "Biology",
+  "en": {
+   "question": "Meiosis is part of the process of gametogenesis, which is the production of what?",
+   "options": [
+    "sperm only",
+    "egg only",
+    "chromosomes",
+    "sperm and eggs"
+   ]
+  },
+  "or": {
+   "question": "ମିଓସିସ୍ ଗ୍ୟାମେଟୋଜେନେସିସ୍ ପ୍ରକ୍ରିୟାର ଏକ ଅଂଶ, ଯାହା କି କେଉଁଥିର ଉତ୍ପାଦନ?",
+   "options": [
+    "କେବଳ ଶୁକ୍ରାଣୁ",
+    "କେବଳ ଡିମ୍ବାଣୁ",
+    "କ୍ରୋମୋଜୋମ୍",
+    "ଶୁକ୍ରାଣୁ ଏବଂ ଡିମ୍ବାଣୁ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-7",
+  "subject": "Biology",
+  "en": {
+   "question": "Which type of tree is dominant in temperate forests?",
+   "options": [
+    "shrubs",
+    "vines",
+    "deciduous",
+    "fungus"
+   ]
+  },
+  "or": {
+   "question": "ନାତିଶୀତୋଷ୍ଣ ବନରେ କେଉଁ ପ୍ରକାରର ଗଛ ପ୍ରଧାନ?",
+   "options": [
+    "ଝାଡ଼",
+    "ଲତା",
+    "ପତ୍ରଝଡ଼ା",
+    "କବକ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-8",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What kind of viscosity is found in long-chain hydrocarbons?",
+   "options": [
+    "highly viscous",
+    "low viscosity",
+    "intense viscosity",
+    "increased viscosity"
+   ]
+  },
+  "or": {
+   "question": "ଦୀର୍ଘ ଶୃଙ୍ଖଳ ହାଇଡ୍ରୋକାର୍ବନରେ କେଉଁ ପ୍ରକାରର ସାନ୍ଦ୍ରତା ଦେଖାଯାଏ?",
+   "options": [
+    "ଅତ୍ୟଧିକ ସାନ୍ଦ୍ର",
+    "କମ୍ ସାନ୍ଦ୍ରତା",
+    "ତୀବ୍ର ସାନ୍ଦ୍ରତା",
+    "ବୃଦ୍ଧିପ୍ରାପ୍ତ ସାନ୍ଦ୍ରତା"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-9",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Ionic compounds have strong electrostatic attractions between oppositely charged ions in this?",
+   "options": [
+    "regular array",
+    "incorrect array",
+    "normal array",
+    "occasional array"
+   ]
+  },
+  "or": {
+   "question": "ଆୟନିକ୍ ଯୌଗିକଗୁଡ଼ିକରେ ବିପରୀତ ଚାର୍ଜ ବିଶିଷ୍ଟ ଆୟନଗୁଡ଼ିକ ମଧ୍ୟରେ ପ୍ରବଳ ବିଦ୍ୟୁତ୍-ସ୍ଥିତିକ ଆକର୍ଷଣ ରହିଥାଏ? ଏହା କେଉଁଠାରେ?",
+   "options": [
+    "ନିୟମିତ ବ୍ୟବସ୍ଥା",
+    "ଅଶୁଦ୍ଧ ବ୍ୟବସ୍ଥା",
+    "ସାଧାରଣ ବ୍ୟବସ୍ଥା",
+    "କଦାଚିତ୍ ବ୍ୟବସ୍ଥା"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-10",
+  "subject": "Biology",
+  "en": {
+   "question": "About how tall can mid-ocean ridges be?",
+   "options": [
+    "2 inches",
+    "about 2 feet",
+    "about 2 meters",
+    "about 2 km"
+   ]
+  },
+  "or": {
+   "question": "ମଧ୍ୟ-ମହାସାଗରୀୟ ପର୍ବତଶ୍ରେଣୀଗୁଡ଼ିକ ପ୍ରାୟ କେତେ ଉଚ୍ଚ ହୋଇପାରେ?",
+   "options": [
+    "2 ଇଞ୍ଚ",
+    "ପ୍ରାୟ 2 ଫୁଟ",
+    "ପ୍ରାୟ 2 ମିଟର",
+    "ପ୍ରାୟ 2 କିମି"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-11",
+  "subject": "Biology",
+  "en": {
+   "question": "What are by far the most common type of invertebrate?",
+   "options": [
+    "insects",
+    "spiders",
+    "crustaceans",
+    "corals"
+   ]
+  },
+  "or": {
+   "question": "ସର୍ବାଧିକ ସାଧାରଣ ଅମେରୁଦଣ୍ଡୀ ପ୍ରାଣୀ କେଉଁଟି?",
+   "options": [
+    "ପୋକ",
+    "ମକଡ଼ା",
+    "କଙ୍କଡ଼ା ଜାତୀୟ",
+    "ପ୍ରବାଳ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-12",
+  "subject": "Biology",
+  "en": {
+   "question": "What do waves deposit to form sandbars and barrier islands?",
+   "options": [
+    "sediments",
+    "organisms",
+    "magma",
+    "glaciers"
+   ]
+  },
+  "or": {
+   "question": "ତରଙ୍ଗଗୁଡ଼ିକ ବାଲିଚର ଏବଂ ପ୍ରତିବନ୍ଧକ ଦ୍ୱୀପ ଗଠନ କରିବା ପାଇଁ କ'ଣ ଜମା କରନ୍ତି?",
+   "options": [
+    "ଅବକ୍ଷେପ",
+    "ଜୀବମାନେ",
+    "ମ୍ୟାଗ୍ମା",
+    "ହିମବାହ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-13",
+  "subject": "Biology",
+  "en": {
+   "question": "Penis, testes, and epididymis are organs in what system?",
+   "options": [
+    "female reproductive system​",
+    "male reproductive system",
+    "virus reproductive system​",
+    "plant reproductive system​"
+   ]
+  },
+  "or": {
+   "question": "ପେନିସ୍, ଟେଷ୍ଟିସ୍ ଏବଂ ଏପିଡିଡିମିସ୍ କେଉଁ ତନ୍ତ୍ରର ଅଙ୍ଗ ଅଟେ?",
+   "options": [
+    "ମହିଳା ପ୍ରଜନନ ତନ୍ତ୍ର​",
+    "ପୁରୁଷ ପ୍ରଜନନ ତନ୍ତ୍ର",
+    "ଭୂତାଣୁ ପ୍ରଜନନ ତନ୍ତ୍ର​",
+    "ଉଦ୍ଭିଦ ପ୍ରଜନନ ତନ୍ତ୍ର​"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-14",
+  "subject": "Biology",
+  "en": {
+   "question": "Only about one percent of plants have lost what ability, turning them into consumers and even predators, instead of producers?",
+   "options": [
+    "flowering",
+    "growth",
+    "rooting",
+    "photosynthesis"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରାୟ ଏକ ପ୍ରତିଶତ ଉଦ୍ଭିଦ କେଉଁ କ୍ଷମତା ହରାଇଛନ୍ତି, ଯାହା ସେମାନଙ୍କୁ ଉତ୍ପାଦକ ପରିବର୍ତ୍ତେ ଖାଦ୍ୟ ଗ୍ରହଣକାରୀ ଏବଂ ପରଭକ୍ଷୀରେ ପରିଣତ କରିଛି?",
+   "options": [
+    "ଫୁଲ ଫୁଟିବା",
+    "ବୃଦ୍ଧି",
+    "ମୂଳ ଗଜାଇବା",
+    "ଆଲୋକ ସଂଶ୍ଳେଷଣ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-15",
+  "subject": "Physics",
+  "en": {
+   "question": "How does a neon light produce visible light?",
+   "options": [
+    "mitosis",
+    "radiation",
+    "electroluminescence",
+    "luminescence"
+   ]
+  },
+  "or": {
+   "question": "ନିଅନ ଆଲୁଅ କିପରି ଦୃଶ୍ୟମାନ ଆଲୋକ ଉତ୍ପାଦନ କରେ?",
+   "options": [
+    "ମାଇଟୋସିସ୍",
+    "ବିକିରଣ",
+    "ଇଲେକ୍ଟ୍ରୋଲୁମିନେସେନ୍ସ",
+    "ଲୁମିନେସେନ୍ସ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-16",
+  "subject": "Biology",
+  "en": {
+   "question": "The bird ancestor that lived in trees developed what feature commonly associated with birds?",
+   "options": [
+    "wings",
+    "beaks",
+    "tails",
+    "webbed feet"
+   ]
+  },
+  "or": {
+   "question": "ଗଛରେ ବାସ କରୁଥିବା ପକ୍ଷୀଙ୍କ ପୂର୍ବଜ କେଉଁ ବୈଶିଷ୍ଟ୍ୟ ବିକଶିତ କରିଥିଲେ ଯାହା ସାଧାରଣତଃ ପକ୍ଷୀଙ୍କ ସହିତ ଜଡ଼ିତ?",
+   "options": [
+    "ଡେଣା",
+    "ଥଣ୍ଟ",
+    "ଲାଞ୍ଜ",
+    "ଜାଲିଆ ଗୋଡ଼"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-17",
+  "subject": "Biology",
+  "en": {
+   "question": "What do most living things use to make atp from glucose?",
+   "options": [
+    "oxygen",
+    "carbon",
+    "enzymes",
+    "nitrogen"
+   ]
+  },
+  "or": {
+   "question": "ଅଧିକାଂଶ ଜୀବ ଗ୍ଲୁକୋଜ୍‌ରୁ ATP ପ୍ରସ୍ତୁତ କରିବା ପାଇଁ କ'ଣ ବ୍ୟବହାର କରନ୍ତି?",
+   "options": [
+    "ଅମ୍ଳଜାନ",
+    "କାର୍ବନ",
+    "ଏନଜାଇମ୍",
+    "ନାଇଟ୍ରୋଜେନ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-18",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What are the two most common silicates?",
+   "options": [
+    "Micas\t and feldspar",
+    "Micas\t and quartz",
+    "feldspar and quartz",
+    "Olivine and quartz"
+   ]
+  },
+  "or": {
+   "question": "ସବୁଠାରୁ ସାଧାରଣ ଦୁଇଟି ସିଲିକେଟ୍ କ'ଣ?",
+   "options": [
+    "ମାଇକା ଏବଂ ଫେଲ୍ଡସ୍ପାର",
+    "ମାଇକା ଏବଂ କ୍ୱାର୍ଟଜ୍",
+    "ଫେଲ୍ଡସ୍ପାର ଏବଂ କ୍ୱାର୍ଟଜ୍",
+    "ଅଲିଭାଇନ୍ ଏବଂ କ୍ୱାର୍ଟଜ୍"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-19",
+  "subject": "Physics",
+  "en": {
+   "question": "What term means the amount of water vapor in the air?",
+   "options": [
+    "temperature",
+    "ambient",
+    "pressure",
+    "humidity"
+   ]
+  },
+  "or": {
+   "question": "ବାୟୁରେ ଥିବା ଜଳୀୟ ବାଷ୍ପର ପରିମାଣକୁ କେଉଁ ଶବ୍ଦ ଦ୍ୱାରା ସୂଚିତ କରାଯାଏ?",
+   "options": [
+    "ତାପମାତ୍ରା",
+    "ପରିବେଶ",
+    "ଚାପ",
+    "ଆର୍ଦ୍ରତା"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-20",
+  "subject": "Biology",
+  "en": {
+   "question": "Paracrine signals move by what method through the extracellular matrix?",
+   "options": [
+    "deposition",
+    "diffusion",
+    "transfusion",
+    "osmosis"
+   ]
+  },
+  "or": {
+   "question": "ପାରାକ୍ରାଇନ୍ ସଙ୍କେତଗୁଡ଼ିକ କେଉଁ ପଦ୍ଧତି ମାଧ୍ୟମରେ ଏକ୍ସଟ୍ରାସେଲୁଲାର୍ ମ୍ୟାଟ୍ରିକ୍ସ ଦେଇ ଗତି କରନ୍ତି?",
+   "options": [
+    "ଡିପୋଜିସନ୍",
+    "ଡିଫ୍ୟୁଜନ୍",
+    "ଟ୍ରାନ୍ସଫ୍ୟୁଜନ୍",
+    "ଅସମୋସିସ୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-21",
+  "subject": "Biology",
+  "en": {
+   "question": "Presence of a cell wall, large central vacuole, and organelles called plastids distinguish what type of cell?",
+   "options": [
+    "plant",
+    "reproductive",
+    "heterotroph",
+    "animal"
+   ]
+  },
+  "or": {
+   "question": "କୋଷ ଭିତ୍ତି, ବୃହତ୍ କେନ୍ଦ୍ରୀୟ ରସଧାନୀ ଏବଂ ପ୍ଲାଷ୍ଟିଡ୍ ନାମକ ଅଙ୍ଗିକା ଉପସ୍ଥିତି କେଉଁ ପ୍ରକାରର କୋଷକୁ ପୃଥକ କରେ?",
+   "options": [
+    "ଉଦ୍ଭିଦ",
+    "ପ୍ରଜନନ",
+    "ପରପୋଷୀ",
+    "ପ୍ରାଣୀ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-22",
+  "subject": "Biology",
+  "en": {
+   "question": "What happens when mammals raise their hair with tiny muscles in the skin?",
+   "options": [
+    "bruising",
+    "balding",
+    "goosebumps",
+    "bleeding"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ ସ୍ତନପାୟୀ ପ୍ରାଣୀମାନେ ଚର୍ମରେ ଥିବା କ୍ଷୁଦ୍ର ମାଂସପେଶୀ ସାହାଯ୍ୟରେ ନିଜର ଲୋମ ଖାଡ଼ା କରନ୍ତି, ସେତେବେଳେ କ'ଣ ହୁଏ?",
+   "options": [
+    "କ୍ଷତ",
+    "ଟାଙ୍କପଣିଆ",
+    "ଲୋମକୂପ",
+    "ରକ୍ତସ୍ରାବ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-23",
+  "subject": "Biology",
+  "en": {
+   "question": "What are people with osteoporosis at increased risk of?",
+   "options": [
+    "epilepsy",
+    "growth spurt",
+    "bone fractures",
+    "senility"
+   ]
+  },
+  "or": {
+   "question": "ଅସ୍ଥିଭଙ୍ଗା ରୋଗରେ ପୀଡ଼ିତ ବ୍ୟକ୍ତିମାନେ କେଉଁ ବିପଦରେ ଅଧିକ ଥାଆନ୍ତି?",
+   "options": [
+    "ମୂର୍ଚ୍ଛା ରୋଗ",
+    "ଦ୍ରୁତ ବୃଦ୍ଧି",
+    "ହାଡ଼ ଭାଙ୍ଗିଯିବା",
+    "ବାର୍ଦ୍ଧକ୍ୟ ଜନିତ ମାନସିକ ଦୁର୍ବଳତା"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-24",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Where is energy stored in a chemical substance?",
+   "options": [
+    "on the surface",
+    "between atoms",
+    "in molecules",
+    "inside atoms"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ରାସାୟନିକ ପଦାର୍ଥରେ ଶକ୍ତି କେଉଁଠାରେ ସଞ୍ଚିତ ହୋଇଥାଏ?",
+   "options": [
+    "ପୃଷ୍ଠଭାଗରେ",
+    "ପରମାଣୁ ମଧ୍ୟରେ",
+    "ଅଣୁ ମଧ୍ୟରେ",
+    "ପରମାଣୁ ଭିତରେ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-25",
+  "subject": "Biology",
+  "en": {
+   "question": "By the year 2050, 25 percent of the population of the united states will be 60 years of age or older. the cdc estimates that 80 percent of those 60 years and older have one or more chronic disease associated with deficiencies of this?",
+   "options": [
+    "respiratory system",
+    "cardiovascular system",
+    "immune system",
+    "blood vessels"
+   ]
+  },
+  "or": {
+   "question": "୨୦୫୦ ମସିହା ସୁଦ୍ଧା, ଆମେରିକା ଯୁକ୍ତରାଷ୍ଟ୍ରର ଜନସଂଖ୍ୟାର ୨୫ ପ୍ରତିଶତ ୬୦ ବର୍ଷ ବା ତା'ଠାରୁ ଅଧିକ ବୟସ୍କ ହେବେ । CDC ଆକଳନ କରୁଛି ଯେ ୬୦ ବର୍ଷ ଏବଂ ତା'ଠାରୁ ଅଧିକ ବୟସ୍କଙ୍କ ମଧ୍ୟରୁ ୮୦ ପ୍ରତିଶତଙ୍କର ଏହି କେଉଁ ତ୍ରୁଟି ସହିତ ଜଡ଼ିତ ଗୋଟିଏ କିମ୍ବା ଅଧିକ ଦୀର୍ଘମିଆଦୀ ରୋଗ ଅଛି?",
+   "options": [
+    "ଶ୍ୱାସନଳୀ ତନ୍ତ୍ର",
+    "ହୃଦଯନ୍ତ୍ର ସଂବହନ ତନ୍ତ୍ର",
+    "ରୋଗ ପ୍ରତିରୋଧକ ଶକ୍ତି ତନ୍ତ୍ର (immune system)",
+    "ରକ୍ତନାଳୀ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-26",
+  "subject": "Biology",
+  "en": {
+   "question": "Upon death of an organism, during composition, what returns to the soil as ammonium ions?",
+   "options": [
+    "hydrogen",
+    "nitrogen",
+    "calcium",
+    "potasium"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ଜୀବର ମୃତ୍ୟୁ ପରେ, ବିଘଟନ ସମୟରେ କେଉଁଟି ଆମୋନିୟମ୍ ଆୟନ ଭାବରେ ମୃତ୍ତିକାକୁ ଫେରିଥାଏ?",
+   "options": [
+    "ହାଇଡ୍ରୋଜେନ",
+    "ନାଇଟ୍ରୋଜେନ",
+    "କ୍ୟାଲସିୟମ",
+    "ପୋଟାସିୟମ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-27",
+  "subject": "Biology",
+  "en": {
+   "question": "Most insects reproduce quickly and through what type of reproduction?",
+   "options": [
+    "sexual reproduction",
+    "spores",
+    "photosynthesis",
+    "asexual reproduction"
+   ]
+  },
+  "or": {
+   "question": "ଅଧିକାଂଶ ପୋକ ଦ୍ରୁତ ଗତିରେ ଏବଂ କେଉଁ ପ୍ରକାରର ପ୍ରଜନନ ମାଧ୍ୟମରେ ବଂଶବୃଦ୍ଧି କରନ୍ତି?",
+   "options": [
+    "ଯୌନ ପ୍ରଜନନ",
+    "ରେଣୁ",
+    "ଆଲୋକ ସଂଶ୍ଳେଷଣ",
+    "ଅଯୌନ ପ୍ରଜନନ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-28",
+  "subject": "Biology",
+  "en": {
+   "question": "Digestion of proteins begins with acids in what organ?",
+   "options": [
+    "colon",
+    "brain",
+    "liver",
+    "stomach"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରୋଟିନର ହଜମ କେଉଁ ଅଙ୍ଗରେ ଅମ୍ଳ ସହିତ ଆରମ୍ଭ ହୁଏ?",
+   "options": [
+    "ବୃହଦନ୍ତ୍ର",
+    "ମସ୍ତିଷ୍କ",
+    "ଯକୃତ",
+    "ପାକସ୍ଥଳୀ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-29",
+  "subject": "Biology",
+  "en": {
+   "question": "Many species of rotifers exhibit haplodiploidy, which is a method of what?",
+   "options": [
+    "respiration",
+    "digestion",
+    "circulation",
+    "gender determination"
+   ]
+  },
+  "or": {
+   "question": "ଅନେକ ପ୍ରଜାତିର ରୋଟିଫର ହାପ୍ଲୋଡିପ୍ଲଏଡି (haplodiploidy) ପ୍ରଦର୍ଶନ କରନ୍ତି, ଯାହା କିସର ଏକ ପଦ୍ଧତି?",
+   "options": [
+    "ଶ୍ୱସନ",
+    "ପାଚନ",
+    "ସଞ୍ଚାଳନ",
+    "ଲିଙ୍ଗ ନିର୍ଦ୍ଧାରଣ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-30",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What is the most abundant metal of the earth's crust?",
+   "options": [
+    "calcium",
+    "aluminum",
+    "magnetite",
+    "copper"
+   ]
+  },
+  "or": {
+   "question": "ପୃଥିବୀର ଭୂତ୍ୱକରେ ସର୍ବାଧିକ ପ୍ରଚୁର ଧାତୁ କେଉଁଟି?",
+   "options": [
+    "କ୍ୟାଲସିୟମ୍",
+    "ଆଲୁମିନିୟମ୍",
+    "ମ୍ୟାଗ୍ନେଟାଇଟ୍",
+    "ତାମ୍ବା"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-31",
+  "subject": "Physics",
+  "en": {
+   "question": "What is the term for the total kinetic energy of moving particles of matter?",
+   "options": [
+    "mechanical energy",
+    "Newton's energy",
+    "heavy energy",
+    "thermal energy"
+   ]
+  },
+  "or": {
+   "question": "ଗତିଶୀଳ କଣିକାଗୁଡ଼ିକର ମୋଟ ଗତିଜ ଶକ୍ତି ପାଇଁ କେଉଁ ଶବ୍ଦ ବ୍ୟବହାର କରାଯାଏ?",
+   "options": [
+    "ଯାନ୍ତ୍ରିକ ଶକ୍ତି",
+    "ନିଉଟନଙ୍କ ଶକ୍ତି",
+    "ଭାରୀ ଶକ୍ତି",
+    "ତାପଜ ଶକ୍ତି"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-32",
+  "subject": "Biology",
+  "en": {
+   "question": "What part of the eye allows light to enter?",
+   "options": [
+    "eyelid",
+    "retina",
+    "iris",
+    "pupil"
+   ]
+  },
+  "or": {
+   "question": "ଆଖିର କେଉଁ ଅଂଶ ଆଲୋକକୁ ପ୍ରବେଶ କରିବାକୁ ଦିଏ?",
+   "options": [
+    "ପଲକ",
+    "ରେଟିନା",
+    "ଆଇରିସ୍",
+    "ପ୍ୟୁପିଲ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-33",
+  "subject": "Biology",
+  "en": {
+   "question": "The body cannot sustain for very long the bursts of energy mediated by epinephrine and norepinephrine, hormones associated with what stress response?",
+   "options": [
+    "sink-or-swim",
+    "fight-or-flight",
+    "fainting",
+    "do-or-die"
+   ]
+  },
+  "or": {
+   "question": "ଶରୀର ଏପିନେଫ୍ରିନ୍ ଏବଂ ନୋରେପିନେଫ୍ରିନ୍ ଦ୍ୱାରା ମଧ୍ୟସ୍ଥ ହୋଇଥିବା ଶକ୍ତିର ବିସ୍ଫୋରଣକୁ ଅଧିକ ସମୟ ପର୍ଯ୍ୟନ୍ତ ବଜାୟ ରଖିପାରେ ନାହିଁ; ଏହି ହରମୋନ୍ ଗୁଡ଼ିକ କେଉଁ ଚାପ ପ୍ରତିକ୍ରିୟା ସହିତ ଜଡ଼ିତ?",
+   "options": [
+    "sink-or-swim",
+    "fight-or-flight",
+    "fainting",
+    "do-or-die"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-34",
+  "subject": "Biology",
+  "en": {
+   "question": "What system enters the brain stem and influences activity in the cerebellum, spinal cord, and cerebral cortex?",
+   "options": [
+    "vasculature system",
+    "vestibular system",
+    "lipids system",
+    "ventrical system"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ପ୍ରଣାଳୀ ମସ୍ତିଷ୍କ କାଣ୍ଡରେ ପ୍ରବେଶ କରି ସେରିବେଲମ୍, ମେରୁଦଣ୍ଡ ଏବଂ ମସ୍ତିଷ୍କ କର୍ଟେକ୍ସର କାର୍ଯ୍ୟକଳାପକୁ ପ୍ରଭାବିତ କରେ?",
+   "options": [
+    "ରକ୍ତନାଳୀ ପ୍ରଣାଳୀ",
+    "ଭେଷ୍ଟିବୁଲାର୍ ପ୍ରଣାଳୀ",
+    "ଲିପିଡ୍ ପ୍ରଣାଳୀ",
+    "ଭେଣ୍ଟ୍ରିକୁଲାର୍ ପ୍ରଣାଳୀ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-35",
+  "subject": "Biology",
+  "en": {
+   "question": "In what type of animals may a body cavity be present or absent?",
+   "options": [
+    "nonvascular",
+    "vertebrate",
+    "triploblastic",
+    "bicellular"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ପ୍ରକାରର ପ୍ରାଣୀଙ୍କ ଶରୀରରେ ଗହ୍ୱର ଥାଇପାରେ କିମ୍ବା ନଥାଇପାରେ?",
+   "options": [
+    "nonvascular",
+    "vertebrate",
+    "triploblastic",
+    "bicellular"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-36",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Chemical reactions involve a transfer of heat energy. measured in what?",
+   "options": [
+    "amps",
+    "thermals",
+    "joules",
+    "amperes"
+   ]
+  },
+  "or": {
+   "question": "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟାରେ ତାପ ଶକ୍ତିର ସ୍ଥାନାନ୍ତର ହୋଇଥାଏ, ଯାହା କେଉଁ ଏକକରେ ମପାଯାଏ?",
+   "options": [
+    "amps",
+    "thermals",
+    "joules",
+    "amperes"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-37",
+  "subject": "Biology",
+  "en": {
+   "question": "Trees and shrubs are example of what type of plant?",
+   "options": [
+    "biennial",
+    "grasses",
+    "annuals",
+    "perennials"
+   ]
+  },
+  "or": {
+   "question": "ଗଛ ଏବଂ ଝାଡ଼ କେଉଁ ପ୍ରକାରର ଉଦ୍ଭିଦର ଉଦାହରଣ?",
+   "options": [
+    "ଦ୍ୱିବାର୍ଷିକ",
+    "ଘାସ",
+    "ବାର୍ଷିକ",
+    "ବହୁବାର୍ଷିକ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-38",
+  "subject": "Biology",
+  "en": {
+   "question": "The products of what process are needed for cellular respiration, and vice versa?",
+   "options": [
+    "spermatogenesis",
+    "photosynthesis",
+    "digestion",
+    "circulation"
+   ]
+  },
+  "or": {
+   "question": "କୋଷୀୟ ଶ୍ୱସନ ପାଇଁ କେଉଁ ପ୍ରକ୍ରିୟାର ଉତ୍ପାଦଗୁଡ଼ିକ ଆବଶ୍ୟକ ଏବଂ ବିପରୀତକ୍ରମେ?",
+   "options": [
+    "ସ୍ପର୍ମାଟୋଜେନେସିସ୍",
+    "ଆଲୋକ ସଂଶ୍ଳେଷଣ",
+    "ପାଚନ",
+    "ପରିସଞ୍ଚରଣ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-39",
+  "subject": "Biology",
+  "en": {
+   "question": "Most fungi get organic compounds from what?",
+   "options": [
+    "dead organisms",
+    "living organisms",
+    "carnivorous organisms",
+    "inorganic material"
+   ]
+  },
+  "or": {
+   "question": "ଅଧିକାଂଶ କବକ ଜୈବିକ ଯୌଗିକଗୁଡ଼ିକ କେଉଁଥିରୁ ପାଇଥାନ୍ତି?",
+   "options": [
+    "ମୃତ ଜୀବ",
+    "ଜୀବନ୍ତ ଜୀବ",
+    "ମାଂସାଶୀ ଜୀବ",
+    "ଅଜୈବିକ ପଦାର୍ଥ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-40",
+  "subject": "Physics",
+  "en": {
+   "question": "How do very massive stars end their lives?",
+   "options": [
+    "become super novas",
+    "become red supergiants",
+    "explode",
+    "consumed by black hole"
+   ]
+  },
+  "or": {
+   "question": "ଅତି ବୃହତ୍ ତାରାଗୁଡ଼ିକ ସେମାନଙ୍କ ଜୀବନ କିପରି ଶେଷ କରନ୍ତି?",
+   "options": [
+    "ସୁପରନୋଭାରେ ପରିଣତ ହୁଅନ୍ତି",
+    "ଲାଲ୍ ସୁପରଜିଆଣ୍ଟରେ ପରିଣତ ହୁଅନ୍ତି",
+    "ବିସ୍ଫୋରିତ ହୁଅନ୍ତି",
+    "କୃଷ୍ଣ ଗର୍ତ୍ତ ଦ୍ୱାରା ଗ୍ରାସ ହୁଅନ୍ତି"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-41",
+  "subject": "Biology",
+  "en": {
+   "question": "Pairs of nitrogenous bases are attached to each other by?",
+   "options": [
+    "ionic bonds",
+    "hydrogen bonds",
+    "potassium bonds",
+    "magnetism"
+   ]
+  },
+  "or": {
+   "question": "ନାଇଟ୍ରୋଜେନସ୍ ବେସ୍ ଯୋଡ଼ିଗୁଡ଼ିକ ପରସ୍ପର ସହିତ କେଉଁଥି ଦ୍ୱାରା ସଂଯୁକ୍ତ ହୋଇଥାଏ?",
+   "options": [
+    "ଆୟନିକ୍ ବନ୍ଧ",
+    "ହାଇଡ୍ରୋଜେନ୍ ବନ୍ଧ",
+    "ପୋଟାସିୟମ୍ ବନ୍ଧ",
+    "ଚୁମ୍ବକତ୍ୱ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-42",
+  "subject": "Biology",
+  "en": {
+   "question": "Rupture can cause fragments of what to travel via the bloodstream and become lodged in other arteries?",
+   "options": [
+    "red blood cells",
+    "enamel",
+    "white blood cells",
+    "plaque"
+   ]
+  },
+  "or": {
+   "question": "ରକ୍ତନାଳୀ ଫାଟିଗଲେ କେଉଁ ଜିନିଷର ଟୁକୁଡ଼ା ରକ୍ତପ୍ରବାହ ମାଧ୍ୟମରେ ଯାଇ ଅନ୍ୟ ଧମନୀରେ ଅଟକିଯାଇପାରେ?",
+   "options": [
+    "ଲୋହିତ ରକ୍ତ କଣିକା",
+    "ଏନାମେଲ",
+    "ଶ୍ୱେତ ରକ୍ତ କଣିକା",
+    "ପ୍ଲାକ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-43",
+  "subject": "Chemistry",
+  "en": {
+   "question": "The strength of a base depends on the concentration of _______ it produces when dissolved in water?",
+   "options": [
+    "calcium ions",
+    "monoxide ions",
+    "combustion ions",
+    "hydroxide ions"
+   ]
+  },
+  "or": {
+   "question": "ଜଳରେ ଦ୍ରବୀଭୂତ ହେଲେ ଏକ କ୍ଷାରର ଶକ୍ତି ଏହା ଦ୍ୱାରା ଉତ୍ପାଦିତ _______ ର ସାନ୍ଦ୍ରତା ଉପରେ ନିର୍ଭର କରେ?",
+   "options": [
+    "କ୍ୟାଲସିୟମ୍ ଆୟନ",
+    "ମନୋକ୍ସାଇଡ୍ ଆୟନ",
+    "ଦହନ ଆୟନ",
+    "ହାଇଡ୍ରୋକ୍ସାଇଡ୍ ଆୟନ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-44",
+  "subject": "Physics",
+  "en": {
+   "question": "The overall voltage of the battery is therefore the sum of ________ of the individual cells.",
+   "options": [
+    "currents",
+    "voltages",
+    "resistances",
+    "weights"
+   ]
+  },
+  "or": {
+   "question": "ତେଣୁ ବ୍ୟାଟେରಿಯ ମୋଟ ଭୋଲ୍ଟେଜ୍ ହେଉଛି ପୃଥକ ସେଲ୍‌ଗୁଡ଼ିକର ________ ର ଯୋଗଫଳ।",
+   "options": [
+    "currents",
+    "voltages",
+    "resistances",
+    "weights"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-45",
+  "subject": "Biology",
+  "en": {
+   "question": "Organisms that live deep in the ocean must be able to withstand what?",
+   "options": [
+    "extreme water pressure",
+    "tsunamis",
+    "the sun",
+    "significant water pressure"
+   ]
+  },
+  "or": {
+   "question": "ସମୁଦ୍ରର ଗଭୀରରେ ବାସ କରୁଥିବା ଜୀବମାନଙ୍କୁ କାହା ସହିତ ଖାପ ଖୁଆଇବାକୁ ପଡିଥାଏ?",
+   "options": [
+    "ଅତ୍ୟଧିକ ଜଳ ଚାପ",
+    "ସୁନାମି",
+    "ସୂର୍ଯ୍ୟ",
+    "ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଜଳ ଚାପ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-46",
+  "subject": "Biology",
+  "en": {
+   "question": "Which system are the brain and spinal cord apart of?",
+   "options": [
+    "cerebral cortex",
+    "limbic system",
+    "large nervous system",
+    "central nervous system"
+   ]
+  },
+  "or": {
+   "question": "ମସ୍ତିଷ୍କ ଏବଂ ମେରୁଦଣ୍ଡ କେଉଁ ତନ୍ତ୍ରର ଅଂଶ ଅଟନ୍ତି?",
+   "options": [
+    "ସେରିବ୍ରାଲ୍ କର୍ଟେକ୍ସ",
+    "ଲିମ୍ବିକ୍ ସିଷ୍ଟମ୍",
+    "ବୃହତ୍ ସ୍ନାୟୁ ତନ୍ତ୍ର",
+    "କେନ୍ଦ୍ରୀୟ ସ୍ନାୟୁ ତନ୍ତ୍ର"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-47",
+  "subject": "Biology",
+  "en": {
+   "question": "What are biochemical catalysts that speed up biochemical reactions?",
+   "options": [
+    "polymers",
+    "inhibitor",
+    "enzymes",
+    "metabolites"
+   ]
+  },
+  "or": {
+   "question": "ଜୈବ ରାସାୟନିକ ପ୍ରତିକ୍ରିୟାକୁ ତ୍ୱରାନ୍ୱିତ କରୁଥିବା ଜୈବ ରାସାୟନିକ ଉତ୍ପ୍ରେରକଗୁଡ଼ିକ କ'ଣ?",
+   "options": [
+    "ପଲିମର",
+    "ନିରୋଧକ",
+    "ଏନଜାଇମ୍",
+    "ମେଟାବୋଲାଇଟ୍"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-48",
+  "subject": "Biology",
+  "en": {
+   "question": "What process can cause harmful alleles to become fixed?",
+   "options": [
+    "mutation",
+    "natural selection",
+    "genetic drift",
+    "migration"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ପ୍ରକ୍ରିୟା କ୍ଷତିକାରକ ଆଲିଲ୍‌ଗୁଡ଼ିକୁ ସ୍ଥିରୀକୃତ (fixed) କରିପାରେ?",
+   "options": [
+    "mutation",
+    "natural selection",
+    "genetic drift",
+    "migration"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-49",
+  "subject": "Biology",
+  "en": {
+   "question": "What record shows that dinosaurs originated 200-250 million years ago?",
+   "options": [
+    "species record",
+    "biological record",
+    "ancient record",
+    "fossil record"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ରେକର୍ଡ ଦର୍ଶାଏ ଯେ ଡାଇନୋସରମାନେ ୨୦୦-୨୫୦ ନିୟୁତ ବର୍ଷ ପୂର୍ବେ ଉତ୍ପତ୍ତି ହୋଇଥିଲେ?",
+   "options": [
+    "ପ୍ରଜାତି ରେକର୍ଡ",
+    "ଜୈବିକ ରେକର୍ଡ",
+    "ପ୍ରାଚୀନ ରେକର୍ଡ",
+    "ଜୀବାଶ୍ମ ରେକର୍ଡ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-50",
+  "subject": "Physics",
+  "en": {
+   "question": "What instrument is used to make very sensitive mass measurements in a laboratory, usually in grams?",
+   "options": [
+    "analytical balance",
+    "thermometer",
+    "speedometer",
+    "scale"
+   ]
+  },
+  "or": {
+   "question": "ଲ୍ୟାବୋରେଟରୀରେ ସାଧାରଣତଃ ଗ୍ରାମରେ ଅତ୍ୟନ୍ତ ସମ୍ବେଦନଶୀଳ ଭର ମାପ କରିବା ପାଇଁ କେଉଁ ଯନ୍ତ୍ର ବ୍ୟବହାର କରାଯାଏ?",
+   "options": [
+    "ବିଶ୍ଳେଷଣାତ୍ମକ ତୁଲା (analytical balance)",
+    "ଥର୍ମୋମିଟର",
+    "ସ୍ପିଡୋମିଟର",
+    "ସ୍କେଲ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-51",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the purpose of bright colors on a flower's petals?",
+   "options": [
+    "to attract a mate",
+    "to attract pollinators",
+    "to absorb light",
+    "to distract predators"
+   ]
+  },
+  "or": {
+   "question": "ଗୋଟିଏ ଫୁଲର ପାଖୁଡ଼ାରେ ଉଜ୍ଜ୍ୱଳ ରଙ୍ଗ ଥିବାର ଉଦ୍ଦେଶ୍ୟ କ'ଣ?",
+   "options": [
+    "ଏକ ସାଥୀଙ୍କୁ ଆକର୍ଷିତ କରିବା ପାଇଁ",
+    "ପରାଗଣକାରୀଙ୍କୁ ଆକର୍ଷିତ କରିବା ପାଇଁ",
+    "ଆଲୋକ ଶୋଷଣ କରିବା ପାଇଁ",
+    "ଶିକାରୀଙ୍କୁ ବିଚଳିତ କରିବା ପାଇଁ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-52",
+  "subject": "Biology",
+  "en": {
+   "question": "Collateral ganglia controls organs in which cavity in the body?",
+   "options": [
+    "cardiac",
+    "cranial",
+    "abdominal",
+    "pelvic"
+   ]
+  },
+  "or": {
+   "question": "ସହାୟକ ଗ୍ୟାଙ୍ଗଲିଆ ଶରୀରର କେଉଁ ଗହ୍ୱରରେ ଥିବା ଅଙ୍ଗଗୁଡ଼ିକୁ ନିୟନ୍ତ୍ରଣ କରେ?",
+   "options": [
+    "ହୃତ୍‌ପିଣ୍ଡ",
+    "କରୋଟି",
+    "ଉଦର",
+    "ଶ୍ରୋଣୀ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-53",
+  "subject": "Biology",
+  "en": {
+   "question": "A bee will sometimes do a dance to tell other bees in the hive where to find what?",
+   "options": [
+    "food",
+    "water",
+    "honey",
+    "enemies"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ମାଛି କେତେବେଳେ କେତେବେଳେ ଅନ୍ୟ ମାଛିମାନଙ୍କୁ ମହୁଚକରେ କେଉଁଠାରେ କ'ଣ ପାଇପାରିବେ ତାହା କହିବା ପାଇଁ ନାଚନ୍ତି?",
+   "options": [
+    "ଖାଦ୍ୟ",
+    "ପାଣି",
+    "ମହୁ",
+    "ଶତ୍ରୁ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-54",
+  "subject": "Biology",
+  "en": {
+   "question": "The lens focuses light on the retina , which covers the back of the inside of the eye. the retina has light-sensing photoreceptor cells called?",
+   "options": [
+    "rods and cones",
+    "holes and cones",
+    "tubes and rods",
+    "cones and tubes"
+   ]
+  },
+  "or": {
+   "question": "ଲେନ୍ସ ଆଲୋକୁ ରେଟିନା ଉପରେ କେନ୍ଦ୍ରୀଭୂତ କରେ, ଯାହା ଆଖିର ଭିତର ପଛଭାଗକୁ ଆଚ୍ଛାଦିତ କରିଥାଏ । ରେଟିନାରେ ଆଲୋକ-ସମ୍ବେଦନଶୀଳ ଫୋଟୋରିସେପ୍ଟର କୋଷଗୁଡ଼ିକୁ କୁହାଯାଏ?",
+   "options": [
+    "rods and cones",
+    "holes and cones",
+    "tubes and rods",
+    "cones and tubes"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-55",
+  "subject": "Biology",
+  "en": {
+   "question": "Temperature, water, soil, and air are examples of nonliving factors of an ecosystem, also termed what?",
+   "options": [
+    "nucleic factors",
+    "conditional factors",
+    "diverse factors",
+    "abiotic factors"
+   ]
+  },
+  "or": {
+   "question": "ତାପମାତ୍ରା, ଜଳ, ମୃତ୍ତିକା ଏବଂ ବାୟୁ ହେଉଛି ଏକ ପରିସଂସ୍ଥାର ଅଜୀବ କାରକଗୁଡ଼ିକର ଉଦାହରଣ, ଯାହାକୁ ଆଉ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "nucleic factors",
+    "conditional factors",
+    "diverse factors",
+    "abiotic factors"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-56",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Ibuprofen and albuterol are examples of drugs whose _________ have different effects.",
+   "options": [
+    "analogous",
+    "misnomers",
+    "nanoparticles",
+    "enantiomers"
+   ]
+  },
+  "or": {
+   "question": "Ibuprofen ଏବଂ albuterol ହେଉଛି ସେହିପରି ଔଷଧର ଉଦାହରଣ ଯାହାର _________ ଭିନ୍ନ ଭିନ୍ନ ପ୍ରଭାବ ପକାଇଥାଏ।",
+   "options": [
+    "analogous",
+    "misnomers",
+    "nanoparticles",
+    "enantiomers"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-57",
+  "subject": "Physics",
+  "en": {
+   "question": "Although magma once filled our moon's craters, what is thought to have ended there over a billion years ago?",
+   "options": [
+    "oceanic activity",
+    "deserts activity",
+    "mineral activity",
+    "volcanic activity"
+   ]
+  },
+  "or": {
+   "question": "ଯଦିଓ ମ୍ୟାଗ୍ମା ଏକସମୟରେ ଆମର ଚନ୍ଦ୍ରର ଗର୍ତ୍ତଗୁଡ଼ିକୁ ପୂରଣ କରିଥିଲା, ତେବେ କେଉଁଟି ଏକ ବିଲିୟନ ବର୍ଷ ପୂର୍ବେ ସେଠାରେ ଶେଷ ହୋଇଥିବା ବୋଲି ବିଶ୍ୱାସ କରାଯାଏ?",
+   "options": [
+    "ସାମୁଦ୍ରିକ କାର୍ଯ୍ୟକଳାପ",
+    "ମରୁଭୂମି କାର୍ଯ୍ୟକଳାପ",
+    "ଖନିଜ କାର୍ଯ୍ୟକଳାପ",
+    "ଅଗ୍ନିଗିରି କାର୍ଯ୍ୟକଳାପ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-58",
+  "subject": "Biology",
+  "en": {
+   "question": "Sensory nerves carry nerve impulses from sensory receptors to what system?",
+   "options": [
+    "IRCULATORY SYSTEM",
+    "ENDOCRINE SYSTEM",
+    "central nervous",
+    "MUSCULAR SYSTEM"
+   ]
+  },
+  "or": {
+   "question": "ସଂବେଦୀ ସ୍ନାୟୁଗୁଡ଼ିକ ସଂବେଦୀ ଗ୍ରାହକମାନଙ୍କଠାରୁ ସ୍ନାୟୁ ଆବେଗକୁ କେଉଁ ତନ୍ତ୍ରକୁ ବହନ କରନ୍ତି?",
+   "options": [
+    "ପରିସଞ୍ଚାଳନ ତନ୍ତ୍ର",
+    "ଅନ୍ତଃସ୍ରାବୀ ତନ୍ତ୍ର",
+    "କେନ୍ଦ୍ରୀୟ ସ୍ନାୟୁ",
+    "ମାଂସପେଶୀ ତନ୍ତ୍ର"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-59",
+  "subject": "Biology",
+  "en": {
+   "question": "Which kind of muscle regulates air flow in lungs?",
+   "options": [
+    "striated",
+    "alveoli",
+    "smooth",
+    "vascular"
+   ]
+  },
+  "or": {
+   "question": "ଫୁସଫୁସରେ ବାୟୁ ପ୍ରବାହକୁ ନିୟନ୍ତ୍ରଣ କରୁଥିବା ମାଂସପେଶୀ କେଉଁ ପ୍ରକାରର?",
+   "options": [
+    "striated",
+    "alveoli",
+    "smooth",
+    "vascular"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-60",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What type of bonds are formed by the side-to-side overlap of p orbitals?",
+   "options": [
+    "theta bonds",
+    "pi bonds",
+    "sigma bonds",
+    "omega bonds"
+   ]
+  },
+  "or": {
+   "question": "p ଅର୍ବିଟାଲ୍‌ଗୁଡ଼ିକର ପାର୍ଶ୍ୱ-ପାର୍ଶ୍ୱ ଅତିବ୍ୟାପନ ଦ୍ୱାରା କେଉଁ ପ୍ରକାରର ବନ୍ଧନ ଗଠିତ ହୁଏ?",
+   "options": [
+    "ଥେଟା ବନ୍ଧନ",
+    "ପାଇ ବନ୍ଧନ",
+    "ସିଗ୍ମା ବନ୍ଧନ",
+    "ଓମେଗା ବନ୍ଧନ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-61",
+  "subject": "Biology",
+  "en": {
+   "question": "On what day of the cycle does ovulation usually occur?",
+   "options": [
+    "17th",
+    "7th",
+    "14th",
+    "1st"
+   ]
+  },
+  "or": {
+   "question": "ଚକ୍ରର କେଉଁ ଦିନରେ ସାଧାରଣତଃ ଡିମ୍ବାଣୁ ମୁକ୍ତ ହୋଇଥାଏ?",
+   "options": [
+    "୧୭ତମ",
+    "୭ମ",
+    "୧୪ଶ",
+    "୧ମ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-62",
+  "subject": "Biology",
+  "en": {
+   "question": "The majority of animals belong to what category, characterized by the lack of a backbone?",
+   "options": [
+    "arthropod",
+    "nematode",
+    "invertebrate",
+    "vertebrate"
+   ]
+  },
+  "or": {
+   "question": "ଅଧିକାଂଶ ପ୍ରାଣୀ କେଉଁ ଶ୍ରେଣୀଭୁକ୍ତ, ଯାହା ମେରୁଦଣ୍ଡର ଅଭାବ ଦ୍ୱାରା ଚିହ୍ନିତ?",
+   "options": [
+    "ଆର୍ଥ୍ରୋପୋଡ୍",
+    "ନେମାଟୋଡ୍",
+    "ଅମେରୁଦଣ୍ଡୀ",
+    "ମେରୁଦଣ୍ଡୀ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-63",
+  "subject": "Biology",
+  "en": {
+   "question": "What is another name for the vertebral column?",
+   "options": [
+    "backbone",
+    "pillar",
+    "nerve column",
+    "brain stem"
+   ]
+  },
+  "or": {
+   "question": "ମେରୁଦଣ୍ଡର ଅନ୍ୟ ନାମ କ'ଣ?",
+   "options": [
+    "backbone",
+    "pillar",
+    "nerve column",
+    "brain stem"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-64",
+  "subject": "Chemistry",
+  "en": {
+   "question": "The temperature at which a substance melts is called its what point?",
+   "options": [
+    "change",
+    "boiling",
+    "melting",
+    "freezing"
+   ]
+  },
+  "or": {
+   "question": "ଯେଉଁ ତାପମାତ୍ରାରେ ଏକ ପଦାର୍ଥ ତରଳିଯାଏ, ତାହାକୁ ଏହାର କ'ଣ ବିନ୍ଦୁ କୁହାଯାଏ?",
+   "options": [
+    "ପରିବର୍ତ୍ତନ",
+    "ସିଦ୍ଧ",
+    "ଗଳନ",
+    "ହିମାୟନ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-65",
+  "subject": "Biology",
+  "en": {
+   "question": "Oogenesis, which is gametogenesis in females, begins with what type of ste cells?",
+   "options": [
+    "ovarian",
+    "digestive",
+    "secretion",
+    "uterian"
+   ]
+  },
+  "or": {
+   "question": "ଓଓଜେନେସିସ୍, ଯାହା ମହିଳାଙ୍କ କ୍ଷେତ୍ରରେ ଗ୍ୟାମେଟୋଜେନେସିସ୍ ଅଟେ, ଏହା କେଉଁ ପ୍ରକାରର ସ୍ଟେମ୍ ସେଲ୍‌ରୁ ଆରମ୍ଭ ହୁଏ?",
+   "options": [
+    "ovarian",
+    "digestive",
+    "secretion",
+    "uterian"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-66",
+  "subject": "Biology",
+  "en": {
+   "question": "Humans are among the most versatile of mammals with what type of diet?",
+   "options": [
+    "vegetarian",
+    "herbivore",
+    "carnivore",
+    "omnivore"
+   ]
+  },
+  "or": {
+   "question": "ମାନବମାନେ ସର୍ବାଧିକ ବହୁମୁଖୀ ସ୍ତନ୍ୟପାୟୀ ପ୍ରାଣୀ ଅଟନ୍ତି, ସେମାନଙ୍କର ଖାଦ୍ୟାଭ୍ୟାସ କେଉଁ ପ୍ରକାରର?",
+   "options": [
+    "ନିରାମିଷାଶୀ",
+    "ତୃଣଭୋଜୀ",
+    "ମାଂସଭୋଜୀ",
+    "ସର୍ବଭୋଜୀ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-68",
+  "subject": "Physics",
+  "en": {
+   "question": "Newton’s second law of what is more than a definition; it is a relationship among acceleration, force, and mass?",
+   "options": [
+    "gravity",
+    "motion",
+    "change",
+    "interference"
+   ]
+  },
+  "or": {
+   "question": "ନ୍ୟୁଟନଙ୍କର କେଉଁ ନିୟମଟି କେବଳ ଏକ ସଂଜ୍ଞା ନୁହେଁ, ବରଂ ତ୍ୱରଣ, ବଳ ଏବଂ ବସ୍ତୁତ୍ୱ ମଧ୍ୟରେ ଏକ ସମ୍ପର୍କ?",
+   "options": [
+    "ମାଧ୍ୟାକର୍ଷଣ",
+    "ଗତି",
+    "ପରିବର୍ତ୍ତନ",
+    "ବ୍ୟତିକରଣ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-69",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the physical transformation of an insect moving through stages of life?",
+   "options": [
+    "Transition",
+    "Growth and Development",
+    "parthenogenesis",
+    "metamorphosis"
+   ]
+  },
+  "or": {
+   "question": "ଜୀବନର ବିଭିନ୍ନ ସ୍ତର ଦେଇ ଗତି କରୁଥିବା ଏକ ପୋକର ଶାରୀରିକ ପରିବର୍ତ୍ତନ କଣ?",
+   "options": [
+    "Transition",
+    "Growth and Development",
+    "parthenogenesis",
+    "metamorphosis"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-70",
+  "subject": "Chemistry",
+  "en": {
+   "question": "When equal amounts of a strong acid such as hydrochloric acid are mixed with a strong base such as sodium hydroxide, the result is what kind of solution?",
+   "options": [
+    "a thermodynamic one",
+    "a lateral one",
+    "a economical one",
+    "a neutral one"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ ହାଇଡ୍ରୋକ୍ଲୋରିକ୍ ଏସିଡ୍ ପରି ଗୋଟିଏ ପ୍ରବଳ ଏସିଡ୍ ଏବଂ ସୋଡିୟମ୍ ହାଇଡ୍ରୋକ୍ସାଇଡ୍ ପରି ଗୋଟିଏ ପ୍ରବଳ କ୍ଷାରର ସମାନ ପରିମାଣ ମିଶ୍ରିତ ହୁଏ, ସେତେବେଳେ ଫଳାଫଳ କେଉଁ ପ୍ରକାରର ଦ୍ରବଣ ହୋଇଥାଏ?",
+   "options": [
+    "ଗୋଟିଏ ତାପଗତୀୟ ଦ୍ରବଣ",
+    "ଗୋଟିଏ ପାର୍ଶ୍ୱବର୍ତ୍ତୀ ଦ୍ରବଣ",
+    "ଗୋଟିଏ ଅର୍ଥନୈତିକ ଦ୍ରବଣ",
+    "ଗୋଟିଏ ଉଦାସୀନ ଦ୍ରବଣ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-71",
+  "subject": "Physics",
+  "en": {
+   "question": "What are fast moving rivers of air that are going in opposite directions called?",
+   "options": [
+    "air streams",
+    "jet streams",
+    "burst streams",
+    "cause streams"
+   ]
+  },
+  "or": {
+   "question": "ବିପରୀତ ଦିଗରେ ଗତି କରୁଥିବା ଦ୍ରୁତ ଗତିଶୀଳ ବାୟୁ ନଦୀଗୁଡ଼ିକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "air streams",
+    "jet streams",
+    "burst streams",
+    "cause streams"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-72",
+  "subject": "Biology",
+  "en": {
+   "question": "Nephrons, renal tubules and the loop of henle are part of the process of blood filtration by what organs?",
+   "options": [
+    "bladder",
+    "liver",
+    "lungs",
+    "kidneys"
+   ]
+  },
+  "or": {
+   "question": "ନେଫ୍ରନ୍, ରେନାଲ୍ ଟ୍ୟୁବ୍ୟୁଲ୍ ଏବଂ ଲୁପ୍ ଅଫ୍ ହେନଲେ ରକ୍ତ ପରିଶୋଧନ ପ୍ରକ୍ରିୟାର ଅଂଶ ଅଟନ୍ତି, ଯାହା କେଉଁ ଅଙ୍ଗ ଦ୍ୱାରା ସମ୍ପାଦିତ ହୁଏ?",
+   "options": [
+    "ମୂତ୍ରାଶୟ",
+    "ଯକୃତ",
+    "ଫୁସଫୁସ୍",
+    "ବୃକ୍କ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-73",
+  "subject": "Biology",
+  "en": {
+   "question": "Fungi, such as black bread mold (rhizopus nigricans), have haploid-dominant what?",
+   "options": [
+    "mutations",
+    "birth cycles",
+    "life cycles",
+    "gene pools"
+   ]
+  },
+  "or": {
+   "question": "କଳା ରୁଟି ଫଙ୍ଗସ୍ (Rhizopus nigricans) ପରି କବକମାନଙ୍କର ହାପ୍ଲଏଡ୍-ପ୍ରାଧାନ୍ୟ କ'ଣ ଅଟେ?",
+   "options": [
+    "ମ୍ୟୁଟେସନ୍",
+    "ଜନ୍ମ ଚକ୍ର",
+    "ଜୀବନ ଚକ୍ର",
+    "ଜିନ୍ ପୁଲ୍"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-74",
+  "subject": "Chemistry",
+  "en": {
+   "question": "The electrode at which oxidation occurs is called?",
+   "options": [
+    "cathode",
+    "calomel",
+    "diode",
+    "the anode"
+   ]
+  },
+  "or": {
+   "question": "ଯେଉଁ ଇଲେକ୍ଟ୍ରୋଡ୍‌ରେ ଜାରଣ ଘଟେ ତାହାକୁ କୁହାଯାଏ?",
+   "options": [
+    "କ୍ୟାଥୋଡ୍",
+    "କାଲୋମେଲ୍",
+    "ଡାୟୋଡ୍",
+    "ଆନୋଡ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-75",
+  "subject": "Biology",
+  "en": {
+   "question": "There are about 6200 known species of what?",
+   "options": [
+    "amphibians",
+    "primates",
+    "mammals",
+    "reptiles"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରାୟ ୬୨୦୦ଟି ଜଣାଶୁଣା ପ୍ରଜାତି କାହାର ଅଛି?",
+   "options": [
+    "ଉଭୟଚର",
+    "ପ୍ରାଇମେଟ୍",
+    "ସ୍ତନ୍ୟପାୟୀ",
+    "ସରୀସୃପ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-76",
+  "subject": "Biology",
+  "en": {
+   "question": "The lens and other parts of the eye work together to focus a real image on what eye structure?",
+   "options": [
+    "retina",
+    "cornea",
+    "iris",
+    "pupil"
+   ]
+  },
+  "or": {
+   "question": "ଲେନ୍ସ ଏବଂ ଆଖିର ଅନ୍ୟାନ୍ୟ ଅଂଶଗୁଡ଼ିକ ମିଶି କେଉଁ ଆଖି ସଂରଚନା ଉପରେ ଏକ ବାସ୍ତବ ପ୍ରତିବିମ୍ବ ସୃଷ୍ଟି କରନ୍ତି?",
+   "options": [
+    "ରେଟିନା",
+    "କର୍ନିଆ",
+    "ଆଇରିସ୍",
+    "ପ୍ୟୁପିଲ୍"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-77",
+  "subject": "Physics",
+  "en": {
+   "question": "What is required to move or change matter from one state to another?",
+   "options": [
+    "evolution",
+    "energy",
+    "food",
+    "gravity"
+   ]
+  },
+  "or": {
+   "question": "ଗୋଟିଏ ଅବସ୍ଥାରୁ ଅନ୍ୟ ଅବସ୍ଥାକୁ ପଦାର୍ଥକୁ ସ୍ଥାନାନ୍ତର କିମ୍ବା ପରିବର୍ତ୍ତନ କରିବା ପାଇଁ କ'ଣ ଆବଶ୍ୟକ?",
+   "options": [
+    "ବିବର୍ତ୍ତନ",
+    "ଶକ୍ତି",
+    "ଖାଦ୍ୟ",
+    "ମାଧ୍ୟାକର୍ଷଣ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-78",
+  "subject": "Biology",
+  "en": {
+   "question": "A food web can be broken up into what further subdivision that usually has a few links in it?",
+   "options": [
+    "oxygen chain",
+    "water chain",
+    "food chain",
+    "food pyramid"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ଖାଦ୍ୟ ଜାଲକୁ କେଉଁ ପରବର୍ତ୍ତୀ ବିଭାଜନରେ ବିଭକ୍ତ କରାଯାଇପାରିବ ଯାହା ସାଧାରଣତଃ କିଛି ସଂଯୋଗ ଧାରଣ କରେ?",
+   "options": [
+    "ଅମ୍ଳଜାନ ଶୃଙ୍ଖଳା",
+    "ଜଳ ଶୃଙ୍ଖଳା",
+    "ଖାଦ୍ୟ ଶୃଙ୍ଖଳା",
+    "ଖାଦ୍ୟ ପିରାମିଡ୍"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-79",
+  "subject": "Biology",
+  "en": {
+   "question": "What living species of bird is considered the  largest of the raptors?",
+   "options": [
+    "golden eagles",
+    "peregrine falcon",
+    "pteradactyl",
+    "California condor"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ଜୀବିତ ପକ୍ଷୀ ପ୍ରଜାତିକୁ ସର୍ବବୃହତ୍ ରାପ୍ଟର ବୋଲି ବିବେଚନା କରାଯାଏ?",
+   "options": [
+    "ସୁନା ଈଗଲ୍",
+    "ପେରେଗ୍ରିନ୍ ଫାଲ୍କନ୍",
+    "ଟେରାଡାକ୍ଟିଲ୍",
+    "କାଲିଫର୍ନିଆ କଣ୍ଡର"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-80",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What contains positive protons and neutral neutrons?",
+   "options": [
+    "nucleus",
+    "epidermis",
+    "electrons",
+    "ions"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁଥିରେ ଧନାତ୍ମକ ପ୍ରୋଟନ୍ ଏବଂ ନିରପେକ୍ଷ ନ୍ୟୁଟ୍ରନ୍ ରହିଥାଏ?",
+   "options": [
+    "ନ୍ୟୁକ୍ଲିୟସ୍",
+    "ଏପିଡର୍ମିସ୍",
+    "ଇଲେକ୍ଟ୍ରନ୍",
+    "ଆୟନ୍"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-81",
+  "subject": "Biology",
+  "en": {
+   "question": "Horny ridges on the jaws serve the same function as what, for turtles?",
+   "options": [
+    "teeth",
+    "taste buds",
+    "skin",
+    "hairs"
+   ]
+  },
+  "or": {
+   "question": "କଇଁଚମାନଙ୍କର ଥିବା ଚୋଇବାଳିଆ ଧାରଗୁଡ଼ିକ କେଉଁଥି ସହ ସମାନ କାର୍ଯ୍ୟ କରେ?",
+   "options": [
+    "ଦାନ୍ତ",
+    "ସ୍ୱାଦ କଳି",
+    "ଚର୍ମ",
+    "ଲୋମ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-82",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Natural gas is the predominately made up of?",
+   "options": [
+    "methane",
+    "carbon",
+    "sulfur",
+    "hydrogen"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରାକୃତିକ ଗ୍ୟାସ ମୁଖ୍ୟତଃ କେଉଁଥିରେ ଗଠିତ?",
+   "options": [
+    "ମିଥେନ",
+    "କାର୍ବନ",
+    "ସଲଫର",
+    "ହାଇଡ୍ରୋଜେନ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-83",
+  "subject": "Biology",
+  "en": {
+   "question": "Which  organs control the amount of water, ions, and other substances in the blood by excreting more or less of them in urine?",
+   "options": [
+    "tongue",
+    "kidneys",
+    "lungs",
+    "ears"
+   ]
+  },
+  "or": {
+   "question": "ରକ୍ତରେ ଥିବା ଜଳ, ଆୟନ ଏବଂ ଅନ୍ୟାନ୍ୟ ପଦାର୍ଥର ପରିମାଣକୁ ନିୟନ୍ତ୍ରଣ କରିବା ପାଇଁ କେଉଁ ଅଙ୍ଗଗୁଡ଼ିକ ମୂତ୍ର ମାଧ୍ୟମରେ ସେଗୁଡ଼ିକୁ ଅଧିକ କିମ୍ବା କମ୍ ନିଷ୍କାସନ କରନ୍ତି?",
+   "options": [
+    "ଜିହ୍ୱା",
+    "ବୃକ୍କ",
+    "ଫୁସଫୁସ",
+    "କାନ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-84",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What unit of measurement is defined to be the number of atoms in 12g of carbon-12?",
+   "options": [
+    "one ohm",
+    "one quark",
+    "one mole",
+    "one joule"
+   ]
+  },
+  "or": {
+   "question": "12g କାର୍ବନ-12 ରେ ଥିବା ପରମାଣୁ ସଂଖ୍ୟା ଭାବରେ କେଉଁ ମାପ ଏକକକୁ ସଂଜ୍ଞାୟିତ କରାଯାଇଛି?",
+   "options": [
+    "ଗୋଟିଏ ଓମ୍",
+    "ଗୋଟିଏ କ୍ୱାର୍କ",
+    "ଗୋଟିଏ ମୋଲ୍",
+    "ଗୋଟିଏ ଜୁଲ୍"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-85",
+  "subject": "Biology",
+  "en": {
+   "question": "What involves sensing and focusing light from people and objects?",
+   "options": [
+    "projection",
+    "vision",
+    "sensory perception",
+    "echolocation"
+   ]
+  },
+  "or": {
+   "question": "ଲୋକ ଏବଂ ବସ୍ତୁରୁ ଆଲୋକୁ ଅନୁଭବ କରିବା ଏବଂ କେନ୍ଦ୍ରୀଭୂତ କରିବା କି ଅନ୍ତର୍ଭୁକ୍ତ କରେ?",
+   "options": [
+    "ପ୍ରୋଜେକସନ୍",
+    "ଦୃଷ୍ଟି",
+    "ସେନ୍ସରି ପରସେପସନ୍",
+    "ଇକୋଲୋକେସନ୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-86",
+  "subject": "Biology",
+  "en": {
+   "question": "What is a therian mammal in which the embryo is born at an early, immature stage?",
+   "options": [
+    "carnivore",
+    "rodent",
+    "bat",
+    "a marsupial"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁଥିରେ ଭ୍ରୂଣଟି ଅପରିପକ୍ୱ ଅବସ୍ଥାରେ ଜନ୍ମ ହୁଏ ସେହିଥେରିଆନ ସ୍ତନ୍ୟପାୟୀ ପ୍ରାଣୀଟି କ'ଣ?",
+   "options": [
+    "ମାଂସାଶୀ",
+    "କୃନ୍ତକ",
+    "ବାଦୁଡ଼ି",
+    "ଏକ ମାର୍ସୁପିଆଲ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-87",
+  "subject": "Biology",
+  "en": {
+   "question": "What are fungi which feed on living cells called?",
+   "options": [
+    "symbiotic",
+    "parasitic",
+    "predatory",
+    "static"
+   ]
+  },
+  "or": {
+   "question": "ଯେଉଁ କବକ ଜୀବନ୍ତ କୋଷ ଉପରେ ନିର୍ଭର କରି ବଞ୍ଚନ୍ତି, ସେମାନଙ୍କୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ସହଜୀବୀ",
+    "ପରଜୀବୀ",
+    "ଶିକାରୀ",
+    "ସ୍ଥିର"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-88",
+  "subject": "Biology",
+  "en": {
+   "question": "What rock group offers the richest source of fossils?",
+   "options": [
+    "igneous",
+    "metamorphic",
+    "sedimentary",
+    "geode"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ପ୍ରକାରର ଶିଳା ଜୀବାଶ୍ମର ସବୁଠାରୁ ସମୃଦ୍ଧ ଉତ୍ସ ଅଟେ?",
+   "options": [
+    "igneous",
+    "metamorphic",
+    "sedimentary",
+    "geode"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-89",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the diffusion of water through a semipermeable membrane down its concentration gradient",
+   "options": [
+    "Permable",
+    "nutrients",
+    "mirrors",
+    "osmosis"
+   ]
+  },
+  "or": {
+   "question": "ଅର୍ଦ୍ଧ-ପାରଗମ୍ୟ ଝିଲ୍ଲୀ ମଧ୍ୟ ଦେଇ ଜଳର ସାନ୍ଦ୍ରତା ଗ୍ରେଡିଏଣ୍ଟ ଅନୁଯାୟୀ ବିସରଣକୁ କ'ହନ୍ତି?",
+   "options": [
+    "Permable",
+    "nutrients",
+    "mirrors",
+    "osmosis"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-90",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Isotopes are named for their number of protons plus what?",
+   "options": [
+    "nuclei",
+    "neutrons",
+    "electrons",
+    "isomers"
+   ]
+  },
+  "or": {
+   "question": "ସମସ୍ଥାନିକଗୁଡ଼ିକୁ ସେମାନଙ୍କର ପ୍ରୋଟନ୍ ସଂଖ୍ୟା ଏବଂ କିସ ସହିତ ଯୋଗ କରାଯାଇ ନାମକରଣ କରାଯାଏ?",
+   "options": [
+    "ନ୍ୟୁକ୍ଲିୟସ୍",
+    "ନ୍ୟୁଟ୍ରନ୍",
+    "ଇଲେକ୍ଟ୍ରନ୍",
+    "ଆଇସୋମର୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-91",
+  "subject": "Physics",
+  "en": {
+   "question": "Movements in the mantle cause the plates to move over time in a process called what?",
+   "options": [
+    "continental expansion",
+    "boundary drift",
+    "continental shift",
+    "continental drift"
+   ]
+  },
+  "or": {
+   "question": "ମ୍ୟାଣ୍ଟଲରେ ହେଉଥିବା ଗତିବିଧି ପ୍ଲେଟଗୁଡ଼ିକୁ ସମୟ କ୍ରମେ ଗତି କରାଏ, ଯାହାକୁ କେଉଁ ପ୍ରକ୍ରିୟା କୁହାଯାଏ?",
+   "options": [
+    "ମହାଦେଶୀୟ ପ୍ରସାରଣ",
+    "ସୀମାନ୍ତ ବିଚ୍ୟୁତି",
+    "ମହାଦେଶୀୟ ପରିବର୍ତ୍ତନ",
+    "ମହାଦେଶୀୟ ବିଚ୍ୟୁତି"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-92",
+  "subject": "Physics",
+  "en": {
+   "question": "In phyisics, what is considered to be the rotational version of force?",
+   "options": [
+    "torque",
+    "work",
+    "energy",
+    "pressure"
+   ]
+  },
+  "or": {
+   "question": "ପଦାର୍ଥ ବିଜ୍ଞାନରେ, ବଳର ଘୂର୍ଣ୍ଣନ ସଂସ୍କରଣ ଭାବରେ କଣକୁ ବିବେଚନା କରାଯାଏ?",
+   "options": [
+    "torque",
+    "work",
+    "energy",
+    "pressure"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-93",
+  "subject": "Biology",
+  "en": {
+   "question": "Skeletal muscles are attached to the skeleton by tough connective tissues called what?",
+   "options": [
+    "tendons",
+    "fibers",
+    "veins",
+    "cords"
+   ]
+  },
+  "or": {
+   "question": "କଙ୍କାଳୀୟ ମାଂସପେଶୀଗୁଡ଼ିକ କଠିନ ସଂଯୋଜକ ତନ୍ତୁ ଦ୍ୱାରା କଙ୍କାଳ ସହିତ ସଂଯୁକ୍ତ ଥାଏ, ଯାହାକୁ କଣ କୁହାଯାଏ?",
+   "options": [
+    "ଟେଣ୍ଡନ (tendons)",
+    "ଫାଇବର (fibers)",
+    "ଶିରା (veins)",
+    "ଦଉଡ଼ି (cords)"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-94",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the ability to see called?",
+   "options": [
+    "smell",
+    "hearing",
+    "vision",
+    "thought"
+   ]
+  },
+  "or": {
+   "question": "ଦେଖିବା କ୍ଷମତାକୁ କଣ କୁହାଯାଏ?",
+   "options": [
+    "ଘ୍ରାଣ",
+    "ଶ୍ରବଣ",
+    "ଦୃଷ୍ଟି",
+    "ଚିନ୍ତା"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-95",
+  "subject": "Biology",
+  "en": {
+   "question": "Which two major innovations allowed seed plants to reproduce in the absence of water?",
+   "options": [
+    "root and pollen",
+    "seed and pollen",
+    "salt and pollen",
+    "bee and pollen"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ଦୁଇଟି ପ୍ରମୁଖ ଉଦ୍ଭାବନ ମାଧ୍ୟମରେ ମଞ୍ଜି ଉତ୍ପାଦନକାରୀ ଉଦ୍ଭିଦଗୁଡ଼ିକ ଜଳ ବିନା ପ୍ରଜନନ କରିପାରିଲେ?",
+   "options": [
+    "ମୂଳ ଏବଂ ପରାଗ",
+    "ମଞ୍ଜି ଏବଂ ପରାଗ",
+    "ଲବଣ ଏବଂ ପରାଗ",
+    "ମଉମାଛି ଏବଂ ପରାଗ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-96",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Water can be broken down into hydrogen and oxygen gases by the addition of what?",
+   "options": [
+    "energy",
+    "demand",
+    "motion",
+    "mineral"
+   ]
+  },
+  "or": {
+   "question": "ଜଳକୁ ହାଇଡ୍ରୋଜେନ ଏବଂ ଅମ୍ଳଜାନ ଗ୍ୟାସରେ ବିଘଟିତ କରିବା ପାଇଁ କେଉଁଟି ଯୋଡ଼ାଯାଏ?",
+   "options": [
+    "ଶକ୍ତି",
+    "ଚାହିଦା",
+    "ଗତି",
+    "ଖନିଜ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-97",
+  "subject": "Biology",
+  "en": {
+   "question": "What anatomical feature is shared by all chordates?",
+   "options": [
+    "notochord",
+    "botachord",
+    "laxchord",
+    "isochord"
+   ]
+  },
+  "or": {
+   "question": "ସମସ୍ତ କର୍ଡେଟ୍‌ଙ୍କର କେଉଁ ଶାରୀରିକ ବୈଶିଷ୍ଟ୍ୟ ସାଧାରଣ ଅଟେ?",
+   "options": [
+    "notochord",
+    "botachord",
+    "laxchord",
+    "isochord"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-98",
+  "subject": "Physics",
+  "en": {
+   "question": "With wavelengths from 400-700 nm, what kind of light represents only a very small portion of the spectrum?",
+   "options": [
+    "invisible light",
+    "visible light",
+    "ultraviolet light",
+    "sunlight"
+   ]
+  },
+  "or": {
+   "question": "400-700 nm ତରଙ୍ଗ ଦୈର୍ଘ୍ୟ ବିଶିଷ୍ଟ ଆଲୋକ ମଧ୍ୟରୁ କେଉଁ ପ୍ରକାର ଆଲୋକ ବର୍ଣ୍ଣାଳୀର କେବଳ ଅତି ସାମାନ୍ୟ ଅଂଶକୁ ପ୍ରତିନିଧିତ୍ୱ କରେ?",
+   "options": [
+    "ଅଦୃଶ୍ୟ ଆଲୋକ",
+    "ଦୃଶ୍ୟମାନ ଆଲୋକ",
+    "ଅତିବାଇଗଣୀ ଆଲୋକ",
+    "ସୂର୍ଯ୍ୟକିରଣ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-99",
+  "subject": "Biology",
+  "en": {
+   "question": "In humans, the only haploid cells are what reproductive cells?",
+   "options": [
+    "sperm and dna",
+    "sperm and egg",
+    "dna and egg",
+    "uteral and sperm"
+   ]
+  },
+  "or": {
+   "question": "ମନୁଷ୍ୟଙ୍କ କ୍ଷେତ୍ରରେ, ଏକମାତ୍ର ହାପ୍ଲଏଡ୍ କୋଷଗୁଡ଼ିକ କେଉଁ ପ୍ରଜନନ କୋଷ ଅଟେ?",
+   "options": [
+    "ଶୁକ୍ରାଣୁ ଏବଂ DNA",
+    "ଶୁକ୍ରାଣୁ ଏବଂ ଡିମ୍ବାଣୁ",
+    "DNA ଏବଂ ଡିମ୍ବାଣୁ",
+    "ଜରାୟୁ ଏବଂ ଶୁକ୍ରାଣୁ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-100",
+  "subject": "Biology",
+  "en": {
+   "question": "Where is the spinal trigeminal nucleus located?",
+   "options": [
+    "medulla",
+    "pons",
+    "cerebrum",
+    "spinal cord"
+   ]
+  },
+  "or": {
+   "question": "ସ୍ପାଇନାଲ୍ ଟ୍ରିଜେମିନାଲ୍ ନ୍ୟୁକ୍ଲିୟସ୍ କେଉଁଠାରେ ଅବସ୍ଥିତ?",
+   "options": [
+    "ମେଡୁଲା",
+    "ପୋନ୍ସ",
+    "ସେରେବ୍ରମ୍",
+    "ସ୍ପାଇନାଲ୍ କର୍ଡ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-101",
+  "subject": "Biology",
+  "en": {
+   "question": "The lithosphere is divided into a dozen major and several minor what?",
+   "options": [
+    "plates",
+    "faults",
+    "crystals",
+    "zones"
+   ]
+  },
+  "or": {
+   "question": "ଲିଥୋସ୍ଫିୟରକୁ ପ୍ରାୟ ଏକ ଡଜନ ମୁଖ୍ୟ ଏବଂ କିଛି ଗୌଣ କେଉଁଥିରେ ବିଭକ୍ତ କରାଯାଇଛି?",
+   "options": [
+    "ପ୍ଲେଟ୍",
+    "ଫଲ୍ଟ",
+    "କ୍ରିଷ୍ଟାଲ",
+    "ଜୋନ୍"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-102",
+  "subject": "Biology",
+  "en": {
+   "question": "During the first year after birth, what is a baby called?",
+   "options": [
+    "infant",
+    "fetus",
+    "newborn",
+    "toddler"
+   ]
+  },
+  "or": {
+   "question": "ଜନ୍ମ ପରେ ପ୍ରଥମ ବର୍ଷ ମଧ୍ୟରେ ଶିଶୁକୁ କଣ କୁହାଯାଏ?",
+   "options": [
+    "infant",
+    "fetus",
+    "newborn",
+    "toddler"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-103",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What are used to indicate the number of atoms of an element that are in the compound?",
+   "options": [
+    "indices",
+    "prefixes",
+    "suffixes",
+    "digits"
+   ]
+  },
+  "or": {
+   "question": "ଯୌଗିକରେ ଥିବା ଏକ ମୌଳିକର ପରମାଣୁ ସଂଖ୍ୟାକୁ ସୂଚିତ କରିବା ପାଇଁ କଣ ବ୍ୟବହାର କରାଯାଏ?",
+   "options": [
+    "ସୂଚକାଙ୍କ (indices)",
+    "ଉପସର୍ଗ (prefixes)",
+    "ପ୍ରତ୍ୟୟ (suffixes)",
+    "ଅଙ୍କ (digits)"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-104",
+  "subject": "Physics",
+  "en": {
+   "question": "Area, volume, and speed are all examples of what type of units?",
+   "options": [
+    "fundamental units",
+    "calculated measure",
+    "known units",
+    "derived units"
+   ]
+  },
+  "or": {
+   "question": "କ୍ଷେତ୍ରଫଳ, ଆୟତନ ଏବଂ ବେଗ ସମସ୍ତେ କେଉଁ ପ୍ରକାରର ଏକକର ଉଦାହରଣ?",
+   "options": [
+    "ମୌଳିକ ଏକକ",
+    "ଗଣନା କରାଯାଇଥିବା ମାପ",
+    "ଜଣାଶୁଣା ଏକକ",
+    "ବ୍ୟୁତ୍ପନ୍ନ ଏକକ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-105",
+  "subject": "Physics",
+  "en": {
+   "question": "Anything moving has what type of energy?",
+   "options": [
+    "magnetic",
+    "kinetic",
+    "thermal",
+    "potential"
+   ]
+  },
+  "or": {
+   "question": "ଯେକୌଣସି ଗତିଶୀଳ ବସ୍ତୁର କେଉଁ ପ୍ରକାରର ଶକ୍ତି ଥାଏ?",
+   "options": [
+    "ଚୁମ୍ବକୀୟ",
+    "ଗତିଜ",
+    "ତାପଜ",
+    "ସ୍ଥିତିଜ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-106",
+  "subject": "Physics",
+  "en": {
+   "question": "A skydiver will reach what when the air drag equals their weight?",
+   "options": [
+    "building velocity",
+    "constant velocity",
+    "terminal velocity",
+    "ending velocity"
+   ]
+  },
+  "or": {
+   "question": "ଜଣେ ସ୍କାଇଡାଇଭର କେବେ ପହଞ୍ଚିବେ ଯେତେବେଳେ ବାୟୁ ପ୍ରତିରୋଧ ସେମାନଙ୍କର ଓଜନ ସହିତ ସମାନ ହେବ?",
+   "options": [
+    "ବିଲ୍ଡିଂ ଭେଲୋସିଟି",
+    "କନଷ୍ଟାଣ୍ଟ ଭେଲୋସିଟି",
+    "ଟର୍ମିନାଲ ଭେଲୋସିଟି",
+    "ଏଣ୍ଡିଂ ଭେଲୋସିଟି"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-107",
+  "subject": "Biology",
+  "en": {
+   "question": "What organs are considered the female gonads?",
+   "options": [
+    "ovaries",
+    "fallopian tubes",
+    "uterus",
+    "testes"
+   ]
+  },
+  "or": {
+   "question": "ମାଦକ ଗୋନାଡ୍ ଭାବରେ କେଉଁ ଅଙ୍ଗଗୁଡ଼ିକୁ ବିବେଚନା କରାଯାଏ?",
+   "options": [
+    "ଡିମ୍ବାଣୁ",
+    "ଫାଲୋପିଆନ୍ ଟ୍ୟୁବ୍",
+    "ଜରାୟୁ",
+    "ଅଣ୍ଡକୋଷ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-108",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the adaptation that certain animals use to become less visible to predators and prey?",
+   "options": [
+    "insulation",
+    "camouflage",
+    "speed",
+    "skeletons"
+   ]
+  },
+  "or": {
+   "question": "ଶିକାରୀ ଏବଂ ଶିକାରଠାରୁ କମ୍ ଦୃଶ୍ୟମାନ ହେବା ପାଇଁ କିଛି ପ୍ରାଣୀ କେଉଁ ଅଭିଯୋଜନ ବ୍ୟବହାର କରନ୍ତି?",
+   "options": [
+    "ଇନସୁଲେସନ",
+    "କ୍ୟାମୋଫ୍ଲାଜ୍",
+    "ଗତି",
+    "ଅସ୍ଥିପଞ୍ଜର"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-109",
+  "subject": "Biology",
+  "en": {
+   "question": "What is another term for blood clotting?",
+   "options": [
+    "differentiation",
+    "adulation",
+    "coagulation",
+    "oxidation"
+   ]
+  },
+  "or": {
+   "question": "ରକ୍ତ ଜମାଟ ବାନ୍ଧିବା ପାଇଁ ଅନ୍ୟ ଶବ୍ଦଟି କ'ଣ?",
+   "options": [
+    "ବିଭେଦୀକରଣ",
+    "ପ୍ରଶଂସା",
+    "ତରଳ ଜମାଟ ବାନ୍ଧିବା (Coagulation)",
+    "ଜାରଣ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-110",
+  "subject": "Biology",
+  "en": {
+   "question": "What do you call the study of how organisms interact with their environment and each other?",
+   "options": [
+    "biology",
+    "ecology",
+    "biochemistry",
+    "climatology"
+   ]
+  },
+  "or": {
+   "question": "ଜୀବମାନେ କିପରି ସେମାନଙ୍କ ପରିବେଶ ଏବଂ ପରସ୍ପର ସହିତ ପାରସ୍ପରିକ କ୍ରିୟା କରନ୍ତି, ତାହାର ଅଧ୍ୟୟନକୁ ଆପଣ କ'ଣ କହନ୍ତି?",
+   "options": [
+    "biology",
+    "ecology",
+    "biochemistry",
+    "climatology"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-111",
+  "subject": "Biology",
+  "en": {
+   "question": "Childbirth usually starts when which sac breaks?",
+   "options": [
+    "amniotic",
+    "uterine",
+    "protein",
+    "umbilical"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରସବ ସାଧାରଣତଃ କେଉଁ ଥଳୀ ଫାଟିବା ସହିତ ଆରମ୍ଭ ହୁଏ?",
+   "options": [
+    "amniotic",
+    "uterine",
+    "protein",
+    "umbilical"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-112",
+  "subject": "Biology",
+  "en": {
+   "question": "What phenomenon, which is most important in small populations, occurs because the alleles in an offspring generation are a random sample of the alleles in the parent generation?",
+   "options": [
+    "genetic drift",
+    "genetic DNA",
+    "genetic mutation",
+    "genetic code"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ପରିଘଟଣା, ଯାହା କ୍ଷୁଦ୍ର ଜନସଂଖ୍ୟାରେ ସର୍ବାଧିକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ, ସେହି କାରଣରୁ ଘଟେ ଯେ ଅପତ୍ୟ ପିଢ଼ିରେ ଥିବା ଆଲିଲ୍‌ଗୁଡ଼ିକ ପିତୃ ପିଢ଼ିରେ ଥିବା ଆଲିଲ୍‌ଗୁଡ଼ିକର ଏକ ଯାଦୃଚ୍ଛିକ ନମୁନା ଅଟେ?",
+   "options": [
+    "genetic drift",
+    "genetic DNA",
+    "genetic mutation",
+    "genetic code"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-113",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the term for when an embryo fixes itself to the side of the uterus?",
+   "options": [
+    "exploration",
+    "bacterial",
+    "parasite",
+    "implantation"
+   ]
+  },
+  "or": {
+   "question": "ଭ୍ରୂଣ ଗର୍ଭାଶୟର ପାର୍ଶ୍ୱରେ ସଂଲଗ୍ନ ହେବା ପ୍ରକ୍ରିୟାକୁ କଣ କୁହାଯାଏ?",
+   "options": [
+    "ଅନୁସନ୍ଧାନ",
+    "ବ୍ୟାକ୍ଟେରିଆଲ୍",
+    "ପରଜୀବୀ",
+    "ଇମ୍ପ୍ଲାଣ୍ଟେସନ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-114",
+  "subject": "Chemistry",
+  "en": {
+   "question": "When exposed to ultraviolet, some substances, such as minerals, glow in characteristic visible wavelengths, a process called this?",
+   "options": [
+    "pigment",
+    "fluorescence",
+    "chemical reaction",
+    "plasma"
+   ]
+  },
+  "or": {
+   "question": "ଅତିବାଇଗୁଣି ରଶ୍ମି (ultraviolet) ସଂସ୍ପର୍ଶରେ ଆସିଲେ, ଖନିଜ ପରି କିଛି ପଦାର୍ଥ ନିର୍ଦ୍ଦିଷ୍ଟ ଦୃଶ୍ୟମାନ ତରଙ୍ଗଦୈର୍ଘ୍ୟରେ ଜ୍ୱଳିତ ହୁଅନ୍ତି, ଏହି ପ୍ରକ୍ରିୟାକୁ କ'ହନ୍ତି?",
+   "options": [
+    "ରଙ୍ଗକ (pigment)",
+    "ପ୍ରତିଦୀପ୍ତି (fluorescence)",
+    "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା",
+    "ପ୍ଲାଜ୍ମା"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-115",
+  "subject": "Biology",
+  "en": {
+   "question": "What disease occurs when the cell cycle is no longer regulated?",
+   "options": [
+    "allergy",
+    "malnutrition",
+    "cancer",
+    "schizophrenia"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ କୋଷ ଚକ୍ର ଆଉ ନିୟନ୍ତ୍ରିତ ହୁଏ ନାହିଁ, ସେତେବେଳେ କେଉଁ ରୋଗ ହୁଏ?",
+   "options": [
+    "ଆଲର୍ଜି",
+    "ଅପୁଷ୍ଟି",
+    "କର୍କଟ",
+    "ସିଜୋଫ୍ରେନିଆ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-116",
+  "subject": "Physics",
+  "en": {
+   "question": "If a lump of clay is dropped into water, what will occur?",
+   "options": [
+    "Will float",
+    "Will break up",
+    "it will sink",
+    "Will dissolve"
+   ]
+  },
+  "or": {
+   "question": "ଯଦି ମାଟିର ଏକ ଗୋଳାକୁ ପାଣିରେ ପକାଯାଏ, ତେବେ କ'ଣ ଘଟିବ?",
+   "options": [
+    "ଭାସିବ",
+    "ଟୁକୁଡ଼ା ଟୁକୁଡ଼ା ହୋଇଯିବ",
+    "ଏହା ବୁଡ଼ିଯିବ",
+    "ଦ୍ରବୀଭୂତ ହୋଇଯିବ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-117",
+  "subject": "Biology",
+  "en": {
+   "question": "Nerve cells that sense touch are found mainly where?",
+   "options": [
+    "lungs",
+    "brain",
+    "skin",
+    "stomach"
+   ]
+  },
+  "or": {
+   "question": "ସ୍ପର୍ଶ ଅନୁଭବ କରୁଥିବା ସ୍ନାୟୁ କୋଷଗୁଡ଼ିକ ମୁଖ୍ୟତଃ କେଉଁଠାରେ ମିଳିଥାଏ?",
+   "options": [
+    "ଫୁସଫୁସ",
+    "ମସ୍ତିଷ୍କ",
+    "ଚର୍ମ",
+    "ପାକସ୍ଥଳୀ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-118",
+  "subject": "Biology",
+  "en": {
+   "question": "What do concentric circles on a topographic map indicate?",
+   "options": [
+    "a lake",
+    "a hill",
+    "a crater",
+    "a forest"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ଟୋପୋଗ୍ରାଫିକ୍ ମ୍ୟାପରେ କେନ୍ଦ୍ରୀଭୂତ ବୃତ୍ତଗୁଡ଼ିକ କଣ ସୂଚାଏ?",
+   "options": [
+    "ଏକ ହ୍ରଦ",
+    "ଏକ ପାହାଡ଼",
+    "ଏକ ଗର୍ତ୍ତ",
+    "ଏକ ଜଙ୍ଗଲ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-119",
+  "subject": "Biology",
+  "en": {
+   "question": "Arthropods today have two unusual hox genes, both of which influence what?",
+   "options": [
+    "motility",
+    "compression",
+    "segmentation",
+    "reproduction"
+   ]
+  },
+  "or": {
+   "question": "ଆଜି ଆର୍ଥ୍ରୋପୋଡ୍‌ମାନଙ୍କର ଦୁଇଟି ଅସାଧାରଣ hox ଜିନ୍ ଅଛି, ଯାହା କ'ଣକୁ ପ୍ରଭାବିତ କରେ?",
+   "options": [
+    "ଗତିଶୀଳତା",
+    "ସଙ୍କୋଚନ",
+    "ଖଣ୍ଡୀକରଣ",
+    "ପ୍ରଜନନ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-120",
+  "subject": "Biology",
+  "en": {
+   "question": "What are the little sacs at the end of the bronchioles called?",
+   "options": [
+    "respiratory sacs",
+    "ganglion",
+    "alveoli",
+    "lung"
+   ]
+  },
+  "or": {
+   "question": "ବ୍ରୋଙ୍କିଓଲ୍‌ର ଶେଷରେ ଥିବା କ୍ଷୁଦ୍ର ଥଳୀଗୁଡ଼ିକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ଶ୍ୱାସନଳୀ ଥଳୀ",
+    "ଗ୍ୟାଙ୍ଗଲିଅନ୍",
+    "ଆଲଭିଓଲି",
+    "ଫୁସଫୁସ୍"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-121",
+  "subject": "Biology",
+  "en": {
+   "question": "How often should women perform a breast self-exam?",
+   "options": [
+    "weekly",
+    "yearly",
+    "quarterly",
+    "monthly"
+   ]
+  },
+  "or": {
+   "question": "ମହିଳାମାନେ କେତେ ଥର ସ୍ତନ ସ୍ୱ-ପରୀକ୍ଷା କରିବା ଉଚିତ?",
+   "options": [
+    "ସାପ୍ତାହିକ",
+    "ବାର୍ଷିକ",
+    "ତ୍ରୈମାସିକ",
+    "ମାସିକ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-122",
+  "subject": "Biology",
+  "en": {
+   "question": "The spokes of what structures that distinguish saturn appear seasonally, with an origin as yet unknown?",
+   "options": [
+    "rings",
+    "satellites",
+    "craters",
+    "moons"
+   ]
+  },
+  "or": {
+   "question": "ଶନି ଗ୍ରହକୁ ଅନ୍ୟ ଗ୍ରହଠାରୁ ପୃଥକ କରୁଥିବା କେଉଁ ଗଠନର ଚକ୍ରଗୁଡ଼ିକ ମୌସୁମୀ ଭାବରେ ଦେଖାଯାଏ, ଯାହାର ଉତ୍ପତ୍ତି ଏପର୍ଯ୍ୟନ୍ତ ଅଜ୍ଞାତ ଅଟେ?",
+   "options": [
+    "ବଳୟ (rings)",
+    "ଉପଗ୍ରହ (satellites)",
+    "ଗର୍ତ୍ତ (craters)",
+    "ଚନ୍ଦ୍ର (moons)"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-123",
+  "subject": "Biology",
+  "en": {
+   "question": "Circulating the air prevents ethylene from accumulating, and carbon dioxide inhibits synthesis of new what?",
+   "options": [
+    "sulfur",
+    "cellulose",
+    "alcohol",
+    "ethylene"
+   ]
+  },
+  "or": {
+   "question": "ବାୟୁ ପରିଚାଳନା ଇଥିଲିନ୍ ଜମା ହେବାକୁ ରୋକେ, ଏବଂ କାର୍ବନ ଡାଇଅକ୍ସାଇଡ୍ ନୂତନ କିଛିର ସଂଶ୍ଳେଷଣକୁ ବାଧା ଦିଏ?",
+   "options": [
+    "ସଲଫର",
+    "ସେଲୁଲୋଜ୍",
+    "ଆଲକୋହଲ୍",
+    "ଇଥିଲିନ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-125",
+  "subject": "Biology",
+  "en": {
+   "question": "The sternocleidomastoid is the major muscle that laterally flexes and rotates what?",
+   "options": [
+    "eye",
+    "knee",
+    "head",
+    "tongue"
+   ]
+  },
+  "or": {
+   "question": "ଷ୍ଟର୍ନୋକ୍ଲାଇଡୋମାଷ୍ଟଏଡ୍ ହେଉଛି ମୁଖ୍ୟ ମାଂସପେଶୀ ଯାହା କେଉଁଟିକୁ ପାର୍ଶ୍ୱ ଭାବରେ ବଙ୍କା କରେ ଏବଂ ଘୁରାଏ?",
+   "options": [
+    "ଆଖି",
+    "ଆଣ୍ଠୁ",
+    "ମୁଣ୍ଡ",
+    "ଜିହ୍ୱା"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-126",
+  "subject": "Biology",
+  "en": {
+   "question": "What type of plants does human welfare depend greatly on?",
+   "options": [
+    "fertilizer plants",
+    "mosses",
+    "ferns",
+    "seed plants"
+   ]
+  },
+  "or": {
+   "question": "ମାନବ କଲ୍ୟାଣ ମୁଖ୍ୟତଃ କେଉଁ ପ୍ରକାରର ଉଦ୍ଭିଦ ଉପରେ ନିର୍ଭର କରେ?",
+   "options": [
+    "ସାର ଉଦ୍ଭିଦ",
+    "ମସ୍",
+    "ଫର୍ନ",
+    "ବୀଜ ଉଦ୍ଭିଦ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-127",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What forms when secondary alcohols oxidize?",
+   "options": [
+    "chromosomes",
+    "electrons",
+    "ions",
+    "ketones"
+   ]
+  },
+  "or": {
+   "question": "ସେକେଣ୍ଡାରୀ ଆଲକୋହଲ୍ ଜାରଣ ହେଲେ କ'ଣ ଗଠିତ ହୁଏ?",
+   "options": [
+    "କ୍ରୋମୋଜୋମ୍",
+    "ଇଲେକ୍ଟ୍ରନ୍",
+    "ଆୟନ୍",
+    "କିଟୋନ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-128",
+  "subject": "Biology",
+  "en": {
+   "question": "What are cells without a nucleus called?",
+   "options": [
+    "prokaryotic cells",
+    "heterogeneous cells",
+    "crustal cells",
+    "Monocyte Cells"
+   ]
+  },
+  "or": {
+   "question": "ନ୍ୟୁକ୍ଲିୟସ୍ ବିହୀନ କୋଷଗୁଡ଼ିକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ପ୍ରୋକାରିଓଟିକ୍ କୋଷ",
+    "ହେଟେରୋଜେନିୟସ୍ କୋଷ",
+    "କ୍ରଷ୍ଟାଲ୍ କୋଷ",
+    "ମୋନୋସାଇଟ୍ କୋଷ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-129",
+  "subject": "Biology",
+  "en": {
+   "question": "Bones, cartilage, and what other thing make up the skeletal system?",
+   "options": [
+    "lungs",
+    "muscles",
+    "ligaments",
+    "organs"
+   ]
+  },
+  "or": {
+   "question": "ଅସ୍ଥି, ତରୁଣାସ୍ଥି ଏବଂ ଆଉ କେଉଁ ଜିନିଷ କଙ୍କାଳ ତନ୍ତ୍ର ଗଠନ କରେ?",
+   "options": [
+    "ଫୁସଫୁସ",
+    "ମାଂସପେଶୀ",
+    "ସ୍ନାୟୁ",
+    "ଅଙ୍ଗ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-130",
+  "subject": "Biology",
+  "en": {
+   "question": "The hypothalamus is actually part of the brain, but it also secretes what?",
+   "options": [
+    "hormones",
+    "acids",
+    "enzymes",
+    "electrolytes"
+   ]
+  },
+  "or": {
+   "question": "ହାଇପୋଥାଲାମସ୍ ପ୍ରକୃତରେ ମସ୍ତିଷ୍କର ଏକ ଅଂଶ, କିନ୍ତୁ ଏହା କ'ଣ କ୍ଷରଣ କରେ?",
+   "options": [
+    "ହରମୋନ୍",
+    "ଅମ୍ଳ",
+    "ଏନଜାଇମ୍",
+    "ଇଲେକ୍ଟ୍ରୋଲାଇଟ୍"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-131",
+  "subject": "Biology",
+  "en": {
+   "question": "What disease characterized by the extreme swelling of the limbs is caused by infection with a type of roundworm?",
+   "options": [
+    "fibrosis",
+    "elephantiasis",
+    "pulmonary edema",
+    "gigantism"
+   ]
+  },
+  "or": {
+   "question": "ଗୋଲାକାର କୃମି ସଂକ୍ରମଣ ଯୋଗୁଁ ହେଉଥିବା ଏବଂ ଅଙ୍ଗପ୍ରତ୍ୟଙ୍ଗର ଅତ୍ୟଧିକ ଫୁଲା ଦ୍ୱାରା ଚିହ୍ନଟ ହୋଇଥିବା ରୋଗଟି କେଉଁଟି?",
+   "options": [
+    "fibrosis",
+    "elephantiasis",
+    "pulmonary edema",
+    "gigantism"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-132",
+  "subject": "Physics",
+  "en": {
+   "question": "What is the study of water movement, including waves and ocean currents?",
+   "options": [
+    "experimental oceanography",
+    "theoretical oceanography",
+    "physical oceanography",
+    "thermal oceanography"
+   ]
+  },
+  "or": {
+   "question": "ଜଳ ଗତିବିଧି, ଯେପରିକି ତରଙ୍ଗ ଏବଂ ମହାସାଗରୀୟ ସ୍ରୋତର ଅଧ୍ୟୟନକୁ କଣ କୁହାଯାଏ?",
+   "options": [
+    "ପରୀକ୍ଷାମୂଳକ ସମୁଦ୍ର ବିଜ୍ଞାନ",
+    "ତାତ୍ତ୍ୱିକ ସମୁଦ୍ର ବିଜ୍ଞାନ",
+    "ଭୌତିକ ସମୁଦ୍ର ବିଜ୍ଞାନ",
+    "ତାପଜ ସମୁଦ୍ର ବିଜ୍ଞାନ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-133",
+  "subject": "Biology",
+  "en": {
+   "question": "What part of the sperm contains the nucleus?",
+   "options": [
+    "head",
+    "tail",
+    "body",
+    "nucleus"
+   ]
+  },
+  "or": {
+   "question": "ଶୁକ୍ରାଣୁର କେଉଁ ଅଂଶରେ ନ୍ୟୁକ୍ଲିୟସ୍ ଥାଏ?",
+   "options": [
+    "ମୁଣ୍ଡ",
+    "ଲାଞ୍ଜ",
+    "ଶରୀର",
+    "ନ୍ୟୁକ୍ଲିୟସ୍"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-134",
+  "subject": "Biology",
+  "en": {
+   "question": "There are many types of asexual spores. conidiospores are unicellular or multicellular spores that are released directly from the tip or side of this?",
+   "options": [
+    "ganglion",
+    "hypha",
+    "idioma",
+    "goychay"
+   ]
+  },
+  "or": {
+   "question": "ଅଲିଙ୍ଗୀ ବୀଜାଣୁର ଅନେକ ପ୍ରକାର ଅଛି। conidiospores ହେଉଛି ଏକକୋଷୀ କିମ୍ବା ବହୁକୋଷୀ ବୀଜାଣୁ ଯାହା ସିଧାସଳଖ ଏହାର କେଉଁ ଅଂଶର ଅଗ୍ରଭାଗ କିମ୍ବା ପାର୍ଶ୍ୱରୁ ନିର୍ଗତ ହୁଏ?",
+   "options": [
+    "ganglion",
+    "hypha",
+    "idioma",
+    "goychay"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-135",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What forms when nitrogen and sulfur oxides in air dissolve in rain?",
+   "options": [
+    "acid rain",
+    "carbon rain",
+    "acid snow",
+    "dioxide rain"
+   ]
+  },
+  "or": {
+   "question": "ବାୟୁରେ ଥିବା ନାଇଟ୍ରୋଜେନ୍ ଏବଂ ସଲଫର୍ ଅକ୍ସାଇଡ୍ ବର୍ଷା ପାଣିରେ ଦ୍ରବୀଭୂତ ହେଲେ କ'ଣ ଗଠିତ ହୁଏ?",
+   "options": [
+    "ଅମ୍ଳ ବର୍ଷା",
+    "କାର୍ବନ ବର୍ଷା",
+    "ଅମ୍ଳ ତୁଷାର",
+    "ଡାଇଅକ୍ସାଇଡ୍ ବର୍ଷା"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-136",
+  "subject": "Biology",
+  "en": {
+   "question": "Where do mushrooms get their energy?",
+   "options": [
+    "killing organisms",
+    "decomposing dead organisms",
+    "accumulating dead organisms",
+    "producing dead organisms"
+   ]
+  },
+  "or": {
+   "question": "ମାଶରୁମ୍‌ଗୁଡ଼ିକ ସେମାନଙ୍କ ଶକ୍ତି କୁଆଡ଼ୁ ପାଆନ୍ତି?",
+   "options": [
+    "ଜୀବମାନଙ୍କୁ ହତ୍ୟା କରି",
+    "ମୃତ ଜୀବମାନଙ୍କୁ ବିଘଟନ କରି",
+    "ମୃତ ଜୀବମାନଙ୍କୁ ସଞ୍ଚୟ କରି",
+    "ମୃତ ଜୀବମାନଙ୍କୁ ଉତ୍ପାଦନ କରି"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-137",
+  "subject": "Biology",
+  "en": {
+   "question": "What are the hormones that cause a plant to grow?",
+   "options": [
+    "pores",
+    "sporozoans",
+    "pistills",
+    "gibberellins"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ହରମୋନ୍ ଗଛକୁ ବଢ଼ିବାରେ ସାହାଯ୍ୟ କରେ?",
+   "options": [
+    "pores",
+    "sporozoans",
+    "pistils",
+    "gibberellins"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-138",
+  "subject": "Biology",
+  "en": {
+   "question": "The ileum is the last part of what digestive system organ?",
+   "options": [
+    "small intestine",
+    "esophagus",
+    "large intestine",
+    "stomach"
+   ]
+  },
+  "or": {
+   "question": "ଇଲିୟମ୍ ହେଉଛି କେଉଁ ପାଚନ ତନ୍ତ୍ର ଅଙ୍ଗର ଶେଷ ଅଂଶ?",
+   "options": [
+    "କ୍ଷୁଦ୍ରାନ୍ତ୍ର",
+    "ଗ୍ରସନୀ",
+    "ବୃହଦାନ୍ତ୍ର",
+    "ପାକସ୍ଥଳୀ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-139",
+  "subject": "Biology",
+  "en": {
+   "question": "What are the smallest structural and functional unit of all living organisms?",
+   "options": [
+    "proteins",
+    "neutrons",
+    "lipids",
+    "cells"
+   ]
+  },
+  "or": {
+   "question": "ସମସ୍ତ ଜୀବିତ ପ୍ରାଣୀଙ୍କର କ୍ଷୁଦ୍ରତମ ଗାଠନିକ ଏବଂ କାର୍ଯ୍ୟକାରୀ ଏକକ କଣ?",
+   "options": [
+    "proteins",
+    "neutrons",
+    "lipids",
+    "cells"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-140",
+  "subject": "Biology",
+  "en": {
+   "question": "Clubfoot, also known as talipes, is a congenital (present at birth) disorder of unknown cause and is the most common deformity of what?",
+   "options": [
+    "genitals",
+    "upper limb",
+    "cranium",
+    "lower limb"
+   ]
+  },
+  "or": {
+   "question": "Clubfoot, ଯାହାକୁ talipes ମଧ୍ୟ କୁହାଯାଏ, ଏହା ଏକ ଜନ୍ମଗତ (ଜନ୍ମ ସମୟରେ ଉପସ୍ଥିତ) ବେମାରୀ ଯାହାର କାରଣ ଅଜ୍ଞାତ ଅଟେ ଏବଂ ଏହା କେଉଁଠାରେ ସର୍ବାଧିକ ସାଧାରଣ ବିକୃତି ଅଟେ?",
+   "options": [
+    "ଯୌନାଙ୍ଗ",
+    "ଉପରି ଅଙ୍ଗ",
+    "କରୋଟି",
+    "ନିମ୍ନ ଅଙ୍ଗ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-141",
+  "subject": "Biology",
+  "en": {
+   "question": "Somatic cells come from the body and are not what, like sperm or eggs are?",
+   "options": [
+    "organic",
+    "spores",
+    "toxins",
+    "gametes"
+   ]
+  },
+  "or": {
+   "question": "ସୋମାଟିକ୍ କୋଷଗୁଡ଼ିକ ଶରୀରରୁ ଆସିଥାଏ ଏବଂ ଏହା ସ୍ପର୍ମ କିମ୍ବା ଅଣ୍ଡା ପରି କ'ଣ ନୁହେଁ?",
+   "options": [
+    "ଜୈବିକ",
+    "ରେଣୁ",
+    "ବିଷ",
+    "ଗ୍ୟାମେଟ୍ସ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-142",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What forms when nitrogen and oxygen combine at high temperatures?",
+   "options": [
+    "nitric acid",
+    "hydrocarbons",
+    "nitrogen oxides",
+    "calcium oxides"
+   ]
+  },
+  "or": {
+   "question": "ଉଚ୍ଚ ତାପମାତ୍ରାରେ ନାଇଟ୍ରୋଜେନ ଏବଂ ଅମ୍ଳଜାନ ମିଶିଲେ କ'ଣ ଗଠିତ ହୁଏ?",
+   "options": [
+    "ନାଇଟ୍ରିକ୍ ଏସିଡ୍",
+    "ହାଇଡ୍ରୋକାର୍ବନ",
+    "ନାଇଟ୍ରୋଜେନ ଅକ୍ସାଇଡ୍",
+    "କ୍ୟାଲସିୟମ୍ ଅକ୍ସାଇଡ୍"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-143",
+  "subject": "Physics",
+  "en": {
+   "question": "A diagram in which the numerical values of variables are represented by the height or length of lines or rectangles of equal width is called?",
+   "options": [
+    "circle graph",
+    "venn diagram",
+    "bar graph",
+    "pie chart"
+   ]
+  },
+  "or": {
+   "question": "ଯେଉଁ ଚିତ୍ରରେ ଚଳର ସାଂଖ୍ୟିକ ମୂଲ୍ୟଗୁଡ଼ିକୁ ସମାନ ପ୍ରସ୍ଥ ବିଶିଷ୍ଟ ରେଖା କିମ୍ବା ଆୟତକ୍ଷେତ୍ରର ଉଚ୍ଚତା କିମ୍ବା ଦୈର୍ଘ୍ୟ ଦ୍ୱାରା ଦର୍ଶାଯାଏ, ତାହାକୁ କଣ କୁହାଯାଏ?",
+   "options": [
+    "ବୃତ୍ତ ଗ୍ରାଫ୍",
+    "ଭେନ୍ ଚିତ୍ର",
+    "ବାର୍ ଗ୍ରାଫ୍",
+    "ପାଇ ଚାର୍ଟ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-144",
+  "subject": "Biology",
+  "en": {
+   "question": "What opens two strands of dna?",
+   "options": [
+    "adenylate",
+    "replication",
+    "helicase",
+    "chromosome"
+   ]
+  },
+  "or": {
+   "question": "DNA ର ଦୁଇଟି ସୂତ୍ରକୁ କେଉଁଟି ଖୋଲିଥାଏ?",
+   "options": [
+    "adenylate",
+    "replication",
+    "helicase",
+    "chromosome"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-145",
+  "subject": "Biology",
+  "en": {
+   "question": "What come together to create continents and supercontinents?",
+   "options": [
+    "islands",
+    "microcontinents",
+    "volcanic sediment",
+    "mountains"
+   ]
+  },
+  "or": {
+   "question": "ମହାଦେଶ ଏବଂ ଅତି-ମହାଦେଶ ସୃଷ୍ଟି କରିବା ପାଇଁ କଣ କଣ ଏକତ୍ର ମିଳିତ ହୁଏ?",
+   "options": [
+    "ଦ୍ୱୀପପୁଞ୍ଜ",
+    "କ୍ଷୁଦ୍ର ମହାଦେଶ",
+    "ଆଗ୍ନେୟ ପଲିମାଟି",
+    "ପର୍ବତ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-146",
+  "subject": "Biology",
+  "en": {
+   "question": "Most hybrids are sterile because what genetic structures are not homologous and cannot pair during meiosis?",
+   "options": [
+    "ribosomes",
+    "phenotypes",
+    "chromosomes",
+    "zygotes"
+   ]
+  },
+  "or": {
+   "question": "ଅଧିକାଂଶ ସଙ୍କର ବନ୍ଧ୍ୟା ହୋଇଥାନ୍ତି କାରଣ କେଉଁ ଜେନେଟିକ୍ ଗଠନଗୁଡ଼ିକ ସମଜାତୀୟ ନୁହଁନ୍ତି ଏବଂ ମିଓସିସ୍ ସମୟରେ ଯୋଡ଼ି ହୋଇପାରନ୍ତି ନାହିଁ?",
+   "options": [
+    "ରାଇବୋଜୋମ୍",
+    "ଫିନୋଟାଇପ୍",
+    "କ୍ରୋମୋଜୋମ୍",
+    "ଜାଇଗୋଟ୍"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-147",
+  "subject": "Biology",
+  "en": {
+   "question": "Vultures, raccoons and blowflies are examples of what?",
+   "options": [
+    "scavengers",
+    "predator",
+    "consumer",
+    "producer"
+   ]
+  },
+  "or": {
+   "question": "ଶାଗୁଆ, ରାକୁନ ଏବଂ ବ୍ଲୋଫ୍ଲାଇଗୁଡ଼ିକ କିସର ଉଦାହରଣ?",
+   "options": [
+    "ସ୍କାଭେଞ୍ଜର (ମୃତଭୋଜୀ)",
+    "ଶିକାରୀ",
+    "ଉପଭୋକ୍ତା",
+    "ଉତ୍ପାଦକ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-148",
+  "subject": "Biology",
+  "en": {
+   "question": "What are classified by climatic factors and types of primary producers?",
+   "options": [
+    "equivalent biomes",
+    "terrestrial biomes",
+    "old biomes",
+    "fossil biomes"
+   ]
+  },
+  "or": {
+   "question": "ଜଳବାୟୁ କାରକ ଏବଂ ପ୍ରାଥମିକ ଉତ୍ପାଦକଙ୍କ ପ୍ରକାର ଅନୁସାରେ କେଉଁଟି ବର୍ଗୀକରଣ କରାଯାଏ?",
+   "options": [
+    "ସମାନ ବାୟୋମ୍",
+    "ସ୍ଥଳଜ ବାୟୋମ୍",
+    "ପୁରୁଣା ବାୟୋମ୍",
+    "ଜୀବାଶ୍ମ ବାୟୋମ୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-149",
+  "subject": "Biology",
+  "en": {
+   "question": "All organisms can be classified into one of three of this least specific grouping?",
+   "options": [
+    "phlylum",
+    "aspects",
+    "species",
+    "domains"
+   ]
+  },
+  "or": {
+   "question": "ସମସ୍ତ ଜୀବଙ୍କୁ ନିମ୍ନଲିଖିତ ତିନୋଟି ମଧ୍ୟରୁ ଗୋଟିଏ ଅତି କମ୍ ନିର୍ଦ୍ଦିଷ୍ଟ ବର୍ଗୀକରଣରେ ବର୍ଗୀକୃତ କରାଯାଇପାରିବ?",
+   "options": [
+    "phlylum",
+    "aspects",
+    "species",
+    "domains"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-150",
+  "subject": "Biology",
+  "en": {
+   "question": "What artery takes blood to the brain?",
+   "options": [
+    "coronary",
+    "carotid",
+    "veins",
+    "pulmonary"
+   ]
+  },
+  "or": {
+   "question": "ମସ୍ତିଷ୍କକୁ ରକ୍ତ ନେଇଯାଉଥିବା ଧମନୀ କେଉଁଟି?",
+   "options": [
+    "coronary",
+    "carotid",
+    "veins",
+    "pulmonary"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-151",
+  "subject": "Physics",
+  "en": {
+   "question": "The bohr model works only for which atom?",
+   "options": [
+    "helium",
+    "hydrogen",
+    "carbon",
+    "boron"
+   ]
+  },
+  "or": {
+   "question": "ବୋର ମଡେଲ କେବଳ କେଉଁ ପରମାଣୁ ପାଇଁ ପ୍ରଯୁଜ୍ୟ?",
+   "options": [
+    "ହିଲିୟମ୍",
+    "ହାଇଡ୍ରୋଜେନ୍",
+    "କାର୍ବନ",
+    "ବୋରନ୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-152",
+  "subject": "Biology",
+  "en": {
+   "question": "What holds together adenine and thymine?",
+   "options": [
+    "covalent bonds",
+    "hydrogen bonds",
+    "potassium bonds",
+    "helium bonds"
+   ]
+  },
+  "or": {
+   "question": "ଆଡେନିନ୍ ଏବଂ ଥାଇମିନ୍‌କୁ କଣ ଏକତ୍ର ଧରି ରଖେ?",
+   "options": [
+    "ସହସଂଯୋଜକ ବନ୍ଧନ",
+    "ହାଇଡ୍ରୋଜେନ୍ ବନ୍ଧନ",
+    "ପୋଟାସିୟମ୍ ବନ୍ଧନ",
+    "ହିଲିୟମ୍ ବନ୍ଧନ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-153",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Approximately 20% of the atmosphere is made of which element?",
+   "options": [
+    "hydrogen",
+    "carbon",
+    "oxygen",
+    "nitrogen"
+   ]
+  },
+  "or": {
+   "question": "ବାୟୁମଣ୍ଡଳର ପ୍ରାୟ 20% କେଉଁ ମୌଳିକ ଦ୍ୱାରା ଗଠିତ?",
+   "options": [
+    "ହାଇଡ୍ରୋଜେନ",
+    "କାର୍ବନ",
+    "ଅମ୍ଳଜାନ",
+    "ନାଇଟ୍ରୋଜେନ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-154",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Compound forms when atoms of nonmetals form molecules that are held together by what?",
+   "options": [
+    "covalent bonds",
+    "magnetic bonds",
+    "dissonance bonds",
+    "phenotype bonds"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ ଅଣୁଗଠନ ପାଇଁ ଅଧାତୁ ପରମାଣୁଗୁଡ଼ିକ ମିଳିତ ହୁଅନ୍ତି, ସେତେବେଳେ ସେମାନେ କେଉଁ ବନ୍ଧନ ଦ୍ୱାରା ଏକତ୍ର ଧାରଣ ହୋଇଥାଆନ୍ତି?",
+   "options": [
+    "ସହସଂଯୋଜକ ବନ୍ଧନ",
+    "ଚୁମ୍ବକୀୟ ବନ୍ଧନ",
+    "ବିସଙ୍ଗତି ବନ୍ଧନ",
+    "ଫେନୋଟାଇପ୍ ବନ୍ଧନ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-155",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Which property of diamond makes it so hard?",
+   "options": [
+    "chemical bonds",
+    "non-covalent bonds",
+    "carbon bonds",
+    "metal-metal bonds"
+   ]
+  },
+  "or": {
+   "question": "ହୀରାକୁ ଏତେ କଠିନ କରୁଥିବା ଗୁଣଟି କ'ଣ?",
+   "options": [
+    "ରାସାୟନିକ ବନ୍ଧନ",
+    "ଅଣ-ସହସଂଯୋଜକ ବନ୍ଧନ",
+    "କାର୍ବନ ବନ୍ଧନ",
+    "ଧାତୁ-ଧାତୁ ବନ୍ଧନ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-157",
+  "subject": "Biology",
+  "en": {
+   "question": "The bony socket that houses the eyeball and associated muscles is called?",
+   "options": [
+    "cavity",
+    "glenoid fossa",
+    "orbit",
+    "acetabulum"
+   ]
+  },
+  "or": {
+   "question": "ଯେଉଁ ଅସ୍ଥିମୟ ଗର୍ତ୍ତରେ ଚକ୍ଷୁଗୋଲକ ଏବଂ ସମ୍ପୃକ୍ତ ମାଂସପେଶୀଗୁଡ଼ିକ ରହିଥାଏ, ତାହାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "cavity",
+    "glenoid fossa",
+    "orbit",
+    "acetabulum"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-158",
+  "subject": "Biology",
+  "en": {
+   "question": "Where does the energy produced by plants come from?",
+   "options": [
+    "evaporation",
+    "animals",
+    "sunlight",
+    "groundwater"
+   ]
+  },
+  "or": {
+   "question": "ଉଦ୍ଭିଦ ଦ୍ୱାରା ଉତ୍ପାଦିତ ଶକ୍ତି କେଉଁଠାରୁ ଆସେ?",
+   "options": [
+    "ବାଷ୍ପୀକରଣ",
+    "ଜନ୍ତୁ",
+    "ସୂର୍ଯ୍ୟକିରଣ",
+    "ଭୂଗର୍ଭଜଳ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-159",
+  "subject": "Biology",
+  "en": {
+   "question": "Humans cannot digest what primary structural material of plants, which is one of the most abundant organic substances on earth?",
+   "options": [
+    "carbonate",
+    "sulfur",
+    "cellulose",
+    "zinc"
+   ]
+  },
+  "or": {
+   "question": "ମାନବ ଶରୀର ଉଦ୍ଭିଦର କେଉଁ ମୁଖ୍ୟ ଗାଠନିକ ପଦାର୍ଥକୁ ହଜମ କରିପାରେ ନାହିଁ, ଯାହା ପୃଥିବୀର ସର୍ବାଧିକ ପ୍ରଚୁର ଜୈବିକ ପଦାର୍ଥ ମଧ୍ୟରୁ ଅଟେ?",
+   "options": [
+    "କାର୍ବୋନେଟ୍",
+    "ସଲଫର୍",
+    "ସେଲୁଲୋଜ୍",
+    "ଜିଙ୍କ୍"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-160",
+  "subject": "Biology",
+  "en": {
+   "question": "The cell walls of what organisms are strengthened by chitin, unlike plant cell walls, which contain cellulose?",
+   "options": [
+    "yeast",
+    "virus",
+    "bacterium",
+    "fungi"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ଜୀବଙ୍କର କୋଷ ଭିତ୍ତି ଚିଟିନ ଦ୍ୱାରା ଶକ୍ତିଶାଳୀ ହୋଇଥାଏ, ଯାହା ଉଦ୍ଭିଦ କୋଷ ଭିତ୍ତି ଯେଉଁଥିରେ ସେଲୁଲୋଜ ଥାଏ ତାହାଠାରୁ ଭିନ୍ନ?",
+   "options": [
+    "ଇଷ୍ଟ",
+    "ଭାଇରସ୍",
+    "ବ୍ୟାକ୍ଟେରିଆ",
+    "ଫଙ୍ଗସ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-161",
+  "subject": "Physics",
+  "en": {
+   "question": "What three parts is the earth divided into?",
+   "options": [
+    "troposphere, atomosphere, xerosphere",
+    "crust, mantle, core",
+    "oceans, land, air",
+    "crust, core, magma"
+   ]
+  },
+  "or": {
+   "question": "ପୃଥିବୀକୁ କେଉଁ ତିନୋଟି ଭାଗରେ ବିଭକ୍ତ କରାଯାଇଛି?",
+   "options": [
+    "ଟ୍ରୋପୋସ୍ଫିୟର, ଆଟମୋସ୍ଫିୟର, ଜେରୋସ୍ଫିୟର",
+    "ଭୂତ୍ୱକ୍, ମେଣ୍ଟଲ୍, କୋର୍",
+    "ମହାସାଗର, ସ୍ଥଳଭାଗ, ବାୟୁ",
+    "ଭୂତ୍ୱକ୍, କୋର୍, ମ୍ୟାଗ୍ମା"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-162",
+  "subject": "Physics",
+  "en": {
+   "question": "Ac is better than dc for doing what?",
+   "options": [
+    "cooking electrcal energy",
+    "stopping electrical ebergy",
+    "storing electrical energy",
+    "transporting electrcal energy"
+   ]
+  },
+  "or": {
+   "question": "AC କୁହନ୍ତୁ କି DC ତୁଳନାରେ କେଉଁ କାମ ପାଇଁ ଉତ୍ତମ?",
+   "options": [
+    "ରନ୍ଧନ ବୈଦ୍ୟୁତିକ ଶକ୍ତି",
+    "ବୈଦ୍ୟୁତିକ ଶକ୍ତିକୁ ରୋକିବା",
+    "ବୈଦ୍ୟୁତିକ ଶକ୍ତି ସଞ୍ଚୟ କରିବା",
+    "ବୈଦ୍ୟୁତିକ ଶକ୍ତି ପରିବହନ କରିବା"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-163",
+  "subject": "Biology",
+  "en": {
+   "question": "What arises due to crossing over, independent assortment, and the random union of gametes?",
+   "options": [
+    "susceptible variation",
+    "genetic variation",
+    "recessive variation",
+    "alternative variation"
+   ]
+  },
+  "or": {
+   "question": "କ୍ରସିଂ ଓଭର, ସ୍ୱାଧୀନ ବିଭାଜନ ଏବଂ ଗ୍ୟାମେଟ୍‌ର ଯାଦୃଚ୍ଛିକ ମିଳନ ଫଳରେ କ'ଣ ସୃଷ୍ଟି ହୁଏ?",
+   "options": [
+    "ସମ୍ବେଦନଶୀଳ ପାର୍ଥକ୍ୟ",
+    "ଜେନେଟିକ୍ ପାର୍ଥକ୍ୟ",
+    "ଅପ୍ରଭାବୀ ପାର୍ଥକ୍ୟ",
+    "ବିକଳ୍ପ ପାର୍ଥକ୍ୟ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-164",
+  "subject": "Biology",
+  "en": {
+   "question": "Myofibrils are long cylindrical structures that lie parallel to and run the entire length of what fibers?",
+   "options": [
+    "heart muscle fibers",
+    "uplift muscle fibers",
+    "luminous muscle fibers",
+    "skeletal muscle fibers"
+   ]
+  },
+  "or": {
+   "question": "ମାୟୋଫାଇବ୍ରିଲ୍ ଗୁଡ଼ିକ ହେଉଛି ଲମ୍ବା ସିଲିଣ୍ଡରାକାର ଗଠନ ଯାହା କେଉଁ ତନ୍ତୁ ସହିତ ସମାନ୍ତରାଳ ଭାବରେ ରହିଥାଏ ଏବଂ ଏହାର ସମ୍ପୂର୍ଣ୍ଣ ଦୈର୍ଘ୍ୟ ବ୍ୟାପୀ ଥାଏ?",
+   "options": [
+    "ହୃଦପେଶୀ ତନ୍ତୁ",
+    "ଉତ୍ଥାପକ ପେଶୀ ତନ୍ତୁ",
+    "ଆଲୋକମୟ ପେଶୀ ତନ୍ତୁ",
+    "କଙ୍କାଳ ପେଶୀ ତନ୍ତୁ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-165",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Hydrogen atoms form only one covalent bond because they have only one have one of what to pair with it?",
+   "options": [
+    "modular electron",
+    "loops electron",
+    "Water electron",
+    "valence electron"
+   ]
+  },
+  "or": {
+   "question": "ହାଇଡ୍ରୋଜେନ ପରମାଣୁ କେବଳ ଗୋଟିଏ ସହସଂଯୋଜକ ବନ୍ଧ ଗଠନ କରନ୍ତି କାରଣ ସେମାନଙ୍କର ଏହା ସହିତ ଯୋଡ଼ି ହେବା ପାଇଁ କେବଳ ଗୋଟିଏ କ'ଣ ଥାଏ?",
+   "options": [
+    "modular electron",
+    "loops electron",
+    "Water electron",
+    "valence electron"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-166",
+  "subject": "Chemistry",
+  "en": {
+   "question": "The ionic end of a detergent can either be a sulfate or what?",
+   "options": [
+    "sulfonate",
+    "phosphate",
+    "calcite",
+    "molecule"
+   ]
+  },
+  "or": {
+   "question": "ଡିଟରଜେଣ୍ଟର ଆୟନିକ ପ୍ରାନ୍ତଟି ହୁଏତ ସଲଫେଟ୍ କିମ୍ବା କ'ଣ ହୋଇପାରେ?",
+   "options": [
+    "ସଲଫୋନେଟ୍",
+    "ଫସଫେଟ୍",
+    "କାଲସାଇଟ୍",
+    "ଅଣୁ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-167",
+  "subject": "Biology",
+  "en": {
+   "question": "The inside of the small intestine has many folds, called villi. microvilli are lined with blood vessels as well as lymphatic vessels. the inside of the small intestine is called this?",
+   "options": [
+    "porous",
+    "osmotic",
+    "lumen",
+    "reticular"
+   ]
+  },
+  "or": {
+   "question": "କ୍ଷୁଦ୍ରାନ୍ତ୍ରର ଭିତର ଭାଗରେ ଅନେକ ଭାଜ ରହିଛି, ଯାହାକୁ ଭିଲାଇ (villi) କୁହାଯାଏ । ମାଇକ୍ରୋଭିଲାଇ (microvilli) ରକ୍ତନାଳୀ ଏବଂ ଲସିକା ନାଳୀ ସହିତ ଆସ୍ତରଣ କରାଯାଇଛି । କ୍ଷୁଦ୍ରାନ୍ତ୍ରର ଭିତର ଭାଗକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "porous",
+    "osmotic",
+    "lumen",
+    "reticular"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-168",
+  "subject": "Biology",
+  "en": {
+   "question": "Why do fish have short esophaguses?",
+   "options": [
+    "no mouths",
+    "big tail",
+    "no intestines",
+    "no lungs"
+   ]
+  },
+  "or": {
+   "question": "ମାଛମାନଙ୍କର କାହିଁକି ଛୋଟ ଖାଦ୍ୟନଳୀ ଥାଏ?",
+   "options": [
+    "ପାଟି ନାହିଁ",
+    "ବଡ଼ ଲାଞ୍ଜ",
+    "ଆନ୍ତ୍ରିକ ନାହିଁ",
+    "ଫୁସଫୁସ ନାହିଁ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-169",
+  "subject": "Biology",
+  "en": {
+   "question": "What broad animal group is thought to have evolved from theropod dinosaurs around 150 million years ago?",
+   "options": [
+    "insects",
+    "birds",
+    "reptiles",
+    "mammals"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରାୟ ୧୫୦ ନିୟୁତ ବର୍ଷ ପୂର୍ବେ ଥେରୋପୋଡ୍ ଡାଇନୋସରଙ୍କଠାରୁ କେଉଁ ବୃହତ୍ ପ୍ରାଣୀ ଗୋଷ୍ଠୀ ବିବର୍ତ୍ତିତ ହୋଇଥିବା ବିଶ୍ୱାସ କରାଯାଏ?",
+   "options": [
+    "କୀଟ",
+    "ପକ୍ଷୀ",
+    "ସରୀସୃପ",
+    "ସ୍ତନ୍ୟପାୟୀ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-170",
+  "subject": "Biology",
+  "en": {
+   "question": "During evolution, something happened to increase the size of what organ in humans, relative to that of the chimpanzee?",
+   "options": [
+    "brain",
+    "stomach",
+    "liver",
+    "lung"
+   ]
+  },
+  "or": {
+   "question": "ବିବର୍ତ୍ତନ ସମୟରେ, ମାନବଙ୍କ କେଉଁ ଅଙ୍ଗର ଆକାର ଚିମ୍ପାଞ୍ଜିଙ୍କ ତୁଳନାରେ ବୃଦ୍ଧି ପାଇଥିଲା?",
+   "options": [
+    "ମସ୍ତିଷ୍କ",
+    "ପାକସ୍ଥଳୀ",
+    "ଯକୃତ",
+    "ଫୁସଫୁସ୍"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-171",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the protein in red blood cells which transports oxygen around the body?",
+   "options": [
+    "hydrogen",
+    "hemoglobin",
+    "plasma",
+    "hematocrit"
+   ]
+  },
+  "or": {
+   "question": "ଲାଲ ରକ୍ତ କଣିକାରେ ଥିବା ସେହି ପ୍ରୋଟିନ୍ କେଉଁଟି ଯାହା ଶରୀରରେ ଅମ୍ଳଜାନ ପରିବହନ କରେ?",
+   "options": [
+    "ହାଇଡ୍ରୋଜେନ୍",
+    "ହିମୋଗ୍ଲୋବିନ୍",
+    "ପ୍ଲାଜ୍ମା",
+    "ହେମାଟୋକ୍ରିଟ୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-172",
+  "subject": "Physics",
+  "en": {
+   "question": "The glass hydrometer is filled with air and weighted with lead at the bottom. it floats highest in the densest fluids and has been calibrated and labeled so that you can read this from it?",
+   "options": [
+    "volume",
+    "density",
+    "specific gravity",
+    "mass"
+   ]
+  },
+  "or": {
+   "question": "କାଚ ହାଇଡ୍ରୋମିଟରଟି ବାୟୁରେ ପୂର୍ଣ୍ଣ ଏବଂ ତଳ ଭାଗରେ ସୀସା ଦ୍ୱାରା ଓଜନିଆ କରାଯାଇଛି। ଏହା ସବୁଠାରୁ ଘନ ତରଳ ପଦାର୍ଥରେ ସର୍ବାଧିକ ଉପରେ ଭାସେ ଏବଂ ଏହାକୁ କ୍ୟାଲିବ୍ରେଟ୍ ଏବଂ ଲେବଲ୍ କରାଯାଇଛି ଯେପରିକି ଆପଣ ଏହାରୁ ପଢ଼ିପାରିବେ?",
+   "options": [
+    "ଆୟତନ",
+    "ଘନତ୍ୱ",
+    "ନିର୍ଦ୍ଦିଷ୍ଟ ମାଧ୍ୟାକର୍ଷଣ",
+    "ବସ୍ତୁତ୍ୱ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-173",
+  "subject": "Biology",
+  "en": {
+   "question": "What system provides a major route for heat flow between the interior and exterior of the body?",
+   "options": [
+    "the circulatory system",
+    "respiratory system",
+    "excretory system",
+    "nervous system"
+   ]
+  },
+  "or": {
+   "question": "ଶରୀରର ଅଭ୍ୟନ୍ତର ଏବଂ ବାହ୍ୟ ପରିବେଶ ମଧ୍ୟରେ ତାପ ପ୍ରବାହ ପାଇଁ ଏକ ପ୍ରମୁଖ ମାର୍ଗ ପ୍ରଦାନ କରୁଥିବା ତନ୍ତ୍ର କେଉଁଟି?",
+   "options": [
+    "ରକ୍ତ ସଞ୍ଚାଳନ ତନ୍ତ୍ର",
+    "ଶ୍ୱାସକ୍ରିୟା ତନ୍ତ୍ର",
+    "ରେଚନ ତନ୍ତ୍ର",
+    "ସ୍ନାୟୁ ତନ୍ତ୍ର"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-174",
+  "subject": "Biology",
+  "en": {
+   "question": "Organs involved in digestion that do not have food pass through them are called?",
+   "options": [
+    "layer organs",
+    "bypass organs",
+    "vestigial organs",
+    "accessory organs"
+   ]
+  },
+  "or": {
+   "question": "ପାଚନରେ ସଂପୃକ୍ତ ଅଙ୍ଗଗୁଡ଼ିକ ଯେଉଁଥିରେ ଖାଦ୍ୟ ଗତି କରେ ନାହିଁ, ସେଗୁଡ଼ିକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "layer organs",
+    "bypass organs",
+    "vestigial organs",
+    "accessory organs"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-175",
+  "subject": "Biology",
+  "en": {
+   "question": "At a synapse, what objects are released to carry a nerve impulse from one neuron to the next?",
+   "options": [
+    "viruses",
+    "receptors",
+    "neurotransmitters",
+    "microorganisms"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ସିନାପ୍ସରେ, ଗୋଟିଏ ନିଉରୋନରୁ ପରବର୍ତ୍ତୀ ନିଉରୋନକୁ ସ୍ନାୟୁ ପ୍ରବେଗ ବହନ କରିବା ପାଇଁ କେଉଁ ବସ୍ତୁଗୁଡ଼ିକ ନିର୍ଗତ ହୁଏ?",
+   "options": [
+    "ଭାଇରସ୍",
+    "ରିସେପ୍ଟର",
+    "ନିଉରୋଟ୍ରାନ୍ସମିଟର",
+    "ଅଣୁଜୀବ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-176",
+  "subject": "Biology",
+  "en": {
+   "question": "All cells have a jellylike substance in which subcellular components are suspended. what is that substance?",
+   "options": [
+    "glycerol",
+    "plasma",
+    "cortisol",
+    "cytosol"
+   ]
+  },
+  "or": {
+   "question": "ସମସ୍ତ କୋଷରେ ଏକ ଜେଲି ପରି ପଦାର୍ଥ ଥାଏ ଯେଉଁଥିରେ କୋଷୀୟ ଉପାଦାନଗୁଡ଼ିକ ଭାସମାନ ଥାଆନ୍ତି । ସେହି ପଦାର୍ଥଟି କ'ଣ?",
+   "options": [
+    "glycerol",
+    "plasma",
+    "cortisol",
+    "cytosol"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-177",
+  "subject": "Physics",
+  "en": {
+   "question": "In physics, when one subtracts the frictional force from the applied force what is the result?",
+   "options": [
+    "net force",
+    "quarter force",
+    "kinetic force",
+    "rolled force"
+   ]
+  },
+  "or": {
+   "question": "ପଦାର୍ଥ ବିଜ୍ଞାନରେ, ଯେତେବେଳେ କୌଣସି ବସ୍ତୁ ଉପରେ ପ୍ରୟୋଗ କରାଯାଇଥିବା ବଳରୁ ଘର୍ଷଣ ବଳକୁ ବିୟୋଗ କରାଯାଏ, ସେତେବେଳେ ଫଳାଫଳ କ'ଣ ହୁଏ?",
+   "options": [
+    "ନିଟ୍ ବଳ (net force)",
+    "କ୍ୱାର୍ଟର ବଳ",
+    "ଗତିଜ ବଳ",
+    "ରୋଲ୍ଡ ବଳ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-178",
+  "subject": "Physics",
+  "en": {
+   "question": "What is the term for the force that brings objects toward the earth?",
+   "options": [
+    "centrifugal",
+    "weight",
+    "light",
+    "gravity"
+   ]
+  },
+  "or": {
+   "question": "ପୃଥିବୀ ଆଡକୁ ବସ୍ତୁକୁ ଆକର୍ଷିତ କରୁଥିବା ବଳର ନାମ କ'ଣ?",
+   "options": [
+    "ଅପକେନ୍ଦ୍ରୀ",
+    "ଓଜନ",
+    "ଆଲୋକ",
+    "ମାଧ୍ୟାକର୍ଷଣ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-179",
+  "subject": "Physics",
+  "en": {
+   "question": "Skyscrapers and other large structures built on soft ground must be anchored to what, located below the ground surface?",
+   "options": [
+    "water table",
+    "groundwater",
+    "bedrock",
+    "ocean floor"
+   ]
+  },
+  "or": {
+   "question": "ମୃଦୁ ମାଟି ଉପରେ ନିର୍ମିତ ଗଗନଚୁମ୍ବୀ ଅଟ୍ଟାଳିକା ଏବଂ ଅନ୍ୟାନ୍ୟ ବୃହତ୍ କାଠାମୋଗୁଡ଼ିକୁ ଭୂପୃଷ୍ଠ ତଳେ ଥିବା କେଉଁ ବସ୍ତୁ ସହିତ ସଂଯୋଗ କରିବା ଆବଶ୍ୟକ?",
+   "options": [
+    "ଜଳସ୍ତର",
+    "ଭୂଗର୍ଭ ଜଳ",
+    "ଶିଳାସ୍ତର (bedrock)",
+    "ମହାସାଗର ତଳ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-180",
+  "subject": "Biology",
+  "en": {
+   "question": "When your brain senses that your body temperature is increasing, it sends messages to the blood vessels in the skin to increase in what?",
+   "options": [
+    "weight",
+    "height",
+    "diameter",
+    "surface"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ ଆପଣଙ୍କ ମସ୍ତିଷ୍କ ଅନୁଭବ କରେ ଯେ ଆପଣଙ୍କ ଶରୀରର ତାପମାତ୍ରା ବୃଦ୍ଧି ପାଉଛି, ସେତେବେଳେ ଏହା ଚର୍ମରେ ଥିବା ରକ୍ତ ନଳୀଗୁଡ଼ିକୁ କେଉଁଥିରେ ବୃଦ୍ଧି କରିବାକୁ ସନ୍ଦେଶ ପଠାଏ?",
+   "options": [
+    "ଓଜନ",
+    "ଉଚ୍ଚତା",
+    "ବ୍ୟାସ",
+    "ପୃଷ୍ଠତଳ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-181",
+  "subject": "Biology",
+  "en": {
+   "question": "Ingestion and propulsion are the first two steps in which process that describes how humans process and consume food?",
+   "options": [
+    "regeneration",
+    "absorption",
+    "respiration",
+    "digestion"
+   ]
+  },
+  "or": {
+   "question": "ଗ୍ରହଣ ଏବଂ ପ୍ରଣୋଦନ ମନୁଷ୍ୟ କିପରି ଖାଦ୍ୟ ଗ୍ରହଣ ଏବଂ ପ୍ରକ୍ରିୟାକରଣ କରେ ତାହା ବର୍ଣ୍ଣନା କରୁଥିବା କେଉଁ ପ୍ରକ୍ରିୟାର ପ୍ରଥମ ଦୁଇଟି ପଦକ୍ଷେପ ଅଟେ?",
+   "options": [
+    "ପୁନରୁତ୍ପାଦନ",
+    "ଶୋଷଣ",
+    "ଶ୍ୱସନ",
+    "ପାଚନ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-182",
+  "subject": "Biology",
+  "en": {
+   "question": "Which fish has a round sucker used to suck the blood of other fish?",
+   "options": [
+    "abalone",
+    "lamprey",
+    "shark",
+    "moray"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ମାଛର ଅନ୍ୟ ମାଛଙ୍କ ରକ୍ତ ଶୋଷିବା ପାଇଁ ଏକ ଗୋଲାକାର ଚୁଷକ ଅଙ୍ଗ ରହିଛି?",
+   "options": [
+    "ଆବାଲୋନ",
+    "ଲାମ୍ପ୍ରେ",
+    "ହାଙ୍ଗର",
+    "ମୋରେ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-183",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What type of change is undergone when the physical properties of a substance are changed?",
+   "options": [
+    "thermal",
+    "genetic",
+    "atmospheric",
+    "physical"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ କୌଣସି ପଦାର୍ଥର ଭୌତିକ ଧର୍ମ ପରିବର୍ତ୍ତିତ ହୁଏ, ସେତେବେଳେ କେଉଁ ପ୍ରକାରର ପରିବର୍ତ୍ତନ ଘଟେ?",
+   "options": [
+    "ତାପଜ",
+    "ଜେନେଟିକ୍",
+    "ବାୟୁମଣ୍ଡଳୀୟ",
+    "ଭୌତିକ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-184",
+  "subject": "Biology",
+  "en": {
+   "question": "Digestive enzymes are released, or secreted, by the organs of which body system?",
+   "options": [
+    "nervous system",
+    "endocrine system",
+    "digestive system",
+    "urinary system"
+   ]
+  },
+  "or": {
+   "question": "ପାଚକ ଏନଜାଇମ୍ ଗୁଡ଼ିକ ଶରୀରର କେଉଁ ତନ୍ତ୍ରର ଅଙ୍ଗ ଦ୍ୱାରା ନିର୍ଗତ ବା କ୍ଷରିତ ହୁଏ?",
+   "options": [
+    "ସ୍ନାୟୁ ତନ୍ତ୍ର",
+    "ଅନ୍ତଃକ୍ଷରା ତନ୍ତ୍ର",
+    "ପାଚକ ତନ୍ତ୍ର",
+    "ମୂତ୍ର ତନ୍ତ୍ର"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-185",
+  "subject": "Biology",
+  "en": {
+   "question": "When water is aerated it can provide a plant's roots with what gas for cellular respiration?",
+   "options": [
+    "nitrogen",
+    "carbon",
+    "carbon dioxide",
+    "oxygen"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ ଜଳକୁ ବାୟୁଯୁକ୍ତ କରାଯାଏ, ଏହା ଉଦ୍ଭିଦର ମୂଳକୁ କୋଷୀୟ ଶ୍ୱସନ ପାଇଁ କେଉଁ ଗ୍ୟାସ୍ ଯୋଗାଇଥାଏ?",
+   "options": [
+    "ନାଇଟ୍ରୋଜେନ",
+    "କାର୍ବନ",
+    "କାର୍ବନ ଡାଇଅକ୍ସାଇଡ୍",
+    "ଅମ୍ଳଜାନ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-186",
+  "subject": "Biology",
+  "en": {
+   "question": "Where on a jellyfish is the mouth opening located?",
+   "options": [
+    "underside",
+    "left side",
+    "top",
+    "right side"
+   ]
+  },
+  "or": {
+   "question": "ଜେଲିଫିଶର ମୁଖ ଛିଦ୍ର କେଉଁଠାରେ ଅବସ୍ଥିତ?",
+   "options": [
+    "ତଳ ପାର୍ଶ୍ୱ",
+    "ବାମ ପାର୍ଶ୍ୱ",
+    "ଉପର",
+    "ଡାହାଣ ପାର୍ଶ୍ୱ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-187",
+  "subject": "Biology",
+  "en": {
+   "question": "Calcium ion is an example of what kind of messenger?",
+   "options": [
+    "first",
+    "second",
+    "third",
+    "fourth"
+   ]
+  },
+  "or": {
+   "question": "କ୍ୟାଲସିୟମ୍ ଆୟନ କେଉଁ ପ୍ରକାରର ବାର୍ତ୍ତାବାହକର ଏକ ଉଦାହରଣ?",
+   "options": [
+    "ପ୍ରଥମ",
+    "ଦ୍ୱିତୀୟ",
+    "ତୃତୀୟ",
+    "ଚତୁର୍ଥ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-188",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Aspirin and ibuprofen reduce pain by inhibiting the synthesis of what?",
+   "options": [
+    "lipids",
+    "prostaglandins",
+    "hormones",
+    "triglycerides"
+   ]
+  },
+  "or": {
+   "question": "ଆସ୍ପିରିନ୍ ଏବଂ ଆଇବୁପ୍ରୋଫେନ୍ କେଉଁଥିର ସଂଶ୍ଲେଷଣକୁ ଅବରୋଧ କରି ଯନ୍ତ୍ରଣା ହ୍ରାସ କରନ୍ତି?",
+   "options": [
+    "ଲିପିଡ୍",
+    "ପ୍ରୋଷ୍ଟାଗ୍ଲାଣ୍ଡିନ୍",
+    "ହରମୋନ୍",
+    "ଟ୍ରାଇଗ୍ଲିସେରାଇଡ୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-189",
+  "subject": "Physics",
+  "en": {
+   "question": "What unit do astronomers use to describe distances in space?",
+   "options": [
+    "light years",
+    "quantum years",
+    "light months",
+    "gravity years"
+   ]
+  },
+  "or": {
+   "question": "ମହାକାଶରେ ଥିବା ଦୂରତା ବର୍ଣ୍ଣନା କରିବା ପାଇଁ ଜ୍ୟୋତିର୍ବିଜ୍ଞାନୀମାନେ କେଉଁ ଏକକ ବ୍ୟବହାର କରନ୍ତି?",
+   "options": [
+    "ଆଲୋକ ବର୍ଷ",
+    "କ୍ୱାଣ୍ଟମ୍ ବର୍ଷ",
+    "ଆଲୋକ ମାସ",
+    "ମାଧ୍ୟାକର୍ଷଣ ବର୍ଷ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-190",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the process by which water moves through semi-permeable membranes from one part of the body to another?",
+   "options": [
+    "electrolysis",
+    "diffusion",
+    "mitosis",
+    "osmosis"
+   ]
+  },
+  "or": {
+   "question": "ଶରୀରର ଗୋଟିଏ ଅଂଶରୁ ଅନ୍ୟ ଅଂଶକୁ ଅର୍ଦ୍ଧ-ପାରଗ ଝିଲ୍ଲୀ ମାଧ୍ୟମରେ ଜଳ ଗତି କରିବା ପ୍ରକ୍ରିୟାଟି କ'ଣ?",
+   "options": [
+    "ଇଲେକ୍ଟ୍ରୋଲିସିସ୍",
+    "ଡିଫ୍ୟୁଜନ୍",
+    "ମାଇଟୋସିସ୍",
+    "ଅସ୍ମୋସିସ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-191",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the phenotypic range of a particular genotype called?",
+   "options": [
+    "norm of reaction",
+    "natural selection",
+    "range of motion",
+    "diversity"
+   ]
+  },
+  "or": {
+   "question": "ଗୋଟିଏ ନିର୍ଦ୍ଦିଷ୍ଟ ଜିନୋଟାଇପ୍‌ର ଫିନୋଟାଇପିକ୍ ପରିସରକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "norm of reaction",
+    "natural selection",
+    "range of motion",
+    "diversity"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-192",
+  "subject": "Biology",
+  "en": {
+   "question": "What cells are the basis of nervous tissue?",
+   "options": [
+    "osteoclasts",
+    "neurons",
+    "erythrocytes",
+    "lipocytes"
+   ]
+  },
+  "or": {
+   "question": "ସ୍ନାୟୁ କଳାର ମୂଳଭୂତ କୋଷଗୁଡ଼ିକ କ'ଣ?",
+   "options": [
+    "ଅଷ୍ଟିଓକ୍ଲାଷ୍ଟ",
+    "ନ୍ୟୁରନ",
+    "ଇରିଥ୍ରୋସାଇଟ୍",
+    "ଲିପୋସାଇଟ୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-193",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Pure carbon can exist in different forms, depending on how its atoms are arranged. the forms include diamond, graphite, and what else?",
+   "options": [
+    "lead",
+    "calcites",
+    "fullerenes",
+    "ligands"
+   ]
+  },
+  "or": {
+   "question": "ବିଶୁଦ୍ଧ କାର୍ବନ ଏହାର ପରମାଣୁଗୁଡ଼ିକ କିପରି ସଜ୍ଜିତ ହୋଇଛି ତାହା ଉପରେ ନିର୍ଭର କରି ବିଭିନ୍ନ ରୂପରେ ରହିପାରେ । ଏହି ରୂପଗୁଡ଼ିକ ମଧ୍ୟରେ ହୀରା, ଗ୍ରାଫାଇଟ୍ ଏବଂ ଆଉ କ'ଣ ଅନ୍ତର୍ଭୁକ୍ତ?",
+   "options": [
+    "ଲେଡ୍",
+    "କାଲସାଇଟ୍",
+    "ଫୁଲେରିନ୍",
+    "ଲିଗାଣ୍ଡ୍"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-194",
+  "subject": "Biology",
+  "en": {
+   "question": "Which cavity, filled with lubricating serous fluid, lies between the epicardium and the pericardium?",
+   "options": [
+    "cranial cavity",
+    "thoracic cavity",
+    "oral cavity",
+    "pericardial cavity"
+   ]
+  },
+  "or": {
+   "question": "ଏପିକାର୍ଡିୟମ୍ ଏବଂ ପେରିକାର୍ଡିୟମ୍ ମଧ୍ୟରେ ଥିବା କୌଣସି ଗହ୍ୱର, ଯାହା ଲୁବ୍ରିକେଟିଂ ସିରସ୍ ତରଳ ପଦାର୍ଥ ଦ୍ୱାରା ପୂର୍ଣ୍ଣ?",
+   "options": [
+    "cranial cavity",
+    "thoracic cavity",
+    "oral cavity",
+    "pericardial cavity"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-195",
+  "subject": "Biology",
+  "en": {
+   "question": "What part of the male reproductive system is involved with the most common disorders?",
+   "options": [
+    "the ureter",
+    "the penis",
+    "the testes",
+    "the glans"
+   ]
+  },
+  "or": {
+   "question": "ପୁରୁଷ ପ୍ରଜନନ ତନ୍ତ୍ରର କେଉଁ ଅଂଶ ସର୍ବାଧିକ ସାଧାରଣ ରୋଗ ସହିତ ଜଡ଼ିତ?",
+   "options": [
+    "ମୂତ୍ରନଳୀ (ureter)",
+    "ଶିଶ୍ନ (penis)",
+    "ଅଣ୍ଡକୋଷ (testes)",
+    "ଗ୍ଲାନ୍ସ (glans)"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-196",
+  "subject": "Physics",
+  "en": {
+   "question": "Layers of what create a volcano?",
+   "options": [
+    "limestone",
+    "rock",
+    "crust",
+    "lava"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁଥିର ସ୍ତର ଏକ ଆଗ୍ନେୟଗିରି ସୃଷ୍ଟି କରେ?",
+   "options": [
+    "ଚୂନପଥର",
+    "ଶିଳା",
+    "ଭୂତ୍ୱକ୍",
+    "ଲାଭା"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-197",
+  "subject": "Biology",
+  "en": {
+   "question": "In amphibians, reptiles, birds, and mammals, blood flow is directed in two circuits: one through the lungs and back to the heart, which is called what?",
+   "options": [
+    "systemic circulation",
+    "sensory circulation",
+    "metabolic circulation",
+    "pulmonary circulation"
+   ]
+  },
+  "or": {
+   "question": "ଉଭୟଚର, ସରୀସୃପ, ପକ୍ଷୀ ଏବଂ ସ୍ତନ୍ୟପାୟୀ ପ୍ରାଣୀମାନଙ୍କ କ୍ଷେତ୍ରରେ, ରକ୍ତ ପ୍ରବାହ ଦୁଇଟି ସର୍କିଟ୍ ମାଧ୍ୟମରେ ନିୟନ୍ତ୍ରିତ ହୁଏ: ଗୋଟିଏ ଫୁସଫୁସ୍ ମାଧ୍ୟମରେ ଏବଂ ପୁନର୍ବାର ହୃତ୍‌ପିଣ୍ଡକୁ ଫେରିଥାଏ, ଯାହାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ସିଷ୍ଟମିକ୍ ସର୍କୁଲେସନ୍",
+    "ସେନ୍ସରି ସର୍କୁଲେସନ୍",
+    "ମେଟାବୋଲିକ୍ ସର୍କୁଲେସନ୍",
+    "ପଲ୍ମୋନାରୀ ସର୍କୁଲେସନ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-198",
+  "subject": "Biology",
+  "en": {
+   "question": "Non-human organisms that mainly consume plants/other primary producers are known as what?",
+   "options": [
+    "omnivores",
+    "amphibians",
+    "carnivores",
+    "herbivores"
+   ]
+  },
+  "or": {
+   "question": "ଯେଉଁ ଅଣ-ମାନବ ଜୀବମାନେ ମୁଖ୍ୟତଃ ଉଦ୍ଭିଦ କିମ୍ବା ଅନ୍ୟ ପ୍ରାଥମିକ ଉତ୍ପାଦକମାନଙ୍କୁ ଖାଦ୍ୟ ରୂପେ ଗ୍ରହଣ କରନ୍ତି, ସେମାନଙ୍କୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ସର୍ବାହାରୀ (omnivores)",
+    "ଉଭୟଚର (amphibians)",
+    "ମାଂସାହାରୀ (carnivores)",
+    "ତୃଣଭୋଜୀ (herbivores)"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-199",
+  "subject": "Biology",
+  "en": {
+   "question": "In the microbiology lab, what technique refers to the procedures that are carried out under sterile conditions?",
+   "options": [
+    "aseptic",
+    "personal hygiene",
+    "ionization",
+    "experimental control"
+   ]
+  },
+  "or": {
+   "question": "ମାଇକ୍ରୋବାୟୋଲୋଜି ଲ୍ୟାବରେଟରିରେ, କେଉଁ କୌଶଳ ବନ୍ଧ୍ୟା ପରିସ୍ଥିତିରେ କରାଯାଉଥିବା ପଦ୍ଧତିଗୁଡ଼ିକୁ ସୂଚିତ କରେ?",
+   "options": [
+    "aseptic",
+    "personal hygiene",
+    "ionization",
+    "experimental control"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-200",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Connecting a magnesium rod to an underground steel pipeline protects the pipeline from corrosion. because magnesium (e° = −2.37 v) is much more easily oxidized than iron (e° = −0.45 v), the mg rod acts as the anode in a what?",
+   "options": [
+    "anode cell",
+    "stimulation cell",
+    "voltaic cell",
+    "galvanic cell"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ମ୍ୟାଗ୍ନେସିୟମ୍ ରଡ୍‌କୁ ଭୂତଳ ସ୍ଥିତ ଷ୍ଟିଲ୍ ପାଇପ୍‌ଲାଇନ୍ ସହିତ ସଂଯୋଗ କଲେ ପାଇପ୍‌ଲାଇନ୍‌କୁ କ୍ଷୟରୁ ରକ୍ଷା କରାଯାଏ । କାରଣ ମ୍ୟାଗ୍ନେସିୟମ୍ (e° = −2.37 v) ଆୟରନ୍ (e° = −0.45 v) ତୁଳନାରେ ଅଧିକ ସହଜରେ ଜାରିତ ହୁଏ, ତେଣୁ Mg ରଡ୍ ଗୋଟିଏ କେଉଁ ପ୍ରକାରର ଆନୋଡ୍ ଭାବରେ କାର୍ଯ୍ୟ କରେ?",
+   "options": [
+    "ଆନୋଡ୍ ସେଲ୍",
+    "ଷ୍ଟିମ୍ୟୁଲେସନ୍ ସେଲ୍",
+    "ଭୋଲ୍ଟାଇକ୍ ସେଲ୍",
+    "ଗାଲଭାନିକ୍ ସେଲ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-201",
+  "subject": "Biology",
+  "en": {
+   "question": "Matrix is the term for the fluid-filled interior of what structure, where most of the cell’s atp is made?",
+   "options": [
+    "enzyme",
+    "nucleus",
+    "Golgi apparatus",
+    "mitochondria"
+   ]
+  },
+  "or": {
+   "question": "ମ୍ୟାଟ୍ରିକ୍ସ ହେଉଛି ସେହି ଗଠନର ତରଳ-ପୂର୍ଣ୍ଣ ଅଭ୍ୟନ୍ତରୀଣ ଅଂଶର ନାମ, ଯେଉଁଠାରେ କୋଷର ଅଧିକାଂଶ ATP ଉତ୍ପାଦିତ ହୁଏ?",
+   "options": [
+    "ଏନଜାଇମ୍",
+    "ନ୍ୟୁକ୍ଲିୟସ୍",
+    "ଗଲ୍‌ଜି ଆପାରାଟସ୍",
+    "ମାଇଟୋକଣ୍ଡ୍ରିଆ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-202",
+  "subject": "Biology",
+  "en": {
+   "question": "Chitin, also found in the exoskeleton of insects, gives structural strength to the cell walls of fungi. the cell wall protects the cell from what?",
+   "options": [
+    "desiccation and predators",
+    "fermentation and predators",
+    "entrainment and predators",
+    "starvation and predators"
+   ]
+  },
+  "or": {
+   "question": "କାଇଟିନ୍, ଯାହା କୀଟମାନଙ୍କର ବହିଃକଙ୍କାଳରେ ମଧ୍ୟ ମିଳିଥାଏ, ଫଙ୍ଗସ୍‌ର କୋଷ ଭିତ୍ତିକୁ ଗାଠନିକ ଶକ୍ତି ପ୍ରଦାନ କରେ । କୋଷ ଭିତ୍ତି କୋଷକୁ କାହାଠାରୁ ରକ୍ଷା କରେ?",
+   "options": [
+    "ଶୁଷ୍କତା ଏବଂ ଶିକାରୀଙ୍କଠାରୁ",
+    "ଗଜନ ଏବଂ ଶିକାରୀଙ୍କଠାରୁ",
+    "ଏଣ୍ଟ୍ରେନମେଣ୍ଟ ଏବଂ ଶିକାରୀଙ୍କଠାରୁ",
+    "କ୍ଷୁଧା ଏବଂ ଶିକାରୀଙ୍କଠାରୁ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-203",
+  "subject": "Physics",
+  "en": {
+   "question": "What is the term for air moving over earth’s surface?",
+   "options": [
+    "spin cycle",
+    "humidity",
+    "tidal",
+    "wind"
+   ]
+  },
+  "or": {
+   "question": "ପୃଥିବୀର ପୃଷ୍ଠ ଉପରେ ବାୟୁ ଗତି କରିବା ପାଇଁ କେଉଁ ଶବ୍ଦଟି ବ୍ୟବହୃତ ହୁଏ?",
+   "options": [
+    "ସ୍ପିନ୍ ସାଇକେଲ୍",
+    "ଆର୍ଦ୍ରତା",
+    "ଜୁଆର",
+    "ବାୟୁ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-204",
+  "subject": "Biology",
+  "en": {
+   "question": "Each of what paired organs is enclosed within a cavity surrounded by the pleura?",
+   "options": [
+    "bones",
+    "ovaries",
+    "lungs",
+    "heart"
+   ]
+  },
+  "or": {
+   "question": "ନିମ୍ନଲିଖିତ ଯୋଡ଼ା ଅଙ୍ଗଗୁଡ଼ିକ ମଧ୍ୟରୁ କେଉଁଟି ପ୍ଲୁରା ଦ୍ୱାରା ବେଷ୍ଟିତ ଏକ ଗହ୍ୱର ମଧ୍ୟରେ ଅବସ୍ଥିତ?",
+   "options": [
+    "ହାଡ଼",
+    "ଡିମ୍ବାଣୁ",
+    "ଫୁସଫୁସ",
+    "ହୃଦୟ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-205",
+  "subject": "Biology",
+  "en": {
+   "question": "What are the best-known extinct vertebrates?",
+   "options": [
+    "trees",
+    "dinosaurs",
+    "snakes",
+    "trilobites"
+   ]
+  },
+  "or": {
+   "question": "ସର୍ବାଧିକ ପରିଚିତ ବିଲୁପ୍ତ ମେରୁଦଣ୍ଡୀ ପ୍ରାଣୀଗୁଡ଼ିକ କ'ଣ?",
+   "options": [
+    "ଗଛ",
+    "ଡାଇନୋସର",
+    "ସାପ",
+    "ଟ୍ରାଇଲୋବାଇଟ୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-206",
+  "subject": "Biology",
+  "en": {
+   "question": "Centrioles help organize the chromosomes before cell division so that each daughter cell has the correct number of what?",
+   "options": [
+    "cells",
+    "ribosomes",
+    "receptors",
+    "chromosomes"
+   ]
+  },
+  "or": {
+   "question": "କୋଷ ବିଭାଜନ ପୂର୍ବରୁ କ୍ରୋମୋଜୋମ୍ ଗୁଡ଼ିକୁ ସଜାଇବାରେ ସେଣ୍ଟ୍ରିଓଲ୍ ସାହାଯ୍ୟ କରେ, ଯାହା ଦ୍ୱାରା ପ୍ରତ୍ୟେକ ଅପତ୍ୟ କୋଷରେ ସଠିକ୍ ସଂଖ୍ୟକ କେଉଁଥି ରହିଥାଏ?",
+   "options": [
+    "କୋଷ",
+    "ରାଇବୋଜୋମ୍",
+    "ରିସେପ୍ଟର",
+    "କ୍ରୋମୋଜୋମ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-207",
+  "subject": "Biology",
+  "en": {
+   "question": "What development is less risky for the mother?",
+   "options": [
+    "mutation",
+    "marsupial",
+    "atypical",
+    "gastrointestinal"
+   ]
+  },
+  "or": {
+   "question": "ମାତାଙ୍କ ପାଇଁ କେଉଁ ବିକାଶ କମ୍ ଝୁଙ୍କିପୂର୍ଣ୍ଣ?",
+   "options": [
+    "mutation",
+    "marsupial",
+    "atypical",
+    "gastrointestinal"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-208",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What does the term decay in chemistry refer to with regards to atoms?",
+   "options": [
+    "pressures in nuclei",
+    "changes in nuclei",
+    "separation of nuclei",
+    "destruction of nuclei"
+   ]
+  },
+  "or": {
+   "question": "ରସାୟନ ବିଜ୍ଞାନରେ ପରମାଣୁ ସମ୍ବନ୍ଧୀୟ 'କ୍ଷୟ' (decay) ଶବ୍ଦଟି କଣ ସୂଚାଏ?",
+   "options": [
+    "ନ୍ୟୁକ୍ଲିୟସ୍‌ରେ ଚାପ",
+    "ନ୍ୟୁକ୍ଲିୟସ୍‌ରେ ପରିବର୍ତ୍ତନ",
+    "ନ୍ୟୁକ୍ଲିୟସ୍‌ର ବିଭାଜନ",
+    "ନ୍ୟୁକ୍ଲିୟସ୍‌ର ବିନାଶ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-209",
+  "subject": "Chemistry",
+  "en": {
+   "question": "How does increasing the temperature of reactants affect the rate of their reaction?",
+   "options": [
+    "it is unchanged",
+    "it patterns it",
+    "it decreases it",
+    "it increases it"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରତିକାରକଗୁଡ଼ିକର ତାପମାତ୍ରା ବୃଦ୍ଧି କରିବା ସେମାନଙ୍କର ପ୍ରତିକ୍ରିୟା ହାରକୁ କିପରି ପ୍ରଭାବିତ କରେ?",
+   "options": [
+    "ଏହା ଅପରିବର୍ତ୍ତିତ ରହେ",
+    "ଏହା ଏହାକୁ ପାଟର୍ନ କରେ",
+    "ଏହା ଏହାକୁ ହ୍ରାସ କରେ",
+    "ଏହା ଏହାକୁ ବୃଦ୍ଧି କରେ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-210",
+  "subject": "Physics",
+  "en": {
+   "question": "What type of eclipse happens when a full moon moves through earth's shadow?",
+   "options": [
+    "solar",
+    "cycle",
+    "lunar",
+    "planetary"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ ପୂର୍ଣ୍ଣିମା ଚନ୍ଦ୍ର ପୃଥିବୀର ଛାୟା ମଧ୍ୟ ଦେଇ ଗତି କରେ, ସେତେବେଳେ କେଉଁ ପ୍ରକାର ଗ୍ରହଣ ଘଟେ?",
+   "options": [
+    "ସୂର୍ଯ୍ୟ ଗ୍ରହଣ",
+    "ଚକ୍ର",
+    "ଚନ୍ଦ୍ର ଗ୍ରହଣ",
+    "ଗ୍ରହୀୟ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-211",
+  "subject": "Physics",
+  "en": {
+   "question": "Dynamite is an example of what type of potential energy?",
+   "options": [
+    "carbon",
+    "chemical",
+    "thermal",
+    "mineral"
+   ]
+  },
+  "or": {
+   "question": "ଡାଇନାମାଇଟ୍ କେଉଁ ପ୍ରକାରର ସ୍ଥିତିଜ ଶକ୍ତିର ଏକ ଉଦାହରଣ?",
+   "options": [
+    "କାର୍ବନ",
+    "ରାସାୟନିକ",
+    "ତାପଜ",
+    "ଖଣିଜ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-212",
+  "subject": "Chemistry",
+  "en": {
+   "question": "All the atoms of a given element have the same number what?",
+   "options": [
+    "neutrons and electrons",
+    "protons and electrons",
+    "cells and electrons",
+    "neutrons and protons"
+   ]
+  },
+  "or": {
+   "question": "ଗୋଟିଏ ନିର୍ଦ୍ଦିଷ୍ଟ ମୌଳିକର ସମସ୍ତ ପରମାଣୁରେ କେଉଁ ସଂଖ୍ୟା ସମାନ ଥାଏ?",
+   "options": [
+    "ନ୍ୟୁଟ୍ରନ୍ ଏବଂ ଇଲେକ୍ଟ୍ରନ୍",
+    "ପ୍ରୋଟନ୍ ଏବଂ ଇଲେକ୍ଟ୍ରନ୍",
+    "କୋଷ ଏବଂ ଇଲେକ୍ଟ୍ରନ୍",
+    "ନ୍ୟୁଟ୍ରନ୍ ଏବଂ ପ୍ରୋଟନ୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-213",
+  "subject": "Biology",
+  "en": {
+   "question": "What structures located on chromosomes control characteristics of life and are passed from parents to offspring?",
+   "options": [
+    "axons",
+    "genes",
+    "cells",
+    "eggs"
+   ]
+  },
+  "or": {
+   "question": "କ୍ରୋମୋଜୋମ୍‌ରେ ଅବସ୍ଥିତ କେଉଁ ଗଠନ ଜୀବନର ବୈଶିଷ୍ଟ୍ୟଗୁଡ଼ିକୁ ନିୟନ୍ତ୍ରଣ କରେ ଏବଂ ପିତାମାତାଙ୍କଠାରୁ ସନ୍ତାନଙ୍କ ପାଖକୁ ସ୍ଥାନାନ୍ତରିତ ହୁଏ?",
+   "options": [
+    "ଆକ୍ସନ୍",
+    "ଜିନ୍",
+    "କୋଷ",
+    "ଅଣ୍ଡା"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-214",
+  "subject": "Chemistry",
+  "en": {
+   "question": "The lattice energy is usually the most important energy factor in determining the stability of what?",
+   "options": [
+    "ionic compound",
+    "saline compound",
+    "harmonic compound",
+    "magnetic compound"
+   ]
+  },
+  "or": {
+   "question": "ଲେଟିସ୍ ଶକ୍ତି (lattice energy) ସାଧାରଣତଃ କେଉଁଥିର ସ୍ଥିରତା ନିର୍ଦ୍ଧାରଣ କରିବାରେ ସର୍ବାଧିକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଶକ୍ତି କାରକ ଅଟେ?",
+   "options": [
+    "ଆୟନିକ୍ ଯୌଗିକ",
+    "ଲବଣ ଯୌଗିକ",
+    "ହାର୍ମୋନିକ୍ ଯୌଗିକ",
+    "ଚୁମ୍ବକୀୟ ଯୌଗିକ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-215",
+  "subject": "Biology",
+  "en": {
+   "question": "What kind of organisms helps hold soil in place to slow erosion?",
+   "options": [
+    "animals",
+    "flowers",
+    "bacteria",
+    "plants"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ପ୍ରକାରର ଜୀବ ମାଟିକୁ ସ୍ଥାନରେ ଧରି ରଖିବାରେ ସାହାଯ୍ୟ କରି ମାଟି କ୍ଷୟକୁ ଧୀର କରେ?",
+   "options": [
+    "ପ୍ରାଣୀ",
+    "ଫୁଲ",
+    "ବ୍ୟାକ୍ଟେରିଆ",
+    "ଉଦ୍ଭିଦ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-216",
+  "subject": "Physics",
+  "en": {
+   "question": "Water found on the surface of the earth is referred to as what?",
+   "options": [
+    "runoff",
+    "surface water",
+    "reservoir water",
+    "groundwater"
+   ]
+  },
+  "or": {
+   "question": "ପୃଥିବୀର ପୃଷ୍ଠଭାଗରେ ଥିବା ଜଳକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ରନଅଫ୍",
+    "ପୃଷ୍ଠଭାଗ ଜଳ",
+    "ଜଳାଶୟ ଜଳ",
+    "ଭୂଗର୍ଭ ଜଳ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-217",
+  "subject": "Physics",
+  "en": {
+   "question": "Which planet is named after the roman goddess of love?",
+   "options": [
+    "Neptune",
+    "Jupiter",
+    "venus",
+    "Mercury"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ଗ୍ରହଟି ରୋମାନ ପ୍ରେମ ଦେବୀଙ୍କ ନାମାନୁସାରେ ନାମକରଣ କରାଯାଇଛି?",
+   "options": [
+    "ନେପଚୁନ",
+    "ବୃହସ୍ପତି",
+    "ଶୁକ୍ର",
+    "ବୁଧ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-218",
+  "subject": "Physics",
+  "en": {
+   "question": "In astronomy, what are so dense that not even light can escape their gravity?",
+   "options": [
+    "black rods",
+    "red holes",
+    "black holes",
+    "dwarf stars"
+   ]
+  },
+  "or": {
+   "question": "ଜ୍ୟୋତିର୍ବିଜ୍ଞାନରେ, କେଉଁ ବସ୍ତୁ ଏତେ ଘନ ଯେ ଆଲୋକ ମଧ୍ୟ ସେମାନଙ୍କର ମାଧ୍ୟାକର୍ଷଣରୁ ଖସିପାରେ ନାହିଁ?",
+   "options": [
+    "କଳା ଦଣ୍ଡ",
+    "ଲାଲ ଗର୍ତ୍ତ",
+    "କଳା ଗର୍ତ୍ତ",
+    "ବାମନ ତାରା"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-219",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What are the simplest organic compounds?",
+   "options": [
+    "proteins",
+    "hydrocarbons",
+    "carbohydrates",
+    "enzymes"
+   ]
+  },
+  "or": {
+   "question": "ସରଳତମ ଜୈବିକ ଯୌଗିକଗୁଡ଼ିକ କ'ଣ?",
+   "options": [
+    "ପ୍ରୋଟିନ",
+    "ହାଇଡ୍ରୋକାର୍ବନ",
+    "କାର୍ବୋହାଇଡ୍ରେଟ୍",
+    "ଏନଜାଇମ୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-220",
+  "subject": "Biology",
+  "en": {
+   "question": "Animals are classified according to morphological and developmental characteristics, such as a body plan. with the exception of sponges, the animal body plan is symmetrical. this means that their distribution of body parts is balanced along this?",
+   "options": [
+    "ulna",
+    "axis",
+    "radius",
+    "skull"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରାଣୀମାନଙ୍କୁ ଶାରୀରିକ ଏବଂ ବିକାଶଗତ ବୈଶିଷ୍ଟ୍ୟ, ଯେପରିକି ଶରୀର ଗଠନ (body plan) ଅନୁଯାୟୀ ଶ୍ରେଣୀଭୁକ୍ତ କରାଯାଏ । ସ୍ପଞ୍ଜ ବ୍ୟତୀତ, ପ୍ରାଣୀଙ୍କ ଶରୀର ଗଠନ ସମମିତ ଅଟେ । ଏହାର ଅର୍ଥ ହେଉଛି ସେମାନଙ୍କ ଶରୀର ଅଙ୍ଗଗୁଡ଼ିକର ବିତରଣ ଏହି _______ ଚାରିପଟେ ସନ୍ତୁଳିତ ଅଟେ?",
+   "options": [
+    "ulna",
+    "axis",
+    "radius",
+    "skull"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-221",
+  "subject": "Biology",
+  "en": {
+   "question": "Competition that occurs between members of the same species, which improves the species’ adaptations, is called what?",
+   "options": [
+    "commensalism",
+    "intraspecific competition",
+    "adaptive behavior",
+    "interspecies competition"
+   ]
+  },
+  "or": {
+   "question": "ଏକା ପ୍ରଜାତିର ସଦସ୍ୟମାନଙ୍କ ମଧ୍ୟରେ ଯେଉଁ ପ୍ରତିଯୋଗିତା ଘଟେ ଏବଂ ଯାହା ସେହି ପ୍ରଜାତିର ଅନୁକୂଳନକୁ ଉନ୍ନତ କରେ, ତାହାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "commensalism",
+    "intraspecific competition",
+    "adaptive behavior",
+    "interspecies competition"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-222",
+  "subject": "Physics",
+  "en": {
+   "question": "When we were dealing with electrical effects, it was very useful to speak of an electric field that surrounded what?",
+   "options": [
+    "stellar charge",
+    "liquid charge",
+    "sunlight charge",
+    "electrical charge"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ ଆମେ ବୈଦ୍ୟୁତିକ ପ୍ରଭାବ ସହିତ କାମ କରୁଥିଲୁ, ସେତେବେଳେ ଏକ ବୈଦ୍ୟୁତିକ କ୍ଷେତ୍ର ବିଷୟରେ କଥା ହେବା ଅତ୍ୟନ୍ତ ଉପଯୋଗୀ ଥିଲା ଯାହା କିସକୁ ଘେରି ରହିଥାଏ?",
+   "options": [
+    "ତାରକା ଚାର୍ଜ",
+    "ତରଳ ଚାର୍ଜ",
+    "ସୂର୍ଯ୍ୟକିରଣ ଚାର୍ଜ",
+    "ବୈଦ୍ୟୁତିକ ଚାର୍ଜ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-223",
+  "subject": "Biology",
+  "en": {
+   "question": "Plants require air, water, nutrients, and what in order to live and survive?",
+   "options": [
+    "light",
+    "entertainment",
+    "money",
+    "gravity"
+   ]
+  },
+  "or": {
+   "question": "ବଞ୍ଚିବା ଏବଂ ବଞ୍ଚିରହିବା ପାଇଁ ଉଦ୍ଭିଦମାନଙ୍କର ବାୟୁ, ଜଳ, ପୋଷକ ତତ୍ତ୍ୱ ଏବଂ କିଆ ଆବଶ୍ୟକ?",
+   "options": [
+    "ଆଲୋକ",
+    "ମନୋରଞ୍ଜନ",
+    "ଟଙ୍କା",
+    "ମାଧ୍ୟାକର୍ଷଣ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-224",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Exothermic reactions, like all chemical reactions, require what to get started?",
+   "options": [
+    "membrane energy",
+    "surface energy",
+    "specific energy",
+    "activation energy"
+   ]
+  },
+  "or": {
+   "question": "ବହିର୍ଗାମୀ ପ୍ରତିକ୍ରିୟାଗୁଡ଼ିକ, ଅନ୍ୟ ସମସ୍ତ ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା ପରି, ଆରମ୍ଭ ହେବା ପାଇଁ କ'ଣ ଆବଶ୍ୟକ କରନ୍ତି?",
+   "options": [
+    "ମେମ୍ବ୍ରେନ୍ ଶକ୍ତି",
+    "ପୃଷ୍ଠ ଶକ୍ତି",
+    "ନିର୍ଦ୍ଦିଷ୍ଟ ଶକ୍ତି",
+    "ସକ୍ରିୟକରଣ ଶକ୍ତି"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-225",
+  "subject": "Biology",
+  "en": {
+   "question": "What broad group of animals are the first true tetrapods, vertebrates with four limbs?",
+   "options": [
+    "mammals",
+    "reptiles",
+    "amphibians",
+    "fish"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରଥମ ପ୍ରକୃତ ଚତୁଷ୍ପାଦୀ ପ୍ରାଣୀଗଣ, ଯାହାଙ୍କର ଚାରୋଟି ଅଙ୍ଗ ଅଛି, ସେମାନେ କେଉଁ ବୃହତ୍ ପ୍ରାଣୀ ଗୋଷ୍ଠୀର ଅଟନ୍ତି?",
+   "options": [
+    "ସ୍ତନ୍ୟପାୟୀ",
+    "ସରୀସୃପ",
+    "ଉଭୟଚର",
+    "ମାଛ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-226",
+  "subject": "Biology",
+  "en": {
+   "question": "In most fungi, the haploid nuclei contributed by each parent do not do what right away?",
+   "options": [
+    "filter",
+    "disperse",
+    "fuse",
+    "vaporize"
+   ]
+  },
+  "or": {
+   "question": "ଅଧିକାଂଶ କବକରେ, ପ୍ରତ୍ୟେକ ପିତାମାତାଙ୍କ ଦ୍ୱାରା ପ୍ରଦାନ ହୋଇଥିବା ହ୍ୟାପ୍ଲଏଡ୍ ନ୍ୟୁକ୍ଲିୟସ୍ ତୁରନ୍ତ କ'ଣ କରନ୍ତି ନାହିଁ?",
+   "options": [
+    "ଫିଲ୍ଟର",
+    "ବିକ୍ଷେପିତ",
+    "ମିଶ୍ରିତ",
+    "ବାଷ୍ପୀଭୂତ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-227",
+  "subject": "Biology",
+  "en": {
+   "question": "What is telomere shortening associated with?",
+   "options": [
+    "aging",
+    "sleeping",
+    "reducing",
+    "changing"
+   ]
+  },
+  "or": {
+   "question": "ଟେଲୋମିୟର ହ୍ରାସ ସହିତ କେଉଁଟି ଜଡ଼ିତ?",
+   "options": [
+    "ବାର୍ଦ୍ଧକ୍ୟ",
+    "ଶୋଇବା",
+    "ହ୍ରାସ କରିବା",
+    "ପରିବର୍ତ୍ତନ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-228",
+  "subject": "Biology",
+  "en": {
+   "question": "What gas is released when dead organisms and other organic materials decompose?",
+   "options": [
+    "nitrous oxide",
+    "carbon dioxide",
+    "carbon monoxide",
+    "hydrogen peroxide"
+   ]
+  },
+  "or": {
+   "question": "ମୃତ ଜୀବ ଏବଂ ଅନ୍ୟାନ୍ୟ ଜୈବିକ ପଦାର୍ଥ ପଚିବା ସମୟରେ କେଉଁ ଗ୍ୟାସ୍ ନିର୍ଗତ ହୁଏ?",
+   "options": [
+    "ନାଇଟ୍ରସ୍ ଅକ୍ସାଇଡ୍",
+    "କାର୍ବନ ଡାଇଅକ୍ସାଇଡ୍",
+    "କାର୍ବନ ମନୋକ୍ସାଇଡ୍",
+    "ହାଇଡ୍ରୋଜେନ୍ ପେରୋକ୍ସାଇଡ୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-229",
+  "subject": "Physics",
+  "en": {
+   "question": "What type of lens is thicker at the edges than it is in the middle?",
+   "options": [
+    "surface lens",
+    "glass lens",
+    "concave lens",
+    "convex lens"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ପ୍ରକାରର ଲେନ୍ସର ଧାର ମଧ୍ୟଭାଗ ଅପେକ୍ଷା ମୋଟା ଥାଏ?",
+   "options": [
+    "ପୃଷ୍ଠ ଲେନ୍ସ",
+    "କାଚ ଲେନ୍ସ",
+    "ଅବତଳ ଲେନ୍ସ",
+    "ଉତ୍ତଳ ଲେନ୍ସ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-230",
+  "subject": "Physics",
+  "en": {
+   "question": "A collapsing nebula leads to what process?",
+   "options": [
+    "destructive fusion",
+    "nuclear fusion",
+    "chemical reaction",
+    "nuclear reaction"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ଭାଙ୍ଗୁଥିବା ନେବୁଲା କେଉଁ ପ୍ରକ୍ରିୟାକୁ ନେଇଯାଏ?",
+   "options": [
+    "ଧ୍ୱଂସାତ୍ମକ ସଂଯୋଜନ",
+    "ନ୍ୟୁକ୍ଲିୟର ସଂଯୋଜନ",
+    "ରାସାୟନିକ ପ୍ରତିକ୍ରିୟା",
+    "ନ୍ୟୁକ୍ଲିୟର ପ୍ରତିକ୍ରିୟା"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-231",
+  "subject": "Physics",
+  "en": {
+   "question": "Lenses that focus light are called what?",
+   "options": [
+    "powering lenses",
+    "active lenses",
+    "sensing lenses",
+    "converging lenses"
+   ]
+  },
+  "or": {
+   "question": "ଯେଉଁ ଲେନ୍ସଗୁଡ଼ିକ ଆଲୋକୁ କେନ୍ଦ୍ରୀଭୂତ କରନ୍ତି, ସେଗୁଡ଼ିକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ପାୱାରିଂ ଲେନ୍ସ",
+    "ଆକ୍ଟିଭ୍ ଲେନ୍ସ",
+    "ସେନ୍ସିଂ ଲେନ୍ସ",
+    "କନଭର୍ଜିଂ ଲେନ୍ସ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-232",
+  "subject": "Physics",
+  "en": {
+   "question": "What happens to the pressure when more gas is added to a rigid container?",
+   "options": [
+    "occurs",
+    "Higher",
+    "increases",
+    "changes"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ ଏକ ଦୃଢ଼ ପାତ୍ରରେ ଅଧିକ ଗ୍ୟାସ ଯୋଡ଼ାଯାଏ ସେତେବେଳେ ଚାପର କ'ଣ ହୁଏ?",
+   "options": [
+    "ଘଟେ",
+    "ଅଧିକ",
+    "ବୃଦ୍ଧି ପାଏ",
+    "ପରିବର୍ତ୍ତନ ହୁଏ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-233",
+  "subject": "Physics",
+  "en": {
+   "question": "Often represented by an arrow, a vector is a measurement that has both size and what?",
+   "options": [
+    "reason",
+    "direction",
+    "location",
+    "pressure"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରାୟତଃ ଏକ ତୀର ଦ୍ୱାରା ପ୍ରତିନିଧିତ୍ୱ କରାଯାଉଥିବା ଏକ ଭେକ୍ଟର ହେଉଛି ଏକ ମାପ ଯାହାର ଉଭୟ ଆକାର ଏବଂ କ'ଣ ଅଛି?",
+   "options": [
+    "କାରଣ",
+    "ଦିଗ",
+    "ସ୍ଥାନ",
+    "ଚାପ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-234",
+  "subject": "Physics",
+  "en": {
+   "question": "A solenoid wrapped around a bar of iron or other ferromagnetic material forms what?",
+   "options": [
+    "compress",
+    "electromagnet",
+    "impoundment",
+    "compass"
+   ]
+  },
+  "or": {
+   "question": "ଲୌହ କିମ୍ବା ଅନ୍ୟ ଫେରୋମ୍ୟାଗ୍ନେଟିକ୍ ପଦାର୍ଥର ଏକ ଦଣ୍ଡ ଚାରିପଟେ ଜଡ଼ାଣ ହୋଇଥିବା ଏକ ସୋଲେନଏଡ୍ କ'ଣ ଗଠନ କରେ?",
+   "options": [
+    "compress",
+    "electromagnet",
+    "impoundment",
+    "compass"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-235",
+  "subject": "Biology",
+  "en": {
+   "question": "Enzymes can catalyze up to several million reactions per what?",
+   "options": [
+    "minute",
+    "second",
+    "day",
+    "hour"
+   ]
+  },
+  "or": {
+   "question": "ଏନଜାଇମ୍ ଗୁଡ଼ିକ ପ୍ରତି କେତେ ସମୟରେ କୋଟି କୋଟି ପ୍ରତିକ୍ରିୟାକୁ ଉତ୍ପ୍ରେରିତ କରିପାରନ୍ତି?",
+   "options": [
+    "ମିନିଟ୍",
+    "ସେକେଣ୍ଡ୍",
+    "ଦିନ",
+    "ଘଣ୍ଟା"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-236",
+  "subject": "Biology",
+  "en": {
+   "question": "Unipolar, bipolar, multipolar, and pseudounipolar are the four basic types of what?",
+   "options": [
+    "neurons",
+    "electrons",
+    "ions",
+    "protons"
+   ]
+  },
+  "or": {
+   "question": "ଏକମେରୁ, ଦ୍ୱିମେରୁ, ବହୁମେରୁ ଏବଂ ଛଦ୍ମ-ଏକମେରୁ ହେଉଛି କାହାର ଚାରୋଟି ମୌଳିକ ପ୍ରକାର?",
+   "options": [
+    "ନିଉରନ୍",
+    "ଇଲେକ୍ଟ୍ରନ୍",
+    "ଆୟନ",
+    "ପ୍ରୋଟନ୍"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-237",
+  "subject": "Physics",
+  "en": {
+   "question": "How many families are known quarks divided into?",
+   "options": [
+    "two",
+    "five",
+    "three",
+    "four"
+   ]
+  },
+  "or": {
+   "question": "ଜଣାଶୁଣା କ୍ୱାର୍କଗୁଡ଼ିକୁ କେତୋଟି ପରିବାରରେ ବିଭକ୍ତ କରାଯାଇଛି?",
+   "options": [
+    "ଦୁଇ",
+    "ପାଞ୍ଚ",
+    "ତିନି",
+    "ଚାରି"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-238",
+  "subject": "Biology",
+  "en": {
+   "question": "The nervous system has two main parts, called the central nervous system and the what?",
+   "options": [
+    "obsolete nervous system",
+    "functional nervious system",
+    "peripheral nervous system",
+    "useful nervous system"
+   ]
+  },
+  "or": {
+   "question": "ସ୍ନାୟୁ ତନ୍ତ୍ରର ମୁଖ୍ୟତଃ ଦୁଇଟି ଅଂଶ ଅଛି, ଯାହାକୁ କେନ୍ଦ୍ରୀୟ ସ୍ନାୟୁ ତନ୍ତ୍ର ଏବଂ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "obsolete nervous system",
+    "functional nervious system",
+    "peripheral nervous system",
+    "useful nervous system"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-239",
+  "subject": "Biology",
+  "en": {
+   "question": "What makes up the dense outer layer of bones?",
+   "options": [
+    "adipose tissue",
+    "ligaments",
+    "plasma",
+    "compact bone"
+   ]
+  },
+  "or": {
+   "question": "ଅସ୍ଥିର ଘନ ବାହ୍ୟ ସ୍ତର କେଉଁଥିରେ ଗଠିତ?",
+   "options": [
+    "ଆଡିପୋଜ୍ ଟିସୁ",
+    "ଲିଗାମେଣ୍ଟ",
+    "ପ୍ଲାଜମା",
+    "କମ୍ପାକ୍ଟ ବୋନ୍"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-240",
+  "subject": "Biology",
+  "en": {
+   "question": "What type of behaviors are rigid and predictable, and usually involve basic life functions?",
+   "options": [
+    "protective behaviors",
+    "diverse behaviors",
+    "impulsive behaviors",
+    "innate behaviors"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ପ୍ରକାରର ଆଚରଣ କଠିନ ଏବଂ ପୂର୍ବାନୁମେୟ ଅଟେ, ଏବଂ ସାଧାରଣତଃ ମୌଳିକ ଜୀବନ କାର୍ଯ୍ୟଗୁଡ଼ିକୁ ଅନ୍ତର୍ଭୁକ୍ତ କରେ?",
+   "options": [
+    "ସୁରକ୍ଷାତ୍ମକ ଆଚରଣ",
+    "ବିବିଧ ଆଚରଣ",
+    "ଆବେଗପ୍ରବଣ ଆଚରଣ",
+    "ଜନ୍ମଗତ ଆଚରଣ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-241",
+  "subject": "Biology",
+  "en": {
+   "question": "Yeasts, molds, and mushrooms are all different kinds of what?",
+   "options": [
+    "bacteria",
+    "fossil",
+    "pollen",
+    "fungi"
+   ]
+  },
+  "or": {
+   "question": "ଇଷ୍ଟ, ମୋଲ୍ଡ ଏବଂ ମଶରୁମ୍ ସମସ୍ତେ କିସର ବିଭିନ୍ନ ପ୍ରକାର ଅଟନ୍ତି?",
+   "options": [
+    "ବ୍ୟାକ୍ଟେରିଆ",
+    "ଜୀବାଶ୍ମ",
+    "ପରାଗ",
+    "କବକ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-242",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the term for the preserved remains or traces of organisms that lived in the past?",
+   "options": [
+    "detritis",
+    "corals",
+    "fossils",
+    "bones"
+   ]
+  },
+  "or": {
+   "question": "ଅତୀତରେ ବାସ କରୁଥିବା ଜୀବମାନଙ୍କର ସଂରକ୍ଷିତ ଅବଶେଷ କିମ୍ବା ଚିହ୍ନ ପାଇଁ କେଉଁ ଶବ୍ଦଟି ବ୍ୟବହୃତ ହୁଏ?",
+   "options": [
+    "detritis",
+    "corals",
+    "fossils",
+    "bones"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-243",
+  "subject": "Biology",
+  "en": {
+   "question": "What process, which is analogous to mitosis, is a series of events that arrange and separate chromosomes and chromatids into daughter cells?",
+   "options": [
+    "digestion",
+    "meiosis",
+    "apoptosis",
+    "inhibition"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ପ୍ରକ୍ରିୟା, ଯାହା ମାଇଟୋସିସ୍ ସହିତ ସମାନ, ତାହା କ୍ରୋମୋଜୋମ୍ ଏବଂ କ୍ରୋମାଟିଡ୍‌ଗୁଡ଼ିକୁ କନ୍ୟା କୋଷଗୁଡ଼ିକରେ ସଜାଇବା ଏବଂ ପୃଥକ କରିବାର ଏକ କ୍ରମିକ ଘଟଣା?",
+   "options": [
+    "ପାଚନ",
+    "ମିଓସିସ୍",
+    "ଆପୋପ୍ଟୋସିସ୍",
+    "ନିରୋଧ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-244",
+  "subject": "Chemistry",
+  "en": {
+   "question": "All of the elements in group 9 have nine of which electrons?",
+   "options": [
+    "valence",
+    "ionic",
+    "shell",
+    "gradient"
+   ]
+  },
+  "or": {
+   "question": "ଗ୍ରୁପ୍ 9 ର ସମସ୍ତ ମୌଳିକର କେତୋଟି ଇଲେକ୍ଟ୍ରନ୍ ଥାଏ?",
+   "options": [
+    "valence",
+    "ionic",
+    "shell",
+    "gradient"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-245",
+  "subject": "Chemistry",
+  "en": {
+   "question": "The force of attraction between a positively charged metal ion and the valence electrons it shares with other ions of the metal is called?",
+   "options": [
+    "metallic bond",
+    "metallic yield",
+    "temporal bond",
+    "ionic bond"
+   ]
+  },
+  "or": {
+   "question": "ଗୋଟିଏ ଧନାତ୍ମକ ଭାବରେ ଆହ୍ବିତ ଧାତୁ ଆୟନ ଏବଂ ଅନ୍ୟ ଧାତୁ ଆୟନଗୁଡ଼ିକ ସହିତ ସେ ଭାଗ କରୁଥିବା ସଂଯୋଜକ ଇଲେକ୍ଟ୍ରନ ମଧ୍ୟରେ ଥିବା ଆକର୍ଷଣ ବଳକୁ କୁହାଯାଏ?",
+   "options": [
+    "metallic bond",
+    "metallic yield",
+    "temporal bond",
+    "ionic bond"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-246",
+  "subject": "Physics",
+  "en": {
+   "question": "When a car is brought to a stop by friction on level ground, it loses what?",
+   "options": [
+    "mass energy",
+    "residual energy",
+    "exhibit energy",
+    "kinetic energy"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ ଏକ ଗାଡ଼ି ସମତଳ ଭୂମିରେ ଘର୍ଷଣ ଦ୍ୱାରା ରୋକାଯାଏ, ସେତେବେଳେ ଏହା କ'ଣ ହରାଏ?",
+   "options": [
+    "ବସ୍ତୁତ୍ୱ ଶକ୍ତି",
+    "ଅବଶିଷ୍ଟ ଶକ୍ତି",
+    "ପ୍ରଦର୍ଶିତ ଶକ୍ତି",
+    "ଗତିଜ ଶକ୍ତି"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-247",
+  "subject": "Biology",
+  "en": {
+   "question": "What system of the body is responsible for transmitting, processing, and responding to most of the sensory information that is created by various stimuli?",
+   "options": [
+    "circulatory system",
+    "nervous system",
+    "respiratory system",
+    "attentive system"
+   ]
+  },
+  "or": {
+   "question": "ଶରୀରର କେଉଁ ତନ୍ତ୍ର ବିଭିନ୍ନ ଉଦ୍ଦୀପକ ଦ୍ୱାରା ସୃଷ୍ଟି ହୋଇଥିବା ଅଧିକାଂଶ ସଂଜ୍ଞାନୀୟ ସୂଚନାକୁ ପ୍ରସାରଣ, ପ୍ରକ୍ରିୟାକରଣ ଏବଂ ପ୍ରତିକ୍ରିୟା କରିବା ପାଇଁ ଦାୟୀ?",
+   "options": [
+    "ରକ୍ତ ସଞ୍ଚାଳନ ତନ୍ତ୍ର",
+    "ସ୍ନାୟୁ ତନ୍ତ୍ର",
+    "ଶ୍ୱାସ ତନ୍ତ୍ର",
+    "ମନୋଯୋଗୀ ତନ୍ତ୍ର"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-248",
+  "subject": "Biology",
+  "en": {
+   "question": "Do vascular or nonvascular plants lack tracheids?",
+   "options": [
+    "nonvascular",
+    "vascular",
+    "neither do",
+    "both do"
+   ]
+  },
+  "or": {
+   "question": "ବାସ୍କୁଲାର କିମ୍ବା ନନ୍-ବାସ୍କୁଲାର ଉଦ୍ଭିଦ ମଧ୍ୟରୁ କେଉଁଥିରେ ଟ୍ରାକିଡ୍ସ ନଥାଏ?",
+   "options": [
+    "ନନ୍-ବାସ୍କୁଲାର",
+    "ବାସ୍କୁଲାର",
+    "ଉଭୟଙ୍କର ଅଛି",
+    "ଉଭୟଙ୍କର ନାହିଁ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-249",
+  "subject": "Physics",
+  "en": {
+   "question": "When the earth is between the moon and the sun, what type of moon shows?",
+   "options": [
+    "a full moon",
+    "waning moon",
+    "crescent moon",
+    "half moon"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ ପୃଥିବୀ ଚନ୍ଦ୍ର ଏବଂ ସୂର୍ଯ୍ୟଙ୍କ ମଧ୍ୟରେ ଥାଏ, ସେତେବେଳେ କେଉଁ ପ୍ରକାରର ଚନ୍ଦ୍ର ଦୃଶ୍ୟମାନ ହୁଏ?",
+   "options": [
+    "ପୂର୍ଣ୍ଣିମା ଚନ୍ଦ୍ର",
+    "କ୍ଷୟମାନ ଚନ୍ଦ୍ର",
+    "ଅର୍ଧଚନ୍ଦ୍ର",
+    "ଅଧା ଚନ୍ଦ୍ର"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-250",
+  "subject": "Biology",
+  "en": {
+   "question": "The stored chemical energy of trees and other plants is called what?",
+   "options": [
+    "biocomposte energy",
+    "biomass energy",
+    "decomposition energy",
+    "byproduct energy"
+   ]
+  },
+  "or": {
+   "question": "ଗଛ ଏବଂ ଅନ୍ୟାନ୍ୟ ଉଦ୍ଭିଦର ସଞ୍ଚିତ ରାସାୟନିକ ଶକ୍ତିକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ବାୟୋକମ୍ପୋଷ୍ଟ ଶକ୍ତି",
+    "ବାୟୋମାସ୍ ଶକ୍ତି",
+    "ବିଘଟନ ଶକ୍ତି",
+    "ଉପଜାତ ଦ୍ରବ୍ୟ ଶକ୍ତି"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-251",
+  "subject": "Physics",
+  "en": {
+   "question": "What is the star nearest the earth named?",
+   "options": [
+    "proxima centauri",
+    "apollinaris centauri",
+    "andromeda centauri",
+    "alpha centauri"
+   ]
+  },
+  "or": {
+   "question": "ପୃଥିବୀର ସବୁଠାରୁ ନିକଟତର ତାରାଟିର ନାମ କ'ଣ?",
+   "options": [
+    "ପ୍ରକ୍ସିମା ସେଣ୍ଟୋରି",
+    "ଆପୋଲିନାର୍ସ ସେଣ୍ଟୋରି",
+    "ଆଣ୍ଡ୍ରୋମେଡା ସେଣ୍ଟୋରି",
+    "ଆଲଫା ସେଣ୍ଟୋରି"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-252",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What are the majority of solution properties dependent upon?",
+   "options": [
+    "acid state of solute",
+    "similar state of solute",
+    "gas state of solute",
+    "chemical state of solute"
+   ]
+  },
+  "or": {
+   "question": "ଦ୍ରବଣର ଅଧିକାଂଶ ଗୁଣ କେଉଁ ଉପାଦାନ ଉପରେ ନିର୍ଭର କରେ?",
+   "options": [
+    "ଦ୍ରାବ୍ୟର ଅମ୍ଳୀୟ ଅବସ୍ଥା",
+    "ଦ୍ରାବ୍ୟର ସମାନ ଅବସ୍ଥା",
+    "ଦ୍ରାବ୍ୟର ଗ୍ୟାସୀୟ ଅବସ୍ଥା",
+    "ଦ୍ରାବ୍ୟର ରାସାୟନିକ ଅବସ୍ଥା"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-253",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What must be combined with a halogen to give it a positive oxidation number?",
+   "options": [
+    "calcium",
+    "oxygen",
+    "nitrogen",
+    "carbon"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ହାଲୋଜେନକୁ ଧନାତ୍ମକ ଜାରଣ ସଂଖ୍ୟା ପ୍ରଦାନ କରିବା ପାଇଁ ଏହା ସହିତ କ'ଣ ମିଶ୍ରିତ ହେବା ଆବଶ୍ୟକ?",
+   "options": [
+    "କ୍ୟାଲସିୟମ୍",
+    "ଅମ୍ଳଜାନ",
+    "ନାଇଟ୍ରୋଜେନ୍",
+    "କାର୍ବନ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-254",
+  "subject": "Biology",
+  "en": {
+   "question": "Hormones are often regulated through what?",
+   "options": [
+    "feedback loops",
+    "alternating loops",
+    "intensity loops",
+    "response loops"
+   ]
+  },
+  "or": {
+   "question": "ହରମୋନ୍ ଗୁଡ଼ିକ ପ୍ରାୟତଃ କେଉଁଥିନ୍ ଦ୍ୱାରା ନିୟନ୍ତ୍ରିତ ହୁଅନ୍ତି?",
+   "options": [
+    "ଫିଡବ୍ୟାକ୍ ଲୁପ୍",
+    "ଅଲ୍ଟରନେଟିଂ ଲୁପ୍",
+    "ଇଣ୍ଟେନସିଟି ଲୁପ୍",
+    "ରେସ୍ପୋନ୍ସ ଲୁପ୍"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-255",
+  "subject": "Biology",
+  "en": {
+   "question": "Surging hormones will cause adolescents to have what?",
+   "options": [
+    "growth spurts",
+    "bulging muscles",
+    "blackouts",
+    "mood swings"
+   ]
+  },
+  "or": {
+   "question": "ହରମୋନର ଆକସ୍ମିକ ବୃଦ୍ଧି କିଶୋରକିଶୋରୀଙ୍କୁ କ'ଣ ଘଟାଇଥାଏ?",
+   "options": [
+    "ଦ୍ରୁତ ବୃଦ୍ଧି",
+    "ମାଂସପେଶୀର ଫୁଲା",
+    "ଅଚେତ ଅବସ୍ଥା",
+    "ମେଜାଜରେ ପରିବର୍ତ୍ତନ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-256",
+  "subject": "Physics",
+  "en": {
+   "question": "What is the term for the force that a magnet exerts on certain materials?",
+   "options": [
+    "magnetic force",
+    "gravitational force",
+    "positive force",
+    "potential force"
+   ]
+  },
+  "or": {
+   "question": "କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ପଦାର୍ଥ ଉପରେ ଚୁମ୍ବକ ଦ୍ୱାରା ପ୍ରୟୋଗ କରାଯାଉଥିବା ବଳର ନାମ କ'ଣ?",
+   "options": [
+    "magnetic force",
+    "gravitational force",
+    "positive force",
+    "potential force"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-257",
+  "subject": "Biology",
+  "en": {
+   "question": "What cells does the skeletal system make?",
+   "options": [
+    "brain cells",
+    "blood cells",
+    "Osteoclast",
+    "Dendritic cells"
+   ]
+  },
+  "or": {
+   "question": "ଅସ୍ଥିତନ୍ତ୍ର କେଉଁ କୋଷ ଉତ୍ପାଦନ କରେ?",
+   "options": [
+    "ମସ୍ତିଷ୍କ କୋଷ",
+    "ରକ୍ତ କୋଷ",
+    "Osteoclast",
+    "Dendritic cells"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-258",
+  "subject": "Biology",
+  "en": {
+   "question": "When a stream or river slows down, it starts dropping its what?",
+   "options": [
+    "organisms",
+    "fragments",
+    "pollutants",
+    "sediments"
+   ]
+  },
+  "or": {
+   "question": "ଯେତେବେଳେ ଗୋଟିଏ ଧାରା ବା ନଦୀର ବେଗ କମିଯାଏ, ସେତେବେଳେ ଏହା ନିଜର କଣ ଛାଡ଼ିଦିଏ?",
+   "options": [
+    "ଜୀବ",
+    "ଖଣ୍ଡ",
+    "ଦୂଷକ",
+    "ପଲି"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-259",
+  "subject": "Biology",
+  "en": {
+   "question": "What process, which is in many ways the opposite of photosynthesis, shows the interdependence of producers and consumers?",
+   "options": [
+    "primarily respiration",
+    "osmosis",
+    "decomposition",
+    "cellular respiration"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ପ୍ରକ୍ରିୟା, ଯାହା ଅନେକ ଦିଗରେ ଆଲୋକ ସଂଶ୍ଳେଷଣର ବିପରୀତ, ଉତ୍ପାଦକ ଏବଂ ଖାଦ୍ୟକଙ୍କ ମଧ୍ୟରେ ଥିବା ପରସ୍ପର ନିର୍ଭରଶୀଳତାକୁ ଦର୍ଶାଏ?",
+   "options": [
+    "ମୁଖ୍ୟତଃ ଶ୍ୱସନ",
+    "ପରାସରଣ",
+    "ବିଘଟନ",
+    "କୋଷୀୟ ଶ୍ୱସନ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-260",
+  "subject": "Biology",
+  "en": {
+   "question": "Which membranous organelles in a cell sequence enzyme and electron molecules for efficient cellular respiration?",
+   "options": [
+    "protons",
+    "bacterial",
+    "mitochondria",
+    "glucose"
+   ]
+  },
+  "or": {
+   "question": "କୋଷରେ କେଉଁ ଝିଲ୍ଲୀଯୁକ୍ତ ଅଙ୍ଗିକାଗୁଡ଼ିକ ଦକ୍ଷ କୋଷୀୟ ଶ୍ୱସନ ପାଇଁ ଏନଜାଇମ୍ ଏବଂ ଇଲେକ୍ଟ୍ରନ୍ ଅଣୁଗୁଡ଼ିକୁ କ୍ରମାନୁସାରେ ସଜ୍ଜିତ କରନ୍ତି?",
+   "options": [
+    "ପ୍ରୋଟନ୍",
+    "ବ୍ୟାକ୍ଟେରିଆଲ୍",
+    "ମାଇଟୋକଣ୍ଡ୍ରିଆ",
+    "ଗ୍ଲୁକୋଜ୍"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-261",
+  "subject": "Biology",
+  "en": {
+   "question": "In a plant, the flower contains what?",
+   "options": [
+    "bees and blossoms",
+    "seed and leaves",
+    "pollen and eggs",
+    "bud and stem"
+   ]
+  },
+  "or": {
+   "question": "ଗୋଟିଏ ଉଦ୍ଭିଦରେ, ଫୁଲ ମଧ୍ୟରେ କ'ଣ ଥାଏ?",
+   "options": [
+    "ମହୁମାଛି ଏବଂ କଳି",
+    "ମଞ୍ଜି ଏବଂ ପତ୍ର",
+    "ପରାଗ ଏବଂ ଡିମ୍ବାଣୁ",
+    "କଳି ଏବଂ କାଣ୍ଡ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-262",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What forms when one substances dissolves in another?",
+   "options": [
+    "a solution",
+    "a transition",
+    "complex",
+    "concentrate"
+   ]
+  },
+  "or": {
+   "question": "ଗୋଟିଏ ପଦାର୍ଥ ଅନ୍ୟ ଏକ ପଦାର୍ଥରେ ଦ୍ରବୀଭୂତ ହେଲେ କ'ଣ ଗଠିତ ହୁଏ?",
+   "options": [
+    "ଏକ ଦ୍ରବଣ",
+    "ଏକ ପରିବର୍ତ୍ତନ",
+    "ଜଟିଳ",
+    "ସାନ୍ଦ୍ର"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-263",
+  "subject": "Biology",
+  "en": {
+   "question": "What are thought to have evolved at least 200 million years ago from gymnosperms like gnetae?",
+   "options": [
+    "flowering plants",
+    "cone-bearing plants",
+    "yeasts",
+    "deciduous trees"
+   ]
+  },
+  "or": {
+   "question": "୨୦୦ ନିୟୁତ ବର୍ଷ ପୂର୍ବେ ଜିମ୍ନୋସ୍ପର୍ମ (gymnosperms) ଯେପରିକି gnetae ରୁ କେଉଁଟି ବିକଶିତ ହୋଇଥିବା ବୋଲି ବିଶ୍ୱାସ କରାଯାଏ?",
+   "options": [
+    "ଫୁଲ ଥିବା ଉଦ୍ଭିଦ (flowering plants)",
+    "କୋନ୍-ବହନକାରୀ ଉଦ୍ଭିଦ (cone-bearing plants)",
+    "ଇଷ୍ଟ (yeasts)",
+    "ପତ୍ରଝଡ଼ା ଗଛ (deciduous trees)"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-264",
+  "subject": "Chemistry",
+  "en": {
+   "question": "The chemical and/or physical agents that cause mutations are called what?",
+   "options": [
+    "dioxins",
+    "mutagens",
+    "genes",
+    "organelles"
+   ]
+  },
+  "or": {
+   "question": "ଯେଉଁ ରାସାୟନିକ ଏବଂ/କିମ୍ବା ଭୌତିକ କାରକଗୁଡ଼ିକ ମ୍ୟୁଟେସନ୍ ସୃଷ୍ଟି କରନ୍ତି, ସେଗୁଡ଼ିକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "dioxins",
+    "mutagens",
+    "genes",
+    "organelles"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-265",
+  "subject": "Physics",
+  "en": {
+   "question": "What is the force that opposes motion between two surfaces that are touching?",
+   "options": [
+    "friction",
+    "vibration",
+    "tension",
+    "gravity"
+   ]
+  },
+  "or": {
+   "question": "ଦୁଇଟି ସଂସ୍ପର୍ଶରେ ଥିବା ପୃଷ୍ଠ ମଧ୍ୟରେ ଗତିକୁ ପ୍ରତିରୋଧ କରୁଥିବା ବଳ କ'ଣ?",
+   "options": [
+    "ଘର୍ଷଣ",
+    "କମ୍ପନ",
+    "ଟାଣ",
+    "ମାଧ୍ୟାକର୍ଷଣ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-266",
+  "subject": "Biology",
+  "en": {
+   "question": "Skeletal, cardiac, and smooth are all types of what?",
+   "options": [
+    "Nervous",
+    "Connective",
+    "Epithelial",
+    "muscle"
+   ]
+  },
+  "or": {
+   "question": "କଙ୍କାଳୀୟ, ହୃଦ୍‌ପେଶୀ ଏବଂ ମସୃଣ ପେଶୀ ସମସ୍ତେ କିସର ପ୍ରକାର ଅଟନ୍ତି?",
+   "options": [
+    "ସ୍ନାୟୁ",
+    "ସଂଯୋଜକ",
+    "ଆବରଣୀ",
+    "ପେଶୀ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-267",
+  "subject": "Physics",
+  "en": {
+   "question": "The speed of a wave through connected harmonic oscillators depends on the distance between them, the spring constant, and the what?",
+   "options": [
+    "concentrations",
+    "temperature",
+    "mass",
+    "density"
+   ]
+  },
+  "or": {
+   "question": "ସଂଯୁକ୍ତ ହାର୍ମୋନିକ୍ ଅସିଲେଟର ମାଧ୍ୟମରେ ଏକ ତରଙ୍ଗର ବେଗ ସେମାନଙ୍କ ମଧ୍ୟରେ ଥିବା ଦୂରତା, ସ୍ପ୍ରିଙ୍ଗ୍ କନଷ୍ଟାଣ୍ଟ ଏବଂ କେଉଁଟି ଉପରେ ନିର୍ଭର କରେ?",
+   "options": [
+    "ସାନ୍ଦ୍ରତା (concentrations)",
+    "ତାପମାତ୍ରା",
+    "ବସ୍ତୁତ୍ୱ",
+    "ଘନତ୍ୱ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-268",
+  "subject": "Biology",
+  "en": {
+   "question": "Traits may also be controlled by multiple alleles or multiple what?",
+   "options": [
+    "eggs",
+    "chromosomes",
+    "genes",
+    "lesions"
+   ]
+  },
+  "or": {
+   "question": "ଗୁଣଗୁଡ଼ିକ ମଧ୍ୟ ଏକାଧିକ ଆଲିଲ୍ କିମ୍ବା ଏକାଧିକ କଣ ଦ୍ୱାରା ନିୟନ୍ତ୍ରିତ ହୋଇପାରେ?",
+   "options": [
+    "ଅଣ୍ଡା",
+    "କ୍ରୋମୋଜୋମ୍",
+    "ଜିନ୍",
+    "କ୍ଷତ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-269",
+  "subject": "Chemistry",
+  "en": {
+   "question": "How many atoms does water contain?",
+   "options": [
+    "4",
+    "6",
+    "9",
+    "3"
+   ]
+  },
+  "or": {
+   "question": "ଜଳରେ କେତୋଟି ପରମାଣୁ ଥାଏ?",
+   "options": [
+    "4",
+    "6",
+    "9",
+    "3"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-270",
+  "subject": "Physics",
+  "en": {
+   "question": "What is the only light that people can see?",
+   "options": [
+    "infrared light",
+    "visible light",
+    "UV light",
+    "spectrum light"
+   ]
+  },
+  "or": {
+   "question": "ଲୋକେ ଦେଖିପାରୁଥିବା ଏକମାତ୍ର ଆଲୋକ କେଉଁଟି?",
+   "options": [
+    "ଇନଫ୍ରାରେଡ୍ ଆଲୋକ",
+    "ଦୃଶ୍ୟମାନ ଆଲୋକ",
+    "UV ଆଲୋକ",
+    "ସ୍ପେକ୍ଟ୍ରମ୍ ଆଲୋକ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-271",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the name of the system that consists of a hierarchy of taxa, from the kingdom to the species?",
+   "options": [
+    "linnaean system",
+    "Bohr's law",
+    "Mendelian system",
+    "zoology"
+   ]
+  },
+  "or": {
+   "question": "ରାଜ୍ୟରୁ ପ୍ରଜାତି ପର୍ଯ୍ୟନ୍ତ ଟ୍ୟାକ୍ସାର ଏକ କ୍ରମାନୁସାରେ ବ୍ୟବସ୍ଥା ଥିବା ପ୍ରଣାଳୀର ନାମ କ'ଣ?",
+   "options": [
+    "linnaean system",
+    "Bohr's law",
+    "Mendelian system",
+    "zoology"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-272",
+  "subject": "Biology",
+  "en": {
+   "question": "If the dna from all 46 chromosomes in a human cell nucleus was laid out end to end, it would measure approximately how long?",
+   "options": [
+    "four meters",
+    "two meters",
+    "three meters",
+    "one meter"
+   ]
+  },
+  "or": {
+   "question": "ଯଦି ଜଣେ ମାନବ କୋଷର ନ୍ୟୁକ୍ଲିୟସରେ ଥିବା ସମସ୍ତ ୪୬ଟି କ୍ରୋମୋଜୋମର DNA କୁ ଗୋଟିଏ ପରେ ଗୋଟିଏ ସଜାଯାଏ, ତେବେ ଏହାର ଦୈର୍ଘ୍ୟ ପ୍ରାୟ କେତେ ହେବ?",
+   "options": [
+    "ଚାରି ମିଟର",
+    "ଦୁଇ ମିଟର",
+    "ତିନି ମିଟର",
+    "ଗୋଟିଏ ମିଟର"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-273",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What is a mixture of a solute in a solvent called?",
+   "options": [
+    "transition",
+    "solution",
+    "structure",
+    "link"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ଦ୍ରାବକରେ ଦ୍ରାବ୍ୟର ମିଶ୍ରଣକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "transition",
+    "solution",
+    "structure",
+    "link"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-274",
+  "subject": "Chemistry",
+  "en": {
+   "question": "Silver is an example of a mineral containing only one kind of what?",
+   "options": [
+    "element",
+    "mass",
+    "chemical",
+    "matter"
+   ]
+  },
+  "or": {
+   "question": "ରୂପା ହେଉଛି ଏକ ଖଣିଜର ଉଦାହରଣ ଯାହା କେବଳ ଗୋଟିଏ ପ୍ରକାରର କିଛି ଧାରଣ କରେ?",
+   "options": [
+    "ମୌଳିକ",
+    "ବସ୍ତୁତ୍ୱ",
+    "ରାସାୟନିକ",
+    "ପଦାର୍ଥ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-275",
+  "subject": "Chemistry",
+  "en": {
+   "question": "What particles ancient greeks propose that matter consists of ?",
+   "options": [
+    "ether",
+    "ions",
+    "molecules",
+    "atoms"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରାଚୀନ ଗ୍ରୀକ୍‌ମାନେ ପଦାର୍ଥ କେଉଁ କଣିକାରେ ଗଠିତ ବୋଲି ପ୍ରସ୍ତାବ ଦେଇଥିଲେ?",
+   "options": [
+    "ଇଥର",
+    "ଆୟନ",
+    "ଅଣୁ",
+    "ପରମାଣୁ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-276",
+  "subject": "Biology",
+  "en": {
+   "question": "Repolarization occurs when the membrane potential begins to move back toward its resting what?",
+   "options": [
+    "charge",
+    "tension",
+    "voltage",
+    "resistance"
+   ]
+  },
+  "or": {
+   "question": "ପୁନଃଧ୍ରୁବୀକରଣ ସେତେବେଳେ ଘଟେ ଯେତେବେଳେ ଝିଲ୍ଲୀ ବିଭବ ଏହାର ବିଶ୍ରାମ ଅବସ୍ଥାର ___ ଆଡ଼କୁ ଫେରିବାକୁ ଆରମ୍ଭ କରେ?",
+   "options": [
+    "ଚାର୍ଜ",
+    "ଟେନସନ",
+    "ଭୋଲ୍ଟେଜ୍",
+    "ପ୍ରତିରୋଧ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-277",
+  "subject": "Biology",
+  "en": {
+   "question": "Mollusks have a true coelom and a complete what?",
+   "options": [
+    "skeletal system",
+    "nerve system",
+    "tissues system",
+    "digestive system"
+   ]
+  },
+  "or": {
+   "question": "ମଲ୍ଲସ୍କଙ୍କର ଏକ ପ୍ରକୃତ ସିଲୋମ ଏବଂ ଏକ ସମ୍ପୂର୍ଣ୍ଣ କ'ଣ ଅଛି?",
+   "options": [
+    "ଅସ୍ଥିତନ୍ତ୍ର",
+    "ସ୍ନାୟୁତନ୍ତ୍ର",
+    "କଳାତନ୍ତ୍ର",
+    "ପାଚନତନ୍ତ୍ର"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-278",
+  "subject": "Biology",
+  "en": {
+   "question": "Which organelles, made of protein and ribosomal rna, build cellular proteins in the cytoplasm?",
+   "options": [
+    "ribosomes",
+    "chromosomes",
+    "chloroplasts",
+    "dna"
+   ]
+  },
+  "or": {
+   "question": "କୋଷର ସାଇଟୋପ୍ଲାଜମରେ କେଉଁ ଅଙ୍ଗିକାଗୁଡ଼ିକ ପ୍ରୋଟିନ ଏବଂ ରାଇବୋସୋମାଲ୍ RNA ରେ ନିର୍ମିତ ହୋଇ କୋଷୀୟ ପ୍ରୋଟିନ ସୃଷ୍ଟି କରନ୍ତି?",
+   "options": [
+    "ରାଇବୋସୋମ୍",
+    "କ୍ରୋମୋଜୋମ୍",
+    "କ୍ଲୋରୋପ୍ଲାଷ୍ଟ",
+    "DNA"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-279",
+  "subject": "Physics",
+  "en": {
+   "question": "What type of matter makes up most of the universe?",
+   "options": [
+    "liquid",
+    "plasma",
+    "carbon",
+    "gas"
+   ]
+  },
+  "or": {
+   "question": "ବ୍ରହ୍ମାଣ୍ଡର ଅଧିକାଂଶ ଅଂଶ କେଉଁ ପ୍ରକାରର ପଦାର୍ଥ ଦ୍ୱାରା ଗଠିତ?",
+   "options": [
+    "ତରଳ",
+    "ପ୍ଲାଜମା",
+    "କାର୍ବନ",
+    "ଗ୍ୟାସ୍"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-280",
+  "subject": "Biology",
+  "en": {
+   "question": "Most mammals are viviparous, which refers to what reproductive result?",
+   "options": [
+    "laying eggs",
+    "live birth",
+    "identical twins",
+    "spawning"
+   ]
+  },
+  "or": {
+   "question": "ଅଧିକାଂଶ ସ୍ତନ୍ୟପାୟୀ ପ୍ରାଣୀ ଜୀବଜନ୍ମା (viviparous), ଯାହା କେଉଁ ପ୍ରଜନନ ଫଳାଫଳକୁ ବୁଝାଏ?",
+   "options": [
+    "ଅଣ୍ଡା ଦେବା",
+    "ଜୀବଜନ୍ମା",
+    "ଯମଜ ସନ୍ତାନ",
+    "ମତ୍ସ୍ୟାଣ୍ଡୁ ଉତ୍ପାଦନ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-281",
+  "subject": "Biology",
+  "en": {
+   "question": "Proteins are polymers of what kind of acids?",
+   "options": [
+    "acetic",
+    "lactic",
+    "lipids",
+    "amino"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରୋଟିନ କେଉଁ ପ୍ରକାରର ଅମ୍ଳର ପଲିମର ଅଟେ?",
+   "options": [
+    "ଏସେଟିକ୍",
+    "ଲାକ୍ଟିକ୍",
+    "ଲିପିଡ୍",
+    "ଆମିନୋ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-282",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the official name for the study of life?",
+   "options": [
+    "botany",
+    "chemistry",
+    "geology",
+    "biology"
+   ]
+  },
+  "or": {
+   "question": "ଜୀବନ ଅଧ୍ୟୟନର ଆନୁଷ୍ଠାନିକ ନାମ କ'ଣ?",
+   "options": [
+    "ବୋଟାନି",
+    "ରସାୟନ ବିଜ୍ଞାନ",
+    "ଭୂତତ୍ତ୍ୱ ବିଜ୍ଞାନ",
+    "ଜୀବ ବିଜ୍ଞାନ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-283",
+  "subject": "Biology",
+  "en": {
+   "question": "What does an invertebrate, like a snail, not have?",
+   "options": [
+    "eyes",
+    "reproductive organs",
+    "a heart",
+    "backbone"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ଅମେରୁଦଣ୍ଡୀ ପ୍ରାଣୀ, ଯେପରିକି ଏକ ଶାମୁକା, କଣ ଧାରଣ କରେ ନାହିଁ?",
+   "options": [
+    "ଆଖି",
+    "ପ୍ରଜନନ ଅଙ୍ଗ",
+    "ହୃଦୟ",
+    "ମେରୁଦଣ୍ଡ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-284",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the dinosaur genus that's closest to modern birds?",
+   "options": [
+    "Rapter",
+    "diplodocus",
+    "sauropods",
+    "deinonychus"
+   ]
+  },
+  "or": {
+   "question": "ଆଧୁନିକ ପକ୍ଷୀମାନଙ୍କର ସବୁଠାରୁ ନିକଟତମ ଡାଇନୋସର ଗଣ କେଉଁଟି?",
+   "options": [
+    "Rapter",
+    "diplodocus",
+    "sauropods",
+    "deinonychus"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-285",
+  "subject": "Biology",
+  "en": {
+   "question": "In what type of organisms are daughter cells individuals?",
+   "options": [
+    "unicellular organisms",
+    "hematopoietic organisms",
+    "multicellular organisms",
+    "macroscopic organisms"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ପ୍ରକାରର ଜୀବମାନଙ୍କରେ କନ୍ୟା କୋଷଗୁଡ଼ିକ ବ୍ୟକ୍ତିବିଶେଷ ଅଟନ୍ତି?",
+   "options": [
+    "ଏକକୋଷୀ ଜୀବ",
+    "ରକ୍ତ ସୃଷ୍ଟିକାରୀ ଜୀବ",
+    "ବହୁକୋଷୀ ଜୀବ",
+    "ସ୍ଥୂଳଦର୍ଶୀ ଜୀବ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-286",
+  "subject": "Biology",
+  "en": {
+   "question": "What group was long considered part of the plant kingdom because of obvious similarities; both are immobile, have cell walls, and grow in soil?",
+   "options": [
+    "coral",
+    "mosses",
+    "fungi",
+    "bacteria"
+   ]
+  },
+  "or": {
+   "question": "କେଉଁ ଗୋଷ୍ଠୀକୁ ଦୀର୍ଘ ଦିନ ଧରି ଉଦ୍ଭିଦ ଜଗତର ଅଂଶ ବୋଲି ବିଚାର କରାଯାଉଥିଲା କାରଣ ସେମାନଙ୍କ ମଧ୍ୟରେ ସ୍ପଷ୍ଟ ସାଦୃଶ୍ୟ ରହିଛି; ଉଭୟ ଅଚଳ, ସେମାନଙ୍କର କୋଷ ଭିତ୍ତି ଅଛି ଏବଂ ସେମାନେ ମାଟିରେ ବଢ଼ନ୍ତି?",
+   "options": [
+    "ପ୍ରବାଳ",
+    "ମସ୍",
+    "ଫଙ୍ଗି",
+    "ବ୍ୟାକ୍ଟେରିଆ"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-287",
+  "subject": "Physics",
+  "en": {
+   "question": "What type of waves transmit the energy of an earthquake?",
+   "options": [
+    "volcanic waves",
+    "sonic waves",
+    "tectonic waves",
+    "seismic waves"
+   ]
+  },
+  "or": {
+   "question": "ଭୂମିକମ୍ପର ଶକ୍ତିକୁ କେଉଁ ପ୍ରକାରର ତରଙ୍ଗ ସଞ୍ଚାରିତ କରେ?",
+   "options": [
+    "ଜ୍ୱାଳାମୁଖୀ ତରଙ୍ଗ",
+    "ଶବ୍ଦ ତରଙ୍ଗ",
+    "ଟେକ୍ଟୋନିକ୍ ତରଙ୍ଗ",
+    "ସିସ୍ମିକ୍ ତରଙ୍ଗ"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-288",
+  "subject": "Physics",
+  "en": {
+   "question": "In our bodies, the chest cavity is a clear example of a system at what?",
+   "options": [
+    "resonance",
+    "default",
+    "rest",
+    "scale"
+   ]
+  },
+  "or": {
+   "question": "ଆମ ଶରୀରରେ, ବୁକ ଗହ୍ୱର ଏକ ସ୍ପଷ୍ଟ ଉଦାହରଣ ଯେ ଏହା କେଉଁ ଅବସ୍ଥାରେ ଏକ ତନ୍ତ୍ର?",
+   "options": [
+    "resonance",
+    "default",
+    "rest",
+    "scale"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-289",
+  "subject": "Biology",
+  "en": {
+   "question": "How do prokaryotic cells divide?",
+   "options": [
+    "Fusion",
+    "binary fission",
+    "multiple fission",
+    "function fission"
+   ]
+  },
+  "or": {
+   "question": "ପ୍ରୋକାରିଓଟିକ୍ କୋଷଗୁଡ଼ିକ କିପରି ବିଭାଜିତ ହୁଅନ୍ତି?",
+   "options": [
+    "Fusion",
+    "binary fission",
+    "multiple fission",
+    "function fission"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-290",
+  "subject": "Biology",
+  "en": {
+   "question": "What is the term for a series of biochemical reactions by which an organism converts a given reactant to a specific end product?",
+   "options": [
+    "hydrogen pathway",
+    "metabolic pathway",
+    "internal pathway",
+    "direct pathway"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ଜୀବ ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ପ୍ରତିକାରକକୁ ଏକ ନିର୍ଦ୍ଦିଷ୍ଟ ଅନ୍ତିମ ଉତ୍ପାଦରେ ପରିଣତ କରିବା ପାଇଁ ଯେଉଁ ଜୈବ ରାସାୟନିକ ପ୍ରତିକ୍ରିୟାଗୁଡ଼ିକର ଧାରାବାହିକତା ଅନୁସରଣ କରେ, ତାହାର ଶବ୍ଦଟି କ'ଣ?",
+   "options": [
+    "ହାଇଡ୍ରୋଜେନ ପାଥୱେ",
+    "ମେଟାବୋଲିକ ପାଥୱେ",
+    "ଆଭ୍ୟନ୍ତରୀଣ ପାଥୱେ",
+    "ପ୍ରତ୍ୟକ୍ଷ ପାଥୱେ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-291",
+  "subject": "Biology",
+  "en": {
+   "question": "Exemplified by sea stars and sand dollars, echinoderms have a calcareous structure developed by pigment cells and made of ossicles, which is called what?",
+   "options": [
+    "hydrostatic skeleton",
+    "endoskeleton",
+    "exoskeleton",
+    "thorax"
+   ]
+  },
+  "or": {
+   "question": "ସମୁଦ୍ର ତାରା ଏବଂ ବାଲି ଡଲାର ଦ୍ୱାରା ଉଦାହରଣୀକୃତ, ଏକିନୋଡର୍ମମାନଙ୍କର ଏକ କ୍ୟାଲସିଅସ୍ ଗଠନ ରହିଛି ଯାହା ରଞ୍ଜକ କୋଷ ଦ୍ୱାରା ବିକଶିତ ହୋଇଥାଏ ଏବଂ ଅସିକଲ୍ (ossicles) ଦ୍ୱାରା ନିର୍ମିତ, ଯାହାକୁ କ'ଣ କୁହାଯାଏ?",
+   "options": [
+    "ହାଇଡ୍ରୋଷ୍ଟାଟିକ୍ କଙ୍କାଳ",
+    "ଏଣ୍ଡୋସ୍କେଲିଟନ",
+    "ଏକ୍ସୋସ୍କେଲିଟନ",
+    "ଥୋରାକ୍ସ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-292",
+  "subject": "Biology",
+  "en": {
+   "question": "What phase does the nuclear envelope begin to break down?",
+   "options": [
+    "pasiphaë i",
+    "prophase i",
+    "interphase",
+    "nitrogenase i"
+   ]
+  },
+  "or": {
+   "question": "ନ୍ୟୁକ୍ଲିୟର ଏନଭେଲପ୍ କେଉଁ ପର୍ଯ୍ୟାୟରେ ଭାଙ୍ଗିବା ଆରମ୍ଭ କରେ?",
+   "options": [
+    "pasiphaë i",
+    "prophase i",
+    "interphase",
+    "nitrogenase i"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-293",
+  "subject": "Biology",
+  "en": {
+   "question": "What are formed when cells from the male and female parts of the plant combine?",
+   "options": [
+    "trees",
+    "seeds",
+    "varieties",
+    "atoms."
+   ]
+  },
+  "or": {
+   "question": "ଉଦ୍ଭିଦର ପୁରୁଷ ଏବଂ ମହିଳା ଅଂଶର କୋଷଗୁଡ଼ିକ ମିଳିତ ହେଲେ କ'ଣ ଗଠିତ ହୁଏ?",
+   "options": [
+    "ଗଛ",
+    "ମଞ୍ଜି",
+    "ପ୍ରକାର",
+    "ପରମାଣୁ।"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-294",
+  "subject": "Biology",
+  "en": {
+   "question": "What is another name for anther pollen sacs?",
+   "options": [
+    "Megasporangia",
+    "Gametangia",
+    "microsporangia",
+    "ganglia"
+   ]
+  },
+  "or": {
+   "question": "ପରାଗ କୋଷ ପାଇଁ ଅନ୍ୟ ନାମ କ'ଣ?",
+   "options": [
+    "Megasporangia",
+    "Gametangia",
+    "microsporangia",
+    "ganglia"
+   ]
+  },
+  "answer": 2
+ },
+ {
+  "id": "sciq-test-295",
+  "subject": "Biology",
+  "en": {
+   "question": "What is released to lubricate the vagina to facilitate intercourse?",
+   "options": [
+    "vaginal secretions",
+    "urine",
+    "semen",
+    "blood"
+   ]
+  },
+  "or": {
+   "question": "ସମ୍ଭୋଗ ସୁଗମ କରିବା ପାଇଁ ଯୋନିକୁ ପିଚ୍ଛିଳ କରିବା ନିମନ୍ତେ କ'ଣ ନିର୍ଗତ ହୁଏ?",
+   "options": [
+    "ଯୋନି ସ୍ରାବ",
+    "ପ୍ରସ୍ରାବ",
+    "ବୀର୍ଯ୍ୟ",
+    "ରକ୍ତ"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-296",
+  "subject": "Biology",
+  "en": {
+   "question": "Cnidarians are an example of organisms that possess a simple type of what system, used for sensing touch?",
+   "options": [
+    "bacterial system",
+    "lymphatic system",
+    "circulatory system",
+    "nervous system"
+   ]
+  },
+  "or": {
+   "question": "ସିନିଡେରିଆନ୍ (Cnidarians) ସେହି ଜୀବମାନଙ୍କର ଏକ ଉଦାହରଣ ଯେଉଁମାନେ ସ୍ପର୍ଶ ଅନୁଭବ କରିବା ପାଇଁ ବ୍ୟବହୃତ ଏକ ସରଳ ପ୍ରକାରର କେଉଁ ତନ୍ତ୍ର ଧାରଣ କରନ୍ତି?",
+   "options": [
+    "ବ୍ୟାକ୍ଟେରିଆଲ୍ ତନ୍ତ୍ର",
+    "ଲିମ୍ଫାଟିକ୍ ତନ୍ତ୍ର",
+    "ସଞ୍ଚାଳନ ତନ୍ତ୍ର",
+    "ସ୍ନାୟୁ ତନ୍ତ୍ର"
+   ]
+  },
+  "answer": 3
+ },
+ {
+  "id": "sciq-test-297",
+  "subject": "Physics",
+  "en": {
+   "question": "What can we learn about a wave by finding the product of the wavelength and frequency?",
+   "options": [
+    "speed",
+    "decibels",
+    "type",
+    "volume"
+   ]
+  },
+  "or": {
+   "question": "ତରଙ୍ଗର ତରଙ୍ଗଦୈର୍ଘ୍ୟ ଏବଂ ଆବୃତ୍ତିର ଗୁଣନଫଳ ନିର୍ଣ୍ଣୟ କରି ଆମେ ତରଙ୍ଗ ସମ୍ବନ୍ଧରେ କ'ଣ ଜାଣିପାରିବା?",
+   "options": [
+    "ବେଗ",
+    "ଡେସିବଲ୍",
+    "ପ୍ରକାର",
+    "ଭଲ୍ୟୁମ୍"
+   ]
+  },
+  "answer": 0
+ },
+ {
+  "id": "sciq-test-298",
+  "subject": "Biology",
+  "en": {
+   "question": "Where are liverworts most often found?",
+   "options": [
+    "in deserts",
+    "along stream beds",
+    "on mountains",
+    "in the ocean"
+   ]
+  },
+  "or": {
+   "question": "ଲିଭରୱର୍ଟଗୁଡ଼ିକ ସାଧାରଣତଃ କେଉଁଠାରେ ମିଳନ୍ତି?",
+   "options": [
+    "ମରୁଭୂମିରେ",
+    "ନଦୀ କୂଳରେ",
+    "ପର୍ବତରେ",
+    "ସମୁଦ୍ରରେ"
+   ]
+  },
+  "answer": 1
+ },
+ {
+  "id": "sciq-test-299",
+  "subject": "Biology",
+  "en": {
+   "question": "What does a continuous string of earthquakes indicate about a volcano?",
+   "options": [
+    "extinction is close",
+    "eruption is close",
+    "it is heating up",
+    "it is cooling down"
+   ]
+  },
+  "or": {
+   "question": "ଏକ ଅଗ୍ନିଗିରିରେ ଭୂମିକମ୍ପର ଏକ ନିରନ୍ତର ଧାରା କ'ଣ ସୂଚାଏ?",
+   "options": [
+    "ବିଲୁପ୍ତି ନିକଟତର",
+    "ଅଗ୍ନ୍ୟୁତ୍ପାତ ନିକଟତର",
+    "ଏହା ତାପିତ ହେଉଛି",
+    "ଏହା ଥଣ୍ଡା ହେଉଛି"
+   ]
+  },
+  "answer": 1
+ }
 ]

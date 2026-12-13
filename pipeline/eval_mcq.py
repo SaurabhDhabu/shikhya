@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 root = pathlib.Path(__file__).resolve().parent.parent; load_dotenv(root / '.env')
 from openai import OpenAI
 ap = argparse.ArgumentParser(); ap.add_argument('--lang', required=True); ap.add_argument('--context', action='store_true')
-ap.add_argument('--limit', type=int, default=0); ap.add_argument('--model', default=os.getenv('LLM_MODEL', 'gpt-4o-mini'))
+ap.add_argument('--limit', type=int, default=0); ap.add_argument('--retry-errors', action='store_true'); ap.add_argument('--model', default=os.getenv('LLM_MODEL', 'gpt-4o-mini'))
 a = ap.parse_args()
 cli = OpenAI(base_url=os.getenv('PRUNE_BASE_URL', 'https://api.withprune.com/v1'), api_key=os.environ['PRUNE_API_KEY'])
 items = [json.loads(l) for l in (root / 'data/eval_set.jsonl').read_text().splitlines() if l.strip()]
@@ -29,18 +29,26 @@ def ask(it):
         ex = '\n\n'.join(f"Q: {r.get('prompt','')}\nA: {r.get('completion','')}" for r in top_ctx(body))
         msgs.append({'role': 'system', 'content': 'Reference Odia science notes:\n' + ex})
     msgs.append({'role': 'user', 'content': body})
-    for t in range(4):
+    for t in range(6):
         try:
             r = cli.chat.completions.create(model=a.model, messages=msgs, temperature=0, max_tokens=5)
             txt = r.choices[0].message.content or ''; m = re.search(r'[ABCD]', txt.upper())
             meta = getattr(r, 'prune_metadata', None) or (r.model_extra or {}).get('prune_metadata')
             return {'id': it['id'], 'pred': 'ABCD'.index(m.group()) if m else -1, 'answer': it['answer'], 'raw': txt, 'prune': meta}
         except Exception as e:
-            time.sleep(2 * (t + 1)); err = str(e)
+            time.sleep(15 if '429' in str(e) else 2 * (t + 1)); err = str(e)
     return {'id': it['id'], 'pred': -1, 'answer': it['answer'], 'error': err}
-with cf.ThreadPoolExecutor(4) as ex: res = list(ex.map(ask, items))
-acc = sum(r['pred'] == r['answer'] for r in res) / len(res)
 tag = f"{a.lang}{'_ctx' if a.context else ''}_{a.model.replace('/', '-')}"
+prev_f = root / f'data/results/{tag}.json'
+if a.retry_errors and prev_f.exists():
+    prev = {x['id']: x for x in json.loads(prev_f.read_text())['items']}
+    todo = [it for it in items if 'error' in prev.get(it['id'], {'error': 1})]
+    print('retrying', len(todo))
+    with cf.ThreadPoolExecutor(2) as ex: redo = {r['id']: r for r in ex.map(ask, todo)}
+    res = [redo.get(it['id'], prev.get(it['id'])) for it in items]
+else:
+    with cf.ThreadPoolExecutor(2) as ex: res = list(ex.map(ask, items))
+acc = sum(r['pred'] == r['answer'] for r in res) / len(res)
 (root / 'data/results').mkdir(exist_ok=True)
 (root / f'data/results/{tag}.json').write_text(json.dumps({'tag': tag, 'n': len(res), 'acc': acc, 'errors': sum('error' in r for r in res), 'items': res}, ensure_ascii=False, indent=1))
 print(tag, 'n', len(res), 'acc', round(acc, 4), 'errors', sum('error' in r for r in res))

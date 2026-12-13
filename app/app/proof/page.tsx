@@ -24,7 +24,6 @@ const SPONSORS = [
       "Every LLM call goes through the Prune gateway; provider keys stay in its vault",
       "Signed receipt for each call, shown under every answer",
       "Response cache: the same doubt asked twice costs nothing the second time",
-      "Spend cap per student, so AI cost can never overrun a school's budget",
     ],
   },
   {
