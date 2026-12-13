@@ -27,7 +27,7 @@ for j, g in by_join.items():
     if L[m.group(1)] != ans: qc['answer_letter_changed'] += 1; continue
     if len(set(oo)) < 4: qc['duplicate_options'].append({'id': en['id'], 'en': eo, 'or': oo}); continue
     items.append({'id': en['id'], 'en': {'question': eq, 'options': eo}, 'or': {'question': oq, 'options': oo}, 'answer': ans})
-items.sort(key=lambda x: int(x['id'].split('-')[-1]))
+items.sort(key=lambda x: (len(x['id']), x['id']))
 (DATA / 'eval_set.jsonl').write_text(''.join(json.dumps(i, ensure_ascii=False) + '\n' for i in items))
 qc['usable'] = len(items)
 (DATA / 'adaption/translation_qc.json').write_text(json.dumps(qc, ensure_ascii=False, indent=1))
