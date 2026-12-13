@@ -59,6 +59,11 @@ async function load(): Promise<Row[]> {
   return rows;
 }
 
+/** True when the Adaption Odia notes file is present and has at least one row. */
+export async function contextAvailable(): Promise<boolean> {
+  return (await load()).length > 0;
+}
+
 export async function retrieve(query: string, k = 3): Promise<string[]> {
   const rows = await load();
   if (rows.length === 0) return [];

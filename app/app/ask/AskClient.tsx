@@ -2,166 +2,126 @@
 import { useEffect, useRef, useState } from "react";
 import PruneChip from "@/components/PruneChip";
 import Markdown from "@/components/Markdown";
+import { SAMPLE_DOUBTS } from "@/lib/samples";
 
-type Turn = {
-  id: number;
-  question: string;
+type Answer = {
+  grounded: boolean;
+  loading: boolean;
   answer?: string;
   prune?: unknown;
   mock?: boolean;
+  contextUsed?: number;
+  groundingAvailable?: boolean;
   error?: string;
-  loading: boolean;
 };
 
+type Turn = { id: number; question: string; compare: boolean; answers: Answer[] };
+
 const MAX_LEN = 1000;
-const MAX_RECORD_MS = 30_000;
 
-export default function AskClient() {
-  const [text, setText] = useState("");
-  const [turns, setTurns] = useState<Turn[]>([]);
-  const [recording, setRecording] = useState(false);
-  const [transcribing, setTranscribing] = useState(false);
-  const [voiceNote, setVoiceNote] = useState<string | null>(null);
-  const [speakingId, setSpeakingId] = useState<number | null>(null);
-  const recRef = useRef<MediaRecorder | null>(null);
-  const chunksRef = useRef<Blob[]>([]);
-  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const audioRef = useRef<HTMLAudioElement | null>(null);
-  const nextId = useRef(1);
-
-  useEffect(() => {
-    return () => {
-      if (timerRef.current) clearTimeout(timerRef.current);
-      recRef.current?.stream.getTracks().forEach((t) => t.stop());
-      audioRef.current?.pause();
+async function fetchAnswer(question: string, grounded: boolean): Promise<Omit<Answer, "loading">> {
+  try {
+    const res = await fetch("/api/ask", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question, grounded }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) return { grounded, error: data?.error || "Something went wrong" };
+    return {
+      grounded,
+      answer: String(data.answer ?? ""),
+      prune: data.prune,
+      mock: Boolean(data.mock),
+      contextUsed: typeof data.contextUsed === "number" ? data.contextUsed : 0,
+      groundingAvailable: Boolean(data.groundingAvailable),
     };
-  }, []);
+  } catch {
+    return { grounded, error: "Network error. Please try again." };
+  }
+}
 
-  async function ask(question: string) {
+function AnswerCard({ a, labelled }: { a: Answer; labelled: boolean }) {
+  return (
+    <div
+      className={
+        labelled
+          ? `space-y-3 rounded-xl border p-4 ${a.grounded ? "border-brand/30 bg-brand-soft/40" : "border-black/10 bg-paper/60"}`
+          : "space-y-3"
+      }
+    >
+      {labelled && (
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
+          <p className={`text-sm font-semibold ${a.grounded ? "text-brand" : "text-ink"}`}>
+            {a.grounded ? "Grounded with Adaption Odia notes" : "Base model (no notes)"}
+          </p>
+        </div>
+      )}
+      {a.loading && <p className="text-sm text-muted animate-pulse">Thinking in Odia…</p>}
+      {a.error && <p className="text-sm text-rose-600">{a.error}</p>}
+      {a.answer !== undefined && (
+        <>
+          <Markdown text={a.answer} className="odia text-base leading-relaxed" />
+          {a.grounded && (
+            <p className="text-xs text-muted">
+              {a.groundingAvailable
+                ? `Used ${a.contextUsed ?? 0} Adaption Odia note${a.contextUsed === 1 ? "" : "s"} as context`
+                : "Adaption Odia notes not loaded on this server, so this answer is ungrounded"}
+            </p>
+          )}
+          <PruneChip prune={a.prune} mock={a.mock} />
+        </>
+      )}
+    </div>
+  );
+}
+
+export default function AskClient({ initialQuestion = "", autoCompare = false }: { initialQuestion?: string; autoCompare?: boolean }) {
+  const [text, setText] = useState(initialQuestion.slice(0, MAX_LEN));
+  const [grounded, setGrounded] = useState(true);
+  const [turns, setTurns] = useState<Turn[]>([]);
+  const nextId = useRef(1);
+  const autoRan = useRef(false);
+
+  function update(id: number, idx: number, a: Omit<Answer, "loading">) {
+    setTurns((ts) =>
+      ts.map((t) => (t.id === id ? { ...t, answers: t.answers.map((x, i) => (i === idx ? { ...a, loading: false } : x)) } : t)),
+    );
+  }
+
+  function run(question: string, compare: boolean) {
     const q = question.trim();
     if (q.length < 2) return;
     const id = nextId.current++;
-    setTurns((t) => [{ id, question: q, loading: true }, ...t]);
-    setText("");
-    try {
-      const res = await fetch("/api/ask", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question: q }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data?.error || "Something went wrong");
-      setTurns((t) =>
-        t.map((x) => (x.id === id ? { ...x, loading: false, answer: data.answer, prune: data.prune, mock: Boolean(data.mock) } : x)),
-      );
-    } catch (e) {
-      const msg = e instanceof Error ? e.message : "Something went wrong";
-      setTurns((t) => t.map((x) => (x.id === id ? { ...x, loading: false, error: msg } : x)));
-    }
+    const modes = compare ? [false, true] : [grounded];
+    setTurns((t) => [{ id, question: q, compare, answers: modes.map((g) => ({ grounded: g, loading: true })) }, ...t]);
+    modes.forEach((g, i) => fetchAnswer(q, g).then((a) => update(id, i, a)));
   }
 
-  async function startRecording() {
-    setVoiceNote(null);
-    if (typeof window === "undefined" || !navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === "undefined") {
-      setVoiceNote("Voice is not supported on this browser. Please type.");
-      return;
-    }
-    try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      const rec = new MediaRecorder(stream);
-      chunksRef.current = [];
-      rec.ondataavailable = (e) => e.data.size && chunksRef.current.push(e.data);
-      rec.onstop = async () => {
-        stream.getTracks().forEach((t) => t.stop());
-        if (timerRef.current) clearTimeout(timerRef.current);
-        const blob = new Blob(chunksRef.current, { type: rec.mimeType || "audio/webm" });
-        await transcribe(blob);
-      };
-      rec.start();
-      recRef.current = rec;
-      setRecording(true);
-      timerRef.current = setTimeout(() => rec.state === "recording" && rec.stop(), MAX_RECORD_MS);
-    } catch {
-      setVoiceNote("Microphone permission denied. Please type your question.");
-    }
-  }
+  useEffect(() => {
+    if (autoRan.current || !autoCompare || initialQuestion.trim().length < 2) return;
+    autoRan.current = true;
+    run(initialQuestion, true);
+    // run once on mount from the ?q=&compare=1 link
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
-  function stopRecording() {
-    setRecording(false);
-    if (recRef.current?.state === "recording") recRef.current.stop();
-  }
-
-  async function transcribe(blob: Blob) {
-    setTranscribing(true);
-    try {
-      const form = new FormData();
-      form.append("audio", blob, "speech.webm");
-      const res = await fetch("/api/stt", { method: "POST", body: form });
-      const data = await res.json().catch(() => ({}));
-      if (res.status === 501) {
-        setVoiceNote("Voice unavailable, please type. · ଭଏସ୍ ଉପଲବ୍ଧ ନାହିଁ, ଦୟାକରି ଟାଇପ୍ କରନ୍ତୁ।");
-        return;
-      }
-      if (!res.ok || !data.transcript) {
-        setVoiceNote(data?.error || "Could not understand the audio. Please type.");
-        return;
-      }
-      setText(String(data.transcript).slice(0, MAX_LEN));
-      if (data.language && data.language !== "or-IN") {
-        setVoiceNote(`Heard using ${data.language} (Odia speech not available). Check the text, then press Ask.`);
-      }
-    } catch {
-      setVoiceNote("Voice unavailable, please type.");
-    } finally {
-      setTranscribing(false);
-    }
-  }
-
-  async function readAloud(turn: Turn) {
-    if (!turn.answer) return;
-    audioRef.current?.pause();
-    setSpeakingId(turn.id);
-    try {
-      const res = await fetch("/api/tts", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ text: turn.answer.slice(0, 2000) }),
-      });
-      if (!res.ok) {
-        const data = await res.json().catch(() => ({}));
-        setVoiceNote(res.status === 501 ? "Read-aloud is not available yet." : data?.error || "Read-aloud failed.");
-        setSpeakingId(null);
-        return;
-      }
-      const url = URL.createObjectURL(await res.blob());
-      const audio = new Audio(url);
-      audioRef.current = audio;
-      audio.onended = () => {
-        URL.revokeObjectURL(url);
-        setSpeakingId(null);
-      };
-      await audio.play();
-    } catch {
-      setVoiceNote("Read-aloud failed.");
-      setSpeakingId(null);
-    }
-  }
-
-  const busy = recording || transcribing;
+  const busy = turns.some((t) => t.answers.some((a) => a.loading));
+  const canSend = text.trim().length >= 2;
 
   return (
     <div className="space-y-6">
       <div>
         <h1 className="text-2xl font-semibold">Ask a doubt</h1>
-        <p className="odia text-muted">ଆପଣଙ୍କ ସନ୍ଦେହ ଟାଇପ୍ କରନ୍ତୁ କିମ୍ବା କୁହନ୍ତୁ</p>
+        <p className="odia text-muted">ଓଡ଼ିଆରେ ଆପଣଙ୍କ ସନ୍ଦେହ ଲେଖନ୍ତୁ</p>
       </div>
 
       <form
         onSubmit={(e) => {
           e.preventDefault();
-          ask(text);
+          run(text, false);
         }}
-        className="rounded-2xl bg-white border border-black/5 shadow-sm p-4 space-y-3"
+        className="rounded-2xl bg-white border border-black/5 shadow-sm p-4 sm:p-5 space-y-4"
       >
         <label htmlFor="q" className="sr-only">Your question</label>
         <textarea
@@ -169,60 +129,82 @@ export default function AskClient() {
           value={text}
           onChange={(e) => setText(e.target.value.slice(0, MAX_LEN))}
           maxLength={MAX_LEN}
-          rows={3}
-          placeholder="ଉଦାହରଣ: ନିଉଟନ୍‌ଙ୍କ ଦ୍ୱିତୀୟ ନିୟମ (Newton's second law) କ'ଣ?"
-          className="odia w-full resize-y rounded-xl border border-black/10 bg-paper/50 p-3 text-base outline-none focus:border-brand"
+          rows={4}
+          autoFocus={!initialQuestion}
+          placeholder="ଆପଣଙ୍କ ପ୍ରଶ୍ନ ଏଠାରେ ଲେଖନ୍ତୁ… (e.g. ପ୍ରକାଶ ସଂଶ୍ଳେଷଣ କ'ଣ?)"
+          className="odia w-full resize-y rounded-xl border border-black/10 bg-paper/50 p-4 text-lg outline-none focus:border-brand focus:bg-white"
         />
-        <div className="flex items-center justify-between gap-3">
-          <button
-            type="button"
-            onClick={recording ? stopRecording : startRecording}
-            disabled={transcribing}
-            aria-pressed={recording}
-            className={`min-h-11 inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium border transition ${
-              recording ? "bg-rose-600 text-white border-rose-600 animate-pulse" : "bg-white border-black/10 hover:border-brand/40"
-            } disabled:opacity-50`}
-          >
-            <span aria-hidden>{recording ? "■" : "🎤"}</span>
-            {recording ? "Stop" : transcribing ? "Listening…" : "Speak"}
-          </button>
-          <div className="flex items-center gap-3">
-            <span className="text-xs text-muted tabular-nums">{text.length}/{MAX_LEN}</span>
-            <button
-              type="submit"
-              disabled={busy || text.trim().length < 2}
-              className="min-h-11 rounded-full bg-brand px-6 py-2 text-white font-medium disabled:opacity-40"
-            >
-              Ask <span className="odia">· ପଚାରନ୍ତୁ</span>
-            </button>
+
+        <div className="space-y-2">
+          <p className="text-xs font-medium uppercase tracking-wide text-muted">Try a sample · ନମୁନା</p>
+          <div className="flex flex-wrap gap-2">
+            {SAMPLE_DOUBTS.map((s) => (
+              <button
+                key={s.odia}
+                type="button"
+                onClick={() => setText(s.odia)}
+                title={s.en}
+                className="odia min-h-10 rounded-full border border-brand/25 bg-brand-soft/60 px-3.5 py-1.5 text-sm text-ink hover:border-brand/60"
+              >
+                {s.odia}
+              </button>
+            ))}
           </div>
         </div>
-        {voiceNote && <p className="text-sm text-accent odia" role="status">{voiceNote}</p>}
+
+        <label className="flex cursor-pointer select-none items-center justify-between gap-3 rounded-xl bg-paper/70 px-3 py-2.5">
+          <span className="text-sm">
+            <span className="font-medium">Grounded with Adaption Odia notes</span>
+            <span className="block text-xs text-muted">Retrieves Adaption-invented Odia explanations as context</span>
+          </span>
+          <button
+            type="button"
+            role="switch"
+            aria-checked={grounded}
+            aria-label="Grounded with Adaption Odia notes"
+            onClick={() => setGrounded((v) => !v)}
+            className={`relative h-7 w-12 shrink-0 rounded-full transition ${grounded ? "bg-brand" : "bg-black/20"}`}
+          >
+            <span className={`absolute top-1 h-5 w-5 rounded-full bg-white shadow transition-all ${grounded ? "left-6" : "left-1"}`} />
+          </button>
+        </label>
+
+        <div className="flex flex-wrap items-center justify-end gap-3">
+          <span className="mr-auto text-xs text-muted tabular-nums">{text.length}/{MAX_LEN}</span>
+          <button
+            type="button"
+            onClick={() => run(text, true)}
+            disabled={!canSend}
+            className="min-h-11 rounded-full border border-brand/40 bg-white px-5 py-2 font-medium text-brand hover:bg-brand-soft disabled:opacity-40"
+            title="Ask both ways: base model and grounded with Adaption notes"
+          >
+            Compare base vs grounded
+          </button>
+          <button
+            type="submit"
+            disabled={!canSend}
+            className="min-h-11 rounded-full bg-brand px-6 py-2 font-medium text-white disabled:opacity-40"
+          >
+            Ask <span className="odia">· ପଚାରନ୍ତୁ</span>
+          </button>
+        </div>
+        {busy && <p className="sr-only" role="status">Waiting for the answer</p>}
       </form>
 
       <ul className="space-y-4">
         {turns.map((t) => (
-          <li key={t.id} className="rounded-2xl bg-white border border-black/5 shadow-sm p-5 space-y-3">
+          <li key={t.id} className="rounded-2xl bg-white border border-black/5 shadow-sm p-4 sm:p-5 space-y-3">
             <p className="odia text-sm text-muted">
               <span className="font-semibold text-ink">Q:</span> {t.question}
             </p>
-            {t.loading && <p className="text-sm text-muted animate-pulse">Thinking in Odia…</p>}
-            {t.error && <p className="text-sm text-rose-600">{t.error}</p>}
-            {t.answer && (
-              <>
-                <Markdown text={t.answer} className="odia text-base" />
-                <div className="flex flex-wrap items-center gap-3">
-                  <button
-                    type="button"
-                    onClick={() => readAloud(t)}
-                    disabled={speakingId === t.id}
-                    className="min-h-10 rounded-full border border-brand/30 px-4 py-1.5 text-sm text-brand font-medium hover:bg-brand-soft disabled:opacity-50"
-                  >
-                    🔊 {speakingId === t.id ? "Playing…" : "Read aloud"}
-                  </button>
-                  <PruneChip prune={t.prune} mock={t.mock} />
-                </div>
-              </>
+            {t.compare ? (
+              <div className="grid gap-3 md:grid-cols-2">
+                {t.answers.map((a) => (
+                  <AnswerCard key={String(a.grounded)} a={a} labelled />
+                ))}
+              </div>
+            ) : (
+              <AnswerCard a={t.answers[0]} labelled={false} />
             )}
           </li>
         ))}
