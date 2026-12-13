@@ -3,6 +3,7 @@ import { useMemo, useState } from "react";
 import { CHECKLISTS, evaluate, tr, type Answers, type Item, type Level, type VisitType } from "@/lib/visit/rules";
 import { EN, type StringKey } from "@/lib/visit/strings.en";
 import PregnancyCalc from "@/components/visit/PregnancyCalc";
+import VaccineChecker from "@/components/visit/VaccineChecker";
 
 /**
  * ASHA home-visit checklist. Everything is computed in the browser from fixed rules
@@ -56,6 +57,7 @@ export default function VisitClient() {
   const [raw, setRaw] = useState<Record<string, string | boolean>>({});
   const [fahrenheit, setFahrenheit] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [vaccines, setVaccines] = useState(false);
 
   const answers: Answers = useMemo(() => {
     if (!type) return {};
@@ -106,6 +108,28 @@ export default function VisitClient() {
     }
   }
 
+  if (vaccines) {
+    return (
+      <div className="space-y-5">
+        <div className="flex items-start justify-between gap-3">
+          <div>
+            <h1 className="odia text-2xl font-semibold leading-snug">{tr("type.vaccines")}</h1>
+            <p className="text-muted">{EN["type.vaccines"]}</p>
+          </div>
+          <button
+            type="button"
+            onClick={() => setVaccines(false)}
+            className="shrink-0 min-h-11 rounded-full border border-black/15 bg-white px-4 text-sm font-medium hover:border-brand"
+          >
+            {EN["ui.change"]}
+          </button>
+        </div>
+        <VaccineChecker />
+        <Footer />
+      </div>
+    );
+  }
+
   if (!type || !result) {
     return (
       <div className="space-y-6">
@@ -132,6 +156,20 @@ export default function VisitClient() {
               </span>
             </button>
           ))}
+          <button
+            type="button"
+            onClick={() => {
+              setVaccines(true);
+              window.scrollTo({ top: 0 });
+            }}
+            className="w-full min-h-24 text-left rounded-2xl bg-white border-2 border-black/10 hover:border-brand active:bg-brand-soft p-5 shadow-sm transition"
+          >
+            <span className="odia block text-2xl font-semibold text-ink">{tr("type.vaccines")}</span>
+            <span className="block text-base font-medium text-ink">{EN["type.vaccines"]}</span>
+            <span className="block text-sm text-muted">
+              <span className="odia">{tr("type.vaccines.sub")}</span> · {EN["type.vaccines.sub"]}
+            </span>
+          </button>
         </div>
         <Footer />
       </div>
