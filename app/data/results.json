@@ -97,6 +97,14 @@
     "or": 0.71
    }
   },
-  "dataset": "300 ASHA-level MedMCQA questions (MIT/Apache-2.0), translated with Adaption"
+  "dataset": "300 ASHA-level MedMCQA questions (MIT/Apache-2.0), translated with Adaption",
+  "e2": {
+   "or_acc_with_context": 0.5067,
+   "n": 300,
+   "fixed": 20,
+   "broke": 25,
+   "p_value": 0.551,
+   "note": "1,500 Adaption Invent Odia ASHA notes, top-3 IDF retrieval; no gain"
+  }
  }
 }
