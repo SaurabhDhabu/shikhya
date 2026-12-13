@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import PruneChip from "@/components/PruneChip";
 import Markdown from "@/components/Markdown";
 import { SAMPLE_DOUBTS } from "@/lib/samples";
+import ReferralBanner from "@/components/ReferralBanner";
 import { TermChips, TermLensText, useTermSheet, useTerms, type Term } from "@/components/TermLens";
 
 type Mode = { grounded: boolean; termLens: boolean };
@@ -15,8 +16,11 @@ type Answer = Mode & {
   contextUsed?: number;
   groundingAvailable?: boolean;
   terms?: Term[];
+  danger?: Danger;
   error?: string;
 };
+
+type Danger = { danger: boolean; signs: { key: string; en: string; or: string }[] };
 
 type Turn = { id: number; question: string; compare: boolean; termLens: boolean; answers: Answer[] };
 
@@ -36,7 +40,7 @@ async function fetchAnswer(question: string, mode: Mode): Promise<Omit<Answer, "
       body: JSON.stringify({ question, grounded, termLens }),
     });
     const data = await res.json().catch(() => ({}));
-    if (!res.ok) return { ...mode, error: data?.error || "Something went wrong" };
+    if (!res.ok) return { ...mode, error: data?.error || "Something went wrong", danger: data?.danger };
     return {
       ...mode,
       answer: String(data.answer ?? ""),
@@ -45,6 +49,7 @@ async function fetchAnswer(question: string, mode: Mode): Promise<Omit<Answer, "
       contextUsed: typeof data.contextUsed === "number" ? data.contextUsed : 0,
       groundingAvailable: Boolean(data.groundingAvailable),
       terms: Array.isArray(data.terms) ? (data.terms as Term[]) : [],
+      danger: data.danger,
     };
   } catch {
     return { ...mode, error: "Network error. Please try again." };
@@ -63,7 +68,7 @@ function AnswerCard({ a, labelled }: { a: Answer; labelled: boolean }) {
       {labelled && (
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <p className={`text-sm font-semibold ${isShikhya(a) ? "text-brand" : "text-ink"}`}>
-            {isShikhya(a) ? "Shikhya (Term Lens + notes)" : "Plain (no notes, no term hints)"}
+            {isShikhya(a) ? "Shikhya (Term Lens + ASHA notes)" : "Plain (no notes, no term hints)"}
           </p>
         </div>
       )}
@@ -71,12 +76,12 @@ function AnswerCard({ a, labelled }: { a: Answer; labelled: boolean }) {
       {a.error && <p className="text-sm text-rose-600">{a.error}</p>}
       {a.answer !== undefined && (
         <>
-          <Markdown text={a.answer} className="odia text-base leading-relaxed" />
+          <AnswerText text={a.answer} />
           {a.grounded && (
             <p className="text-xs text-muted">
               {a.groundingAvailable
-                ? `Used ${a.contextUsed ?? 0} Adaption Odia note${a.contextUsed === 1 ? "" : "s"} as context`
-                : "Adaption Odia notes not loaded on this server, so this answer is ungrounded"}
+                ? `Used ${a.contextUsed ?? 0} Adaption ASHA note${a.contextUsed === 1 ? "" : "s"} as context`
+                : "Adaption ASHA notes not loaded yet, so this answer is ungrounded"}
             </p>
           )}
           {a.termLens && (
@@ -135,6 +140,10 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
       <div>
         <h1 className="text-2xl font-semibold">Ask a doubt</h1>
         <p className="odia text-muted">ଓଡ଼ିଆରେ ଆପଣଙ୍କ ସନ୍ଦେହ ଲେଖନ୍ତୁ</p>
+        <p className="text-sm text-muted">
+          A doubt desk for ASHAs: simple Odia answers. It never diagnoses or prescribes. If your question mentions a danger
+          sign, a red &ldquo;Refer now / call 108&rdquo; banner appears from a fixed keyword check, whatever the AI says.
+        </p>
       </div>
 
       <form
@@ -152,11 +161,11 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
           maxLength={MAX_LEN}
           rows={4}
           autoFocus={!initialQuestion}
-          placeholder="ଆପଣଙ୍କ ପ୍ରଶ୍ନ ଏଠାରେ ଲେଖନ୍ତୁ… (e.g. ପ୍ରକାଶ ସଂଶ୍ଳେଷଣ କ'ଣ?)"
+          placeholder="ଆପଣଙ୍କ ପ୍ରଶ୍ନ ଏଠାରେ ଲେଖନ୍ତୁ… (e.g. ନବଜାତ ଶିଶୁକୁ କିପରି ଗରମ ରଖିବା?)"
           className="odia w-full resize-y rounded-xl border border-black/10 bg-paper/50 p-4 text-lg outline-none focus:border-brand focus:bg-white"
         />
         <div aria-live="polite">
-          <TermChips terms={live.terms} onOpen={showTerm} label="Term Lens · science terms found" />
+          <TermChips terms={live.terms} onOpen={showTerm} label="Term Lens · health terms found" />
         </div>
 
         <div className="space-y-2">
@@ -178,14 +187,14 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
 
         <div className="grid gap-2 sm:grid-cols-2">
           <Toggle
-            label="Grounded with Adaption Odia notes"
-            hint="Retrieves Adaption-invented Odia explanations as context"
+            label="Grounded with Adaption ASHA notes"
+            hint="Retrieves Adaption-generated Odia ASHA notes as context"
             on={grounded}
             onChange={setGrounded}
           />
           <Toggle
             label="Term Lens"
-            hint="Sends Odia→English science term hints from the Adaption lexicon"
+            hint="Sends Odia→English health term hints from the Adaption lexicon"
             on={termLens}
             onChange={setTermLens}
           />
@@ -198,7 +207,7 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
             onClick={() => run(text, true)}
             disabled={!canSend}
             className="min-h-11 rounded-full border border-brand/40 bg-white px-5 py-2 font-medium text-brand hover:bg-brand-soft disabled:opacity-40"
-            title="Ask both ways: the plain model, and Shikhya with Term Lens and Adaption notes"
+            title="Ask both ways: the plain model, and Shikhya with Term Lens and Adaption ASHA notes"
           >
             Compare Plain vs Shikhya
           </button>
@@ -222,6 +231,10 @@ export default function AskClient({ initialQuestion = "", autoCompare = false }:
                 <TermLensText text={t.question} enabled={t.termLens} className="odia" />
               </div>
             </div>
+            {(() => {
+              const d = t.answers.find((a) => a.danger)?.danger;
+              return d?.danger ? <ReferralBanner signs={d.signs} /> : null;
+            })()}
             {t.compare ? (
               <div className="grid gap-3 md:grid-cols-2">
                 {t.answers.map((a) => (
@@ -257,5 +270,18 @@ function Toggle({ label, hint, on, onChange }: { label: string; hint: string; on
         <span className={`absolute top-1 h-5 w-5 rounded-full bg-white shadow transition-all ${on ? "left-6" : "left-1"}`} />
       </button>
     </div>
+  );
+}
+
+/** The model is told to open with a referral line on danger signs; render that line in red. */
+function AnswerText({ text }: { text: string }) {
+  const [first, ...rest] = text.split("\n");
+  const isReferral = /108/.test(first) && /(ରେଫର|refer)/i.test(first);
+  if (!isReferral) return <Markdown text={text} className="odia text-base leading-relaxed" />;
+  return (
+    <>
+      <p className="odia font-semibold text-red-800">{first.replace(/[*#]/g, "").trim()}</p>
+      <Markdown text={rest.join("\n")} className="odia text-base leading-relaxed" />
+    </>
   );
 }

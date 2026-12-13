@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import AskClient from "./AskClient";
 
-export const metadata: Metadata = { title: "Ask a doubt · Shikhya" };
+export const metadata: Metadata = {
+  title: "Ask a doubt · Shikhya for ASHAs",
+  description: "An Odia doubt desk for ASHA workers. Never diagnoses; danger signs always get a refer-now / call 108 banner.",
+};
 
 export default async function AskPage({
   searchParams,
