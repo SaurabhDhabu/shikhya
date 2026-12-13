@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import OfflineBadge from "@/components/OfflineBadge";
 
 const LINKS = [
   { href: "/visit", label: "Visit" },
@@ -35,6 +36,7 @@ export default function Nav() {
           })}
         </div>
       </nav>
+      <OfflineBadge />
     </header>
   );
 }

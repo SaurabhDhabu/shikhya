@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Noto_Sans, Noto_Sans_Oriya } from "next/font/google";
 import Nav from "@/components/Nav";
 import FooterNote from "@/components/FooterNote";
+import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
 import "./globals.css";
 
 const notoSans = Noto_Sans({ subsets: ["latin"], variable: "--font-noto-sans", display: "swap" });
@@ -22,6 +23,15 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   openGraph: { title: TITLE, description: DESCRIPTION, url: "/", siteName: "Shikhya", type: "website", locale: "or_IN" },
   twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
+  applicationName: "Shikhya",
+  appleWebApp: { capable: true, title: "Shikhya", statusBarStyle: "default" },
+  icons: {
+    icon: [
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+  },
 };
 
 export const viewport: Viewport = {
@@ -41,6 +51,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             <FooterNote />
           </div>
         </footer>
+        <ServiceWorkerRegister />
       </body>
     </html>
   );
